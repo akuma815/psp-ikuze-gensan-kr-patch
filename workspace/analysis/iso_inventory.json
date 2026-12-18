@@ -1,0 +1,635 @@
+{
+  "source": {
+    "profile_id": "psp_ikuze_gensan_kr_unverified",
+    "size_bytes": 237273088,
+    "sha256": "7997291EC677FFC1B2E77871B0533373989C7E7CBD20FF8CA2BDD0681E81E6C7"
+  },
+  "pvd": {
+    "system_id": "PSP GAME",
+    "volume_id": "",
+    "volume_space_sectors": 115856,
+    "logical_block_size": 2048,
+    "application_id": "PSP GAME"
+  },
+  "umd_data": "ULJS-00141|AC7D809F02708F62|0001|G\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000|",
+  "param_sfo": {
+    "BOOTABLE": 1,
+    "CATEGORY": "UG",
+    "DISC_ID": "ULJS00141",
+    "DISC_NUMBER": 1,
+    "DISC_TOTAL": 1,
+    "DISC_VERSION": "1.01",
+    "PARENTAL_LEVEL": 1,
+    "PSP_SYSTEM_VER": "3.93",
+    "REGION": 32768,
+    "TITLE": "いくぜっ！源さん ～夕焼け大工物語～"
+  },
+  "file_count": 63,
+  "total_file_bytes": 219664929,
+  "extensions": {
+    ".bin": 19,
+    ".dat": 15,
+    ".fat": 15,
+    ".pmf": 5,
+    ".png": 3,
+    ".prx": 3,
+    ".sfo": 2,
+    ".at3": 1
+  },
+  "top_magics": {
+    "OMG.00.1": 14,
+    "MWo3....": 9,
+    "PSMF0015": 4,
+    "FAT ....": 4,
+    ".PNG....": 3,
+    "~SCE@...": 3,
+    "~PSP....": 2,
+    ".PSF....": 2,
+    "ULJS-001": 1,
+    "PSAR....": 1,
+    ".ELF....": 1,
+    "PSMF0014": 1,
+    "RIFFT...": 1,
+    "FAT c...": 1,
+    "FAT q...": 1,
+    "FAT u...": 1,
+    "FAT J...": 1,
+    "FAT <...": 1,
+    "........": 1,
+    "FAT >...": 1,
+    "FAT F...": 1,
+    "FAT 7...": 1,
+    "MWo3 ...": 1,
+    "FAT g...": 1,
+    "MWo3#...": 1
+  },
+  "files": [
+    {
+      "path": "UMD_DATA.BIN",
+      "lba": 41,
+      "offset": 83968,
+      "size": 48,
+      "flags": 0,
+      "magic_hex": "554c4a532d303031",
+      "magic_ascii": "ULJS-001"
+    },
+    {
+      "path": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "lba": 48,
+      "offset": 98304,
+      "size": 1816848,
+      "flags": 0,
+      "magic_hex": "7e50535000000200",
+      "magic_ascii": "~PSP...."
+    },
+    {
+      "path": "PSP_GAME/SYSDIR/UPDATE/PARAM.SFO",
+      "lba": 944,
+      "offset": 1933312,
+      "size": 2080,
+      "flags": 0,
+      "magic_hex": "0050534601010000",
+      "magic_ascii": ".PSF...."
+    },
+    {
+      "path": "PSP_GAME/SYSDIR/UPDATE/EBOOT.BIN",
+      "lba": 960,
+      "offset": 1966080,
+      "size": 5326304,
+      "flags": 0,
+      "magic_hex": "7e50535000080000",
+      "magic_ascii": "~PSP...."
+    },
+    {
+      "path": "PSP_GAME/SYSDIR/UPDATE/DATA.BIN",
+      "lba": 5056,
+      "offset": 10354688,
+      "size": 20312912,
+      "flags": 0,
+      "magic_hex": "5053415203000000",
+      "magic_ascii": "PSAR...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/PSMF/V4_OP.pmf",
+      "lba": 21440,
+      "offset": 43909120,
+      "size": 2674688,
+      "flags": 0,
+      "magic_hex": "50534d4630303135",
+      "magic_ascii": "PSMF0015"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/PSMF/V4_OP2.pmf",
+      "lba": 22752,
+      "offset": 46596096,
+      "size": 9254912,
+      "flags": 0,
+      "magic_hex": "50534d4630303135",
+      "magic_ascii": "PSMF0015"
+    },
+    {
+      "path": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "lba": 27280,
+      "offset": 55869440,
+      "size": 1816512,
+      "flags": 0,
+      "magic_hex": "7f454c4601010100",
+      "magic_ascii": ".ELF...."
+    },
+    {
+      "path": "PSP_GAME/ICON1.PMF",
+      "lba": 28176,
+      "offset": 57704448,
+      "size": 362496,
+      "flags": 0,
+      "magic_hex": "50534d4630303134",
+      "magic_ascii": "PSMF0014"
+    },
+    {
+      "path": "PSP_GAME/PARAM.SFO",
+      "lba": 28368,
+      "offset": 58097664,
+      "size": 472,
+      "flags": 0,
+      "magic_hex": "0050534601010000",
+      "magic_ascii": ".PSF...."
+    },
+    {
+      "path": "PSP_GAME/PIC0.PNG",
+      "lba": 28384,
+      "offset": 58130432,
+      "size": 49163,
+      "flags": 0,
+      "magic_hex": "89504e470d0a1a0a",
+      "magic_ascii": ".PNG...."
+    },
+    {
+      "path": "PSP_GAME/PIC1.PNG",
+      "lba": 28416,
+      "offset": 58195968,
+      "size": 247919,
+      "flags": 0,
+      "magic_hex": "89504e470d0a1a0a",
+      "magic_ascii": ".PNG...."
+    },
+    {
+      "path": "PSP_GAME/SND0.AT3",
+      "lba": 28544,
+      "offset": 58458112,
+      "size": 124764,
+      "flags": 0,
+      "magic_hex": "5249464654e70100",
+      "magic_ascii": "RIFFT..."
+    },
+    {
+      "path": "PSP_GAME/ICON0.PNG",
+      "lba": 28608,
+      "offset": 58589184,
+      "size": 18023,
+      "flags": 0,
+      "magic_hex": "89504e470d0a1a0a",
+      "magic_ascii": ".PNG...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/module/libfont.prx",
+      "lba": 28624,
+      "offset": 58621952,
+      "size": 21584,
+      "flags": 0,
+      "magic_hex": "7e53434540000000",
+      "magic_ascii": "~SCE@..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP01/M_01_01_02.BIN",
+      "lba": 28640,
+      "offset": 58654720,
+      "size": 578944,
+      "flags": 0,
+      "magic_hex": "4d576f330a000000",
+      "magic_ascii": "MWo3...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP01/M_01_01_02.DAT",
+      "lba": 28928,
+      "offset": 59244544,
+      "size": 1350784,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP01/M_01_01_02.FAT",
+      "lba": 29600,
+      "offset": 60620800,
+      "size": 3351,
+      "flags": 0,
+      "magic_hex": "4641542063000000",
+      "magic_ascii": "FAT c..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "lba": 29616,
+      "offset": 60653568,
+      "size": 493184,
+      "flags": 0,
+      "magic_hex": "4d576f330c000000",
+      "magic_ascii": "MWo3...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.FAT",
+      "lba": 29872,
+      "offset": 61177856,
+      "size": 3738,
+      "flags": 0,
+      "magic_hex": "4641542071000000",
+      "magic_ascii": "FAT q..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.DAT",
+      "lba": 29888,
+      "offset": 61210624,
+      "size": 1437312,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "lba": 30592,
+      "offset": 62652416,
+      "size": 560256,
+      "flags": 0,
+      "magic_hex": "4d576f330d000000",
+      "magic_ascii": "MWo3...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.DAT",
+      "lba": 30880,
+      "offset": 63242240,
+      "size": 1528896,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.FAT",
+      "lba": 31632,
+      "offset": 64782336,
+      "size": 3903,
+      "flags": 0,
+      "magic_hex": "4641542075000000",
+      "magic_ascii": "FAT u..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.BIN",
+      "lba": 31648,
+      "offset": 64815104,
+      "size": 578688,
+      "flags": 0,
+      "magic_hex": "4d576f330e000000",
+      "magic_ascii": "MWo3...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.DAT",
+      "lba": 31936,
+      "offset": 65404928,
+      "size": 1174912,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.FAT",
+      "lba": 32512,
+      "offset": 66584576,
+      "size": 2559,
+      "flags": 0,
+      "magic_hex": "464154204a000000",
+      "magic_ascii": "FAT J..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "lba": 32528,
+      "offset": 66617344,
+      "size": 565248,
+      "flags": 0,
+      "magic_hex": "4d576f3311000000",
+      "magic_ascii": "MWo3...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.FAT",
+      "lba": 32816,
+      "offset": 67207168,
+      "size": 2138,
+      "flags": 0,
+      "magic_hex": "464154203c000000",
+      "magic_ascii": "FAT <..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.DAT",
+      "lba": 32832,
+      "offset": 67239936,
+      "size": 1000704,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/CMN.FAT",
+      "lba": 33328,
+      "offset": 68255744,
+      "size": 218304,
+      "flags": 0,
+      "magic_hex": "4641542015160000",
+      "magic_ascii": "FAT ...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/CMN.DAT",
+      "lba": 33440,
+      "offset": 68485120,
+      "size": 72258496,
+      "flags": 0,
+      "magic_hex": "0000010002000300",
+      "magic_ascii": "........"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/module/libpsmfplayer.prx",
+      "lba": 68736,
+      "offset": 140771328,
+      "size": 32944,
+      "flags": 0,
+      "magic_hex": "7e53434540000000",
+      "magic_ascii": "~SCE@..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/module/psmf.prx",
+      "lba": 68768,
+      "offset": 140836864,
+      "size": 7024,
+      "flags": 0,
+      "magic_hex": "7e53434540000000",
+      "magic_ascii": "~SCE@..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/PSMF/V4_ANIM.pmf",
+      "lba": 68784,
+      "offset": 140869632,
+      "size": 63930368,
+      "flags": 0,
+      "magic_hex": "50534d4630303135",
+      "magic_ascii": "PSMF0015"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/PSMF/V4_END.pmf",
+      "lba": 100000,
+      "offset": 204800000,
+      "size": 17592320,
+      "flags": 0,
+      "magic_hex": "50534d4630303135",
+      "magic_ascii": "PSMF0015"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP04/M_04_01_01.BIN",
+      "lba": 108592,
+      "offset": 222396416,
+      "size": 566400,
+      "flags": 0,
+      "magic_hex": "4d576f3314000000",
+      "magic_ascii": "MWo3...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP04/M_04_01_01.FAT",
+      "lba": 108880,
+      "offset": 222986240,
+      "size": 4377,
+      "flags": 0,
+      "magic_hex": "4641542088000000",
+      "magic_ascii": "FAT ...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP04/M_04_01_01.DAT",
+      "lba": 108896,
+      "offset": 223019008,
+      "size": 1664384,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP05/M_05_01_01.BIN",
+      "lba": 109712,
+      "offset": 224690176,
+      "size": 597376,
+      "flags": 0,
+      "magic_hex": "4d576f3317000000",
+      "magic_ascii": "MWo3...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP05/M_05_01_01.FAT",
+      "lba": 110016,
+      "offset": 225312768,
+      "size": 2157,
+      "flags": 0,
+      "magic_hex": "464154203e000000",
+      "magic_ascii": "FAT >..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP05/M_05_01_01.DAT",
+      "lba": 110032,
+      "offset": 225345536,
+      "size": 1074496,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "lba": 110560,
+      "offset": 226426880,
+      "size": 564480,
+      "flags": 0,
+      "magic_hex": "4d576f331a000000",
+      "magic_ascii": "MWo3...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.FAT",
+      "lba": 110848,
+      "offset": 227016704,
+      "size": 2409,
+      "flags": 0,
+      "magic_hex": "4641542046000000",
+      "magic_ascii": "FAT F..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.DAT",
+      "lba": 110864,
+      "offset": 227049472,
+      "size": 935424,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.BIN",
+      "lba": 111328,
+      "offset": 227999744,
+      "size": 565504,
+      "flags": 0,
+      "magic_hex": "4d576f331d000000",
+      "magic_ascii": "MWo3...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.FAT",
+      "lba": 111616,
+      "offset": 228589568,
+      "size": 1981,
+      "flags": 0,
+      "magic_hex": "4641542037000000",
+      "magic_ascii": "FAT 7..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.DAT",
+      "lba": 111632,
+      "offset": 228622336,
+      "size": 929792,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP08/M_08_01_01.BIN",
+      "lba": 112096,
+      "offset": 229572608,
+      "size": 582912,
+      "flags": 0,
+      "magic_hex": "4d576f3320000000",
+      "magic_ascii": "MWo3 ..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP08/M_08_01_01.FAT",
+      "lba": 112384,
+      "offset": 230162432,
+      "size": 3423,
+      "flags": 0,
+      "magic_hex": "4641542067000000",
+      "magic_ascii": "FAT g..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP08/M_08_01_01.DAT",
+      "lba": 112400,
+      "offset": 230195200,
+      "size": 1754112,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "lba": 113264,
+      "offset": 231964672,
+      "size": 516096,
+      "flags": 0,
+      "magic_hex": "4d576f3323000000",
+      "magic_ascii": "MWo3#..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.FAT",
+      "lba": 113520,
+      "offset": 232488960,
+      "size": 1197,
+      "flags": 0,
+      "magic_hex": "464154201c000000",
+      "magic_ascii": "FAT ...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.DAT",
+      "lba": 113536,
+      "offset": 232521728,
+      "size": 251456,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "lba": 113664,
+      "offset": 232783872,
+      "size": 598016,
+      "flags": 0,
+      "magic_hex": "4d576f3326000000",
+      "magic_ascii": "MWo3&..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.FAT",
+      "lba": 113968,
+      "offset": 233406464,
+      "size": 3039,
+      "flags": 0,
+      "magic_hex": "464154205b000000",
+      "magic_ascii": "FAT [..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.DAT",
+      "lba": 113984,
+      "offset": 233439232,
+      "size": 1090560,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_01.BIN",
+      "lba": 114528,
+      "offset": 234553344,
+      "size": 512384,
+      "flags": 0,
+      "magic_hex": "4d576f3329000000",
+      "magic_ascii": "MWo3)..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_01.FAT",
+      "lba": 114784,
+      "offset": 235077632,
+      "size": 389,
+      "flags": 0,
+      "magic_hex": "4641542004000000",
+      "magic_ascii": "FAT ...."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_01.DAT",
+      "lba": 114800,
+      "offset": 235110400,
+      "size": 140672,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "lba": 114880,
+      "offset": 235274240,
+      "size": 544128,
+      "flags": 0,
+      "magic_hex": "4d576f332a000000",
+      "magic_ascii": "MWo3*..."
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.DAT",
+      "lba": 115152,
+      "offset": 235831296,
+      "size": 1403648,
+      "flags": 0,
+      "magic_hex": "4f4d472e30302e31",
+      "magic_ascii": "OMG.00.1"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.FAT",
+      "lba": 115840,
+      "offset": 237240320,
+      "size": 1319,
+      "flags": 0,
+      "magic_hex": "4641542022000000",
+      "magic_ascii": "FAT \"..."
+    }
+  ]
+}

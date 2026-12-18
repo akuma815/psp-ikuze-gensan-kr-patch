@@ -1,0 +1,1901 @@
+{
+  "batch_id": "batch_04",
+  "count": 125,
+  "items": [
+    {
+      "uid": "U0376",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0593",
+      "ids": [
+        "BOOT_SJIS_0593"
+      ],
+      "source_text": "ワサビフラッシュ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0377",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0594",
+      "ids": [
+        "BOOT_SJIS_0594"
+      ],
+      "source_text": "剛速球",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0378",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0595",
+      "ids": [
+        "BOOT_SJIS_0595"
+      ],
+      "source_text": "イカリスクリュー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0379",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0596",
+      "ids": [
+        "BOOT_SJIS_0596"
+      ],
+      "source_text": "超重低音",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0380",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0597",
+      "ids": [
+        "BOOT_SJIS_0597"
+      ],
+      "source_text": "大爆笑ウェーブ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0381",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0598",
+      "ids": [
+        "BOOT_SJIS_0598"
+      ],
+      "source_text": "言霊の陣",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0382",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0599",
+      "ids": [
+        "BOOT_SJIS_0599"
+      ],
+      "source_text": "暗黒流星踏みつけ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0383",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0600",
+      "ids": [
+        "BOOT_SJIS_0600"
+      ],
+      "source_text": "怒涛のハリセン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0384",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0601",
+      "ids": [
+        "BOOT_SJIS_0601"
+      ],
+      "source_text": "うちわストーム",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0385",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0602",
+      "ids": [
+        "BOOT_SJIS_0602",
+        "BOOT_SJIS_1142",
+        "M_06_01_01_0031"
+      ],
+      "source_text": "？？？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0386",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0603",
+      "ids": [
+        "BOOT_SJIS_0603"
+      ],
+      "source_text": "「大工」に決定しますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0387",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0604",
+      "ids": [
+        "BOOT_SJIS_0604"
+      ],
+      "source_text": "「寿司屋」に決定しますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0388",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0605",
+      "ids": [
+        "BOOT_SJIS_0605"
+      ],
+      "source_text": "「四番サード」に決定しますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0389",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0606",
+      "ids": [
+        "BOOT_SJIS_0606"
+      ],
+      "source_text": "「潜水夫」に決定しますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0390",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0607",
+      "ids": [
+        "BOOT_SJIS_0607"
+      ],
+      "source_text": "「ＤＪ」に決定しますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0391",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0608",
+      "ids": [
+        "BOOT_SJIS_0608"
+      ],
+      "source_text": "「落語家」に決定しますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0392",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0609",
+      "ids": [
+        "BOOT_SJIS_0609"
+      ],
+      "source_text": "「虚無僧」に決定しますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0393",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0610",
+      "ids": [
+        "BOOT_SJIS_0610"
+      ],
+      "source_text": "「黒服」に決定しますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0394",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0611",
+      "ids": [
+        "BOOT_SJIS_0611"
+      ],
+      "source_text": "「カンナちゃん」に決定しますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0395",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0612",
+      "ids": [
+        "BOOT_SJIS_0612"
+      ],
+      "source_text": "「ミカ」に決定しますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0396",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0613",
+      "ids": [
+        "BOOT_SJIS_0613"
+      ],
+      "source_text": "職業選択を終了しますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0397",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0623",
+      "ids": [
+        "BOOT_SJIS_0623"
+      ],
+      "source_text": "操作説明",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0398",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0624",
+      "ids": [
+        "BOOT_SJIS_0624",
+        "BOOT_SJIS_0689"
+      ],
+      "source_text": "横ぶっ飛ばし攻撃",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0399",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0625",
+      "ids": [
+        "BOOT_SJIS_0625",
+        "BOOT_SJIS_0690"
+      ],
+      "source_text": "奥ぶっ飛ばし攻撃",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0400",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0626",
+      "ids": [
+        "BOOT_SJIS_0626"
+      ],
+      "source_text": "ジャンプ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0401",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0627",
+      "ids": [
+        "BOOT_SJIS_0627"
+      ],
+      "source_text": "伏せる",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0402",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0628",
+      "ids": [
+        "BOOT_SJIS_0628"
+      ],
+      "source_text": "弁当を食べる",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0403",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0629",
+      "ids": [
+        "BOOT_SJIS_0629"
+      ],
+      "source_text": "変形",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0404",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0630",
+      "ids": [
+        "BOOT_SJIS_0630"
+      ],
+      "source_text": "波動砲（溜め押し）",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0405",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0631",
+      "ids": [
+        "BOOT_SJIS_0631"
+      ],
+      "source_text": "ビーム木槌",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0406",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0632",
+      "ids": [
+        "BOOT_SJIS_0632"
+      ],
+      "source_text": "使用しません",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0407",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0633",
+      "ids": [
+        "BOOT_SJIS_0633"
+      ],
+      "source_text": "プレイ時間",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0408",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0634",
+      "ids": [
+        "BOOT_SJIS_0634"
+      ],
+      "source_text": "次の目的地",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0409",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0635",
+      "ids": [
+        "BOOT_SJIS_0635"
+      ],
+      "source_text": "前回の弁当",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0410",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0636",
+      "ids": [
+        "BOOT_SJIS_0636",
+        "BOOT_SJIS_0698"
+      ],
+      "source_text": "職業",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0411",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0637",
+      "ids": [
+        "BOOT_SJIS_0637",
+        "BOOT_SJIS_0666",
+        "BOOT_SJIS_0714"
+      ],
+      "source_text": "弁当",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0412",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0639",
+      "ids": [
+        "BOOT_SJIS_0639"
+      ],
+      "source_text": "クロモク組個人情報",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0413",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0640",
+      "ids": [
+        "BOOT_SJIS_0640"
+      ],
+      "source_text": "撃破数",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0414",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0642",
+      "ids": [
+        "BOOT_SJIS_0642"
+      ],
+      "source_text": "　～クリア～　",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0415",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0644",
+      "ids": [
+        "BOOT_SJIS_0644"
+      ],
+      "source_text": "０",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0416",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0645",
+      "ids": [
+        "BOOT_SJIS_0645"
+      ],
+      "source_text": "１",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0417",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0646",
+      "ids": [
+        "BOOT_SJIS_0646"
+      ],
+      "source_text": "２",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0418",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0647",
+      "ids": [
+        "BOOT_SJIS_0647"
+      ],
+      "source_text": "３",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0419",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0648",
+      "ids": [
+        "BOOT_SJIS_0648"
+      ],
+      "source_text": "４",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0420",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0649",
+      "ids": [
+        "BOOT_SJIS_0649"
+      ],
+      "source_text": "５",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0421",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0650",
+      "ids": [
+        "BOOT_SJIS_0650"
+      ],
+      "source_text": "６",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0422",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0651",
+      "ids": [
+        "BOOT_SJIS_0651"
+      ],
+      "source_text": "７",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0423",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0652",
+      "ids": [
+        "BOOT_SJIS_0652"
+      ],
+      "source_text": "８",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0424",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0653",
+      "ids": [
+        "BOOT_SJIS_0653"
+      ],
+      "source_text": "９",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0425",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0654",
+      "ids": [
+        "BOOT_SJIS_0654"
+      ],
+      "source_text": "：",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": true,
+      "translation": ""
+    },
+    {
+      "uid": "U0426",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0655",
+      "ids": [
+        "BOOT_SJIS_0655"
+      ],
+      "source_text": "――：――",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": true,
+      "translation": ""
+    },
+    {
+      "uid": "U0427",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0656",
+      "ids": [
+        "BOOT_SJIS_0656"
+      ],
+      "source_text": "%s/１０",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 8,
+      "code_only": true,
+      "translation": ""
+    },
+    {
+      "uid": "U0428",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0657",
+      "ids": [
+        "BOOT_SJIS_0657"
+      ],
+      "source_text": "ヘルプ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0429",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0658",
+      "ids": [
+        "BOOT_SJIS_0658",
+        "BOOT_SJIS_1656"
+      ],
+      "source_text": "？？？？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0430",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0659",
+      "ids": [
+        "BOOT_SJIS_0659"
+      ],
+      "source_text": "人物紹介",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0431",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0660",
+      "ids": [
+        "BOOT_SJIS_0660"
+      ],
+      "source_text": "操作",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0432",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0661",
+      "ids": [
+        "BOOT_SJIS_0661"
+      ],
+      "source_text": "ゲームを進める上で",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0433",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0662",
+      "ids": [
+        "BOOT_SJIS_0662",
+        "BOOT_SJIS_0696"
+      ],
+      "source_text": "アイテム",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0434",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0663",
+      "ids": [
+        "BOOT_SJIS_0663"
+      ],
+      "source_text": "メニュー画面",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0435",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0664",
+      "ids": [
+        "BOOT_SJIS_0664"
+      ],
+      "source_text": "各職業について",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0436",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0665",
+      "ids": [
+        "BOOT_SJIS_0665"
+      ],
+      "source_text": "トレジャー要素",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0437",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0668",
+      "ids": [
+        "BOOT_SJIS_0668"
+      ],
+      "source_text": "お楽しみ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0438",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0669",
+      "ids": [
+        "BOOT_SJIS_0669"
+      ],
+      "source_text": "登場人物達の紹介です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0439",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0670",
+      "ids": [
+        "BOOT_SJIS_0670"
+      ],
+      "source_text": "操作についての説明です\nなお操作方法は「オプション」から\n変更することが可能です",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 79,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0440",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0671",
+      "ids": [
+        "BOOT_SJIS_0671"
+      ],
+      "source_text": "ゲームの進め方についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0441",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0672",
+      "ids": [
+        "BOOT_SJIS_0672",
+        "BOOT_SJIS_0737"
+      ],
+      "source_text": "アイテムについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0442",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0673",
+      "ids": [
+        "BOOT_SJIS_0673"
+      ],
+      "source_text": "メニュー画面についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0443",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0674",
+      "ids": [
+        "BOOT_SJIS_0674"
+      ],
+      "source_text": "ゲーム中で手に入れることができる\n各職業についての説明です",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0444",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0675",
+      "ids": [
+        "BOOT_SJIS_0675"
+      ],
+      "source_text": "メニュー画面の「物置」から行くことができる\n「お礼の手紙リスト」「記念品」\n「クロモク組　個人情報」についての説明です",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 117,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0445",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0676",
+      "ids": [
+        "BOOT_SJIS_0676"
+      ],
+      "source_text": "弁当とレシピについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0446",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0677",
+      "ids": [
+        "BOOT_SJIS_0677"
+      ],
+      "source_text": "通信競争プレイについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0447",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0678",
+      "ids": [
+        "BOOT_SJIS_0678"
+      ],
+      "source_text": "タイトルメニューの\n「お楽しみ」についての説明です",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0448",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0682",
+      "ids": [
+        "BOOT_SJIS_0682"
+      ],
+      "source_text": "クロモク組",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0449",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0684",
+      "ids": [
+        "BOOT_SJIS_0684",
+        "BOOT_SJIS_1455",
+        "M_01_01_02_0003",
+        "M_01_01_02_0007",
+        "M_01_01_02_0009",
+        "M_06_01_01_0017",
+        "M_06_01_01_0023",
+        "M_06_01_01_0027",
+        "M_09_01_01_0003",
+        "M_09_01_01_0007"
+      ],
+      "source_text": "Ｄｒ．パラレル",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0450",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0687",
+      "ids": [
+        "BOOT_SJIS_0687"
+      ],
+      "source_text": "源さん一家",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0451",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0688",
+      "ids": [
+        "BOOT_SJIS_0688"
+      ],
+      "source_text": "基本操作",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0452",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0691",
+      "ids": [
+        "BOOT_SJIS_0691"
+      ],
+      "source_text": "特殊技",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0453",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0692",
+      "ids": [
+        "BOOT_SJIS_0692"
+      ],
+      "source_text": "弁当食べボタン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0454",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0693",
+      "ids": [
+        "BOOT_SJIS_0693"
+      ],
+      "source_text": "ゲームのルール",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0455",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0694",
+      "ids": [
+        "BOOT_SJIS_0694"
+      ],
+      "source_text": "人情ぶっ飛ばし",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0456",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0695",
+      "ids": [
+        "BOOT_SJIS_0695"
+      ],
+      "source_text": "コンティニュー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0457",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0697",
+      "ids": [
+        "BOOT_SJIS_0697"
+      ],
+      "source_text": "移動",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0458",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0699",
+      "ids": [
+        "BOOT_SJIS_0699"
+      ],
+      "source_text": "状態",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0459",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0712",
+      "ids": [
+        "BOOT_SJIS_0712",
+        "BOOT_SJIS_0820"
+      ],
+      "source_text": "お礼の手紙リスト",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0460",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0713",
+      "ids": [
+        "BOOT_SJIS_0713"
+      ],
+      "source_text": "クロモク組　個人情報",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0461",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0715",
+      "ids": [
+        "BOOT_SJIS_0715"
+      ],
+      "source_text": "通信競争プレイのルール",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0462",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0716",
+      "ids": [
+        "BOOT_SJIS_0716"
+      ],
+      "source_text": "ポイントの入手",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0463",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0717",
+      "ids": [
+        "BOOT_SJIS_0717"
+      ],
+      "source_text": "合流地点について",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0464",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0718",
+      "ids": [
+        "BOOT_SJIS_0718"
+      ],
+      "source_text": "ボスとの戦いについて",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0465",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0719",
+      "ids": [
+        "BOOT_SJIS_0719"
+      ],
+      "source_text": "ムービー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0466",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0720",
+      "ids": [
+        "BOOT_SJIS_0720"
+      ],
+      "source_text": "源さんの紹介です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0467",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0721",
+      "ids": [
+        "BOOT_SJIS_0721"
+      ],
+      "source_text": "カンナちゃんの紹介です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0468",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0722",
+      "ids": [
+        "BOOT_SJIS_0722"
+      ],
+      "source_text": "白石サヤの紹介です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0469",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0723",
+      "ids": [
+        "BOOT_SJIS_0723"
+      ],
+      "source_text": "クロモク組の紹介です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0470",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0724",
+      "ids": [
+        "BOOT_SJIS_0724"
+      ],
+      "source_text": "黒木氷介の紹介です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0471",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0725",
+      "ids": [
+        "BOOT_SJIS_0725"
+      ],
+      "source_text": "Ｄｒ．パラレルの紹介です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0472",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0726",
+      "ids": [
+        "BOOT_SJIS_0726"
+      ],
+      "source_text": "刃渡ミカの紹介です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0473",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0727",
+      "ids": [
+        "BOOT_SJIS_0727"
+      ],
+      "source_text": "八波ダンの紹介です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0474",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0728",
+      "ids": [
+        "BOOT_SJIS_0728"
+      ],
+      "source_text": "源さん一家の紹介です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0475",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0729",
+      "ids": [
+        "BOOT_SJIS_0729"
+      ],
+      "source_text": "基本操作についての説明です\nボタンは「オプション」の「操作設定」で\n変更することができます",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 89,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0476",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0730",
+      "ids": [
+        "BOOT_SJIS_0730"
+      ],
+      "source_text": "横ぶっ飛ばし攻撃についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0477",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0731",
+      "ids": [
+        "BOOT_SJIS_0731"
+      ],
+      "source_text": "奥ぶっ飛ばし攻撃についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0478",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0732",
+      "ids": [
+        "BOOT_SJIS_0732"
+      ],
+      "source_text": "特殊技についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0479",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0733",
+      "ids": [
+        "BOOT_SJIS_0733"
+      ],
+      "source_text": "弁当食べボタンについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0480",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0734",
+      "ids": [
+        "BOOT_SJIS_0734"
+      ],
+      "source_text": "ゲームのルールについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0481",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0735",
+      "ids": [
+        "BOOT_SJIS_0735"
+      ],
+      "source_text": "人情ぶっ飛ばしについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0482",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0736",
+      "ids": [
+        "BOOT_SJIS_0736"
+      ],
+      "source_text": "コンティニューについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0483",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0738",
+      "ids": [
+        "BOOT_SJIS_0738"
+      ],
+      "source_text": "移動についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0484",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0739",
+      "ids": [
+        "BOOT_SJIS_0739"
+      ],
+      "source_text": "職業についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0485",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0740",
+      "ids": [
+        "BOOT_SJIS_0740"
+      ],
+      "source_text": "状態についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0486",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0741",
+      "ids": [
+        "BOOT_SJIS_0741"
+      ],
+      "source_text": "セーブについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0487",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0742",
+      "ids": [
+        "BOOT_SJIS_0742"
+      ],
+      "source_text": "寿司屋についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0488",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0743",
+      "ids": [
+        "BOOT_SJIS_0743"
+      ],
+      "source_text": "四番サードについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0489",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0744",
+      "ids": [
+        "BOOT_SJIS_0744"
+      ],
+      "source_text": "潜水夫についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0490",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0745",
+      "ids": [
+        "BOOT_SJIS_0745"
+      ],
+      "source_text": "ＤＪについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0491",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0746",
+      "ids": [
+        "BOOT_SJIS_0746"
+      ],
+      "source_text": "落語家についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0492",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0747",
+      "ids": [
+        "BOOT_SJIS_0747"
+      ],
+      "source_text": "黒服についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0493",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0748",
+      "ids": [
+        "BOOT_SJIS_0748"
+      ],
+      "source_text": "虚無僧についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0494",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0749",
+      "ids": [
+        "BOOT_SJIS_0749"
+      ],
+      "source_text": "カンナちゃんについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0495",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0750",
+      "ids": [
+        "BOOT_SJIS_0750"
+      ],
+      "source_text": "刃渡ミカについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0496",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0751",
+      "ids": [
+        "BOOT_SJIS_0751"
+      ],
+      "source_text": "大工についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0497",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0752",
+      "ids": [
+        "BOOT_SJIS_0752"
+      ],
+      "source_text": "記念品についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0498",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0753",
+      "ids": [
+        "BOOT_SJIS_0753"
+      ],
+      "source_text": "お礼の手紙リストについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0499",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0754",
+      "ids": [
+        "BOOT_SJIS_0754"
+      ],
+      "source_text": "クロモク組　個人情報についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0500",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0755",
+      "ids": [
+        "BOOT_SJIS_0755"
+      ],
+      "source_text": "弁当についての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    }
+  ]
+}

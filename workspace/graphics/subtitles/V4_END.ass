@@ -1,0 +1,26 @@
+[Script Info]
+Title: Ikuze! Gen-san - V4_END Korean Lyrics (Color)
+ScriptType: v4.00+
+PlayResX: 480
+PlayResY: 272
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lyric,Hancom MalangMalang Bold,17,&H00E8F8FF,&H000000FF,&H00101020,&H90000000,0,0,0,0,100,100,0,0,1,2.0,1.0,2,16,16,10,1
+Style: Credit,Hancom MalangMalang Bold,14,&H00B0E0FF,&H000000FF,&H00101020,&H90000000,0,0,0,0,100,100,0,0,1,1.6,0.8,2,16,16,12,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.00,0:00:11.00,Credit,,0,0,0,,♪ 엔딩 테마 「Color」 — 노래: 이이다 마이
+Dialogue: 0,0:00:13.80,0:00:25.20,Lyric,,0,0,0,,붉게 물들어 가는 구름을\N홀로 바라보고 있어
+Dialogue: 0,0:00:25.50,0:00:37.20,Lyric,,0,0,0,,그날 보았던 거리가\N너무나 그립게 느껴져
+Dialogue: 0,0:00:38.20,0:00:49.50,Lyric,,0,0,0,,수많은 색깔을 섞어 버린\N이 거리 속에서
+Dialogue: 0,0:00:50.20,0:01:01.20,Lyric,,0,0,0,,나는 그저 아무것도 못 한 채\N멈춰 서 있을 뿐이야
+Dialogue: 0,0:01:02.50,0:01:14.20,Lyric,,0,0,0,,서로 다른 곳에서 우리는\N그 하늘을 바라보고 있었구나
+Dialogue: 0,0:01:14.80,0:01:22.00,Lyric,,0,0,0,,지금은 내 곁에서, 봐
+Dialogue: 0,0:01:22.00,0:01:31.50,Lyric,,0,0,0,,새하얀 내일에 색을 입히며\N걸어가고 있어
+Dialogue: 0,0:01:33.20,0:01:45.20,Lyric,,0,0,0,,내 목소리가 닿고 있을까\N저 무지개 너머까지
+Dialogue: 0,0:01:45.50,0:01:58.20,Lyric,,0,0,0,,비에 젖어 흘러가 버린다 해도\N다시 일곱 빛깔로 빛날 테니까
+Dialogue: 0,0:01:58.50,0:02:10.20,Lyric,,0,0,0,,내 목소리가 들리고 있을까\N수많은 밤을 건너서
+Dialogue: 0,0:02:10.50,0:02:24.20,Lyric,,0,0,0,,네가 건네준 수많은 빛을 모아\N내일을 그려 나갈 거야

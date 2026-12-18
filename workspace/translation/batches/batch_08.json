@@ -1,0 +1,1953 @@
+{
+  "batch_id": "batch_08",
+  "count": 125,
+  "items": [
+    {
+      "uid": "U0876",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1190",
+      "ids": [
+        "BOOT_SJIS_1190"
+      ],
+      "source_text": "天ぷら弁当 〔梅〕",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 18,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0877",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1191",
+      "ids": [
+        "BOOT_SJIS_1191"
+      ],
+      "source_text": "ツナサンド",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0878",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1192",
+      "ids": [
+        "BOOT_SJIS_1192"
+      ],
+      "source_text": "たまごサンド",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0879",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1193",
+      "ids": [
+        "BOOT_SJIS_1193"
+      ],
+      "source_text": "ハムサンド",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0880",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1194",
+      "ids": [
+        "BOOT_SJIS_1194"
+      ],
+      "source_text": "ポテトサンド",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0881",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1195",
+      "ids": [
+        "BOOT_SJIS_1195"
+      ],
+      "source_text": "幕の内弁当 〔憩〕",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 18,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0882",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1196",
+      "ids": [
+        "BOOT_SJIS_1196"
+      ],
+      "source_text": "幕の内弁当 〔笑〕",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 18,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0883",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1197",
+      "ids": [
+        "BOOT_SJIS_1197"
+      ],
+      "source_text": "幕の内弁当 〔幸〕",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 18,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0884",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1198",
+      "ids": [
+        "BOOT_SJIS_1198"
+      ],
+      "source_text": "幕の内弁当 〔祝〕",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 18,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0885",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1199",
+      "ids": [
+        "BOOT_SJIS_1199"
+      ],
+      "source_text": "ブラックピラフ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0886",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1200",
+      "ids": [
+        "BOOT_SJIS_1200"
+      ],
+      "source_text": "ブラックパスタ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0887",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1201",
+      "ids": [
+        "BOOT_SJIS_1201"
+      ],
+      "source_text": "ブラックトースト",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0888",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1202",
+      "ids": [
+        "BOOT_SJIS_1202"
+      ],
+      "source_text": "ブラックスープ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0889",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1203",
+      "ids": [
+        "BOOT_SJIS_1203"
+      ],
+      "source_text": "精進弁当 〔風〕",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 16,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0890",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1204",
+      "ids": [
+        "BOOT_SJIS_1204"
+      ],
+      "source_text": "精進弁当 〔林〕",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 16,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0891",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1205",
+      "ids": [
+        "BOOT_SJIS_1205"
+      ],
+      "source_text": "精進弁当 〔火〕",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 16,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0892",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1206",
+      "ids": [
+        "BOOT_SJIS_1206"
+      ],
+      "source_text": "精進弁当 〔山〕",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 16,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0893",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1207",
+      "ids": [
+        "BOOT_SJIS_1207"
+      ],
+      "source_text": "チキンピクニック弁当",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0894",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1208",
+      "ids": [
+        "BOOT_SJIS_1208"
+      ],
+      "source_text": "ポテトピクニック弁当",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0895",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1209",
+      "ids": [
+        "BOOT_SJIS_1209"
+      ],
+      "source_text": "玉子焼きピクニック弁当",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0896",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1210",
+      "ids": [
+        "BOOT_SJIS_1210"
+      ],
+      "source_text": "ピクニックサンド弁当",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0897",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1212",
+      "ids": [
+        "BOOT_SJIS_1212"
+      ],
+      "source_text": "ワイルドステーキ弁当",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0898",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1213",
+      "ids": [
+        "BOOT_SJIS_1213"
+      ],
+      "source_text": "和風ステーキ弁当",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0899",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1214",
+      "ids": [
+        "BOOT_SJIS_1214"
+      ],
+      "source_text": "レモンステーキ弁当",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0900",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1215",
+      "ids": [
+        "BOOT_SJIS_1215"
+      ],
+      "source_text": "ごめんね弁当",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0901",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1216",
+      "ids": [
+        "BOOT_SJIS_1216"
+      ],
+      "source_text": "【コロッケ弁当】\n　食材：ジャガイモ／卵／小麦粉\n　効果：スコア２倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 67,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0902",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1217",
+      "ids": [
+        "BOOT_SJIS_1217"
+      ],
+      "source_text": "【ショウガ焼き弁当】\n　食材：豚肉／ショウガ／玉ネギ\n　効果：パワーアップ",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 73,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0903",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1218",
+      "ids": [
+        "BOOT_SJIS_1218"
+      ],
+      "source_text": "【とんかつ弁当】\n　食材：豚肉／卵／小麦粉\n　効果：スコア２倍／パワーアップ",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 75,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0904",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1219",
+      "ids": [
+        "BOOT_SJIS_1219"
+      ],
+      "source_text": "【特上すき焼き弁当】\n　食材：黒毛和牛／ネギ／秘伝のタレ\n　効果：スコア５倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 75,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0905",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1220",
+      "ids": [
+        "BOOT_SJIS_1220"
+      ],
+      "source_text": "【サケ弁当】\n　食材：サケ／卵／こんぶ\n　効果：守アップ",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 55,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0906",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1221",
+      "ids": [
+        "BOOT_SJIS_1221"
+      ],
+      "source_text": "【塩サバ弁当】\n　食材：サバ／ネギ／大根\n　効果：スコア２倍／守アップ",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 69,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0907",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1222",
+      "ids": [
+        "BOOT_SJIS_1222"
+      ],
+      "source_text": "【大トロ丼弁当】\n　食材：大トロ／米／秘伝のタレ\n　効果：スコア２倍／残り人数アップ",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 83,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0908",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1223",
+      "ids": [
+        "BOOT_SJIS_1223"
+      ],
+      "source_text": "【唐揚げ弁当】\n　食材：鶏肉／レモン／小麦粉\n　効果：特殊技＋１",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 63,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0909",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1224",
+      "ids": [
+        "BOOT_SJIS_1224"
+      ],
+      "source_text": "【北京ダック弁当】\n　食材：アヒル肉／ネギ／秘伝のタレ\n　効果：スコア３倍／残り人数アップ",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 89,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0910",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1225",
+      "ids": [
+        "BOOT_SJIS_1225"
+      ],
+      "source_text": "【極上玉子焼き弁当】\n　食材：鳥骨鶏の卵／大根／秘伝のタレ\n　効果：残り人数アップ",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 81,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0911",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1226",
+      "ids": [
+        "BOOT_SJIS_1226"
+      ],
+      "source_text": "【こんぶおにぎり弁当】\n　食材：海苔／米／こんぶ\n　効果：大工変身",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 65,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0912",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1227",
+      "ids": [
+        "BOOT_SJIS_1227"
+      ],
+      "source_text": "【サケおにぎり弁当】\n　食材：海苔／米／サケ\n　効果：大工変身／スコア２倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 73,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0913",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1228",
+      "ids": [
+        "BOOT_SJIS_1228"
+      ],
+      "source_text": "【ウメおにぎり弁当】\n　食材：海苔／米／ウメ\n　効果：大工変身／スコア３倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 73,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0914",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1229",
+      "ids": [
+        "BOOT_SJIS_1229"
+      ],
+      "source_text": "【天むす弁当】\n　食材：海苔／米／エビ\n　効果：大工変身／パワーアップ",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 69,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0915",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1230",
+      "ids": [
+        "BOOT_SJIS_1230"
+      ],
+      "source_text": "【寿司弁当〔玉子〕】\n　食材：酢／米／卵\n　効果：寿司屋変身",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 59,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0916",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1231",
+      "ids": [
+        "BOOT_SJIS_1231"
+      ],
+      "source_text": "【寿司弁当〔鉄火〕】\n　食材：酢／米／マグロ\n　効果：寿司屋変身／スコア２倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 75,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0917",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1232",
+      "ids": [
+        "BOOT_SJIS_1232"
+      ],
+      "source_text": "【寿司弁当〔エビ〕】\n　食材：酢／米／エビ\n　効果：寿司屋変身／スコア３倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 73,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0918",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1233",
+      "ids": [
+        "BOOT_SJIS_1233"
+      ],
+      "source_text": "【寿司弁当〔アナゴ〕】\n　食材：酢／米／アナゴ\n　効果：寿司屋変身／特殊技＋１",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 77,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0919",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1234",
+      "ids": [
+        "BOOT_SJIS_1234"
+      ],
+      "source_text": "【ホームラン弁当〔並〕】\n　食材：ひき肉／ケチャップ／ジャガイモ\n　効果：四番サード変身",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 87,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0920",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1235",
+      "ids": [
+        "BOOT_SJIS_1235"
+      ],
+      "source_text": "【ホームラン弁当〔逆転〕】\n　食材：ひき肉／ケチャップ／豚肉\n　効果：四番サード変身／スコア２倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 95,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0921",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1236",
+      "ids": [
+        "BOOT_SJIS_1236"
+      ],
+      "source_text": "【ホームラン弁当〔好守〕】\n　食材：ひき肉／ケチャップ／卵\n　効果：四番サード変身／スコア３倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 93,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0922",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1237",
+      "ids": [
+        "BOOT_SJIS_1237"
+      ],
+      "source_text": "【ホームラン弁当〔満塁〕】\n　食材：ひき肉／ケチャップ／エビ\n　効果：四番サード変身／特殊技＋１",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 95,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0923",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1238",
+      "ids": [
+        "BOOT_SJIS_1238"
+      ],
+      "source_text": "【天ぷら弁当〔並〕】\n　食材：エビ／小麦粉／ナス\n　効果：潜水夫変身",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 67,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0924",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1239",
+      "ids": [
+        "BOOT_SJIS_1239"
+      ],
+      "source_text": "【天ぷら弁当〔松〕】\n　食材：エビ／小麦粉／アナゴ\n　効果：潜水夫変身／スコア２倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 81,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0925",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1240",
+      "ids": [
+        "BOOT_SJIS_1240"
+      ],
+      "source_text": "【天ぷら弁当〔竹〕】\n　食材：エビ／小麦粉／シイタケ\n　効果：潜水夫変身／スコア３倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 83,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0926",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1241",
+      "ids": [
+        "BOOT_SJIS_1241"
+      ],
+      "source_text": "【天ぷら弁当〔梅〕】\n　食材：エビ／小麦粉／レンコン\n　効果：潜水夫変身／パワーアップ",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 85,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0927",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1242",
+      "ids": [
+        "BOOT_SJIS_1242"
+      ],
+      "source_text": "【ツナサンド】\n　食材：パン／玉ネギ／マグロ\n　効果：ＤＪ変身",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 61,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0928",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1243",
+      "ids": [
+        "BOOT_SJIS_1243"
+      ],
+      "source_text": "【たまごサンド】\n　食材：パン／玉ネギ／卵\n　効果：ＤＪ変身／スコア２倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 71,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0929",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1244",
+      "ids": [
+        "BOOT_SJIS_1244"
+      ],
+      "source_text": "【ハムサンド】\n　食材：パン／玉ネギ／豚肉\n　効果：ＤＪ変身／スコア３倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 71,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0930",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1245",
+      "ids": [
+        "BOOT_SJIS_1245"
+      ],
+      "source_text": "【ポテトサンド】\n　食材：パン／玉ネギ／ジャガイモ\n　効果：ＤＪ変身／特殊技＋１",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 79,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0931",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1246",
+      "ids": [
+        "BOOT_SJIS_1246"
+      ],
+      "source_text": "【幕の内弁当〔憩〕】\n　食材：レンコン／大根／卵\n　効果：落語家変身",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 67,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0932",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1247",
+      "ids": [
+        "BOOT_SJIS_1247"
+      ],
+      "source_text": "【幕の内弁当〔笑〕】\n　食材：レンコン／大根／エビ\n　効果：落語家変身／スコア２倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 81,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0933",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1248",
+      "ids": [
+        "BOOT_SJIS_1248"
+      ],
+      "source_text": "【幕の内弁当〔幸〕】\n　食材：レンコン／ニンジン／サバ\n　効果：落語家変身／スコア３倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 85,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0934",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1249",
+      "ids": [
+        "BOOT_SJIS_1249"
+      ],
+      "source_text": "【幕の内弁当〔祝〕】\n　食材：レンコン／ニンジン／鶏肉\n　効果：落語家変身／特殊技＋１",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 85,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0935",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1250",
+      "ids": [
+        "BOOT_SJIS_1250"
+      ],
+      "source_text": "【ブラックピラフ】\n　食材：イカスミ／ニンニク／米\n　効果：黒服変身",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 67,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0936",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1251",
+      "ids": [
+        "BOOT_SJIS_1251"
+      ],
+      "source_text": "【ブラックパスタ】\n　食材：イカスミ／ニンニク／小麦粉\n　効果：黒服変身／スコア２倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 83,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0937",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1252",
+      "ids": [
+        "BOOT_SJIS_1252"
+      ],
+      "source_text": "【ブラックトースト】\n　食材：イカスミ／豚肉／パン\n　効果：黒服変身／スコア３倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 79,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0938",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1253",
+      "ids": [
+        "BOOT_SJIS_1253"
+      ],
+      "source_text": "【ブラックスープ】\n　食材：イカスミ／ケチャップ／エビ\n　効果：黒服変身／パワーアップ",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 85,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0939",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1254",
+      "ids": [
+        "BOOT_SJIS_1254"
+      ],
+      "source_text": "【精進弁当〔風〕】\n　食材：シイタケ／大根／ナス\n　効果：虚無僧変身",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 67,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0940",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1255",
+      "ids": [
+        "BOOT_SJIS_1255"
+      ],
+      "source_text": "【精進弁当〔林〕】\n　食材：シイタケ／大根／ショウガ\n　効果：虚無僧変身／スコア２倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 83,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0941",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1256",
+      "ids": [
+        "BOOT_SJIS_1256"
+      ],
+      "source_text": "【精進弁当〔火〕】\n　食材：シイタケ／ニンジン／ウメ\n　効果：虚無僧変身／スコア３倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 83,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0942",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1257",
+      "ids": [
+        "BOOT_SJIS_1257"
+      ],
+      "source_text": "【精進弁当〔山〕】\n　食材：シイタケ／ニンジン／こんぶ\n　効果：虚無僧変身／パワーアップ",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 87,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0943",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1258",
+      "ids": [
+        "BOOT_SJIS_1258"
+      ],
+      "source_text": "【チキンピクニック弁当】\n　食材：リンゴ／レモン／鶏肉\n　効果：カンナちゃん変身",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 79,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0944",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1259",
+      "ids": [
+        "BOOT_SJIS_1259"
+      ],
+      "source_text": "【ポテトピクニック弁当】\n　食材：リンゴ／ケチャップ／ジャガイモ\n　効果：カンナちゃん変身／スコア２倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 101,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0945",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1260",
+      "ids": [
+        "BOOT_SJIS_1260"
+      ],
+      "source_text": "【玉子焼きピクニック弁当】\n　食材：リンゴ／ケチャップ／卵\n　効果：カンナちゃん変身／スコア３倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 95,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0946",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1261",
+      "ids": [
+        "BOOT_SJIS_1261"
+      ],
+      "source_text": "【ピクニックサンド弁当】\n　食材：リンゴ／豚肉／パン\n　効果：カンナちゃん変身／守アップ",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 87,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0947",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1262",
+      "ids": [
+        "BOOT_SJIS_1262"
+      ],
+      "source_text": "【ステーキ弁当】\n　食材：牛肉／ニンジン／ジャガイモ\n　効果：ミカ変身",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 69,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0948",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1263",
+      "ids": [
+        "BOOT_SJIS_1263"
+      ],
+      "source_text": "【ワイルドステーキ弁当】\n　食材：牛肉／豚肉／ニンニク\n　効果：ミカ変身／スコア２倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 83,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0949",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1264",
+      "ids": [
+        "BOOT_SJIS_1264"
+      ],
+      "source_text": "【和風ステーキ弁当】\n　食材：牛肉／ナス／大根\n　効果：ミカ変身／スコア３倍",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 75,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0950",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1265",
+      "ids": [
+        "BOOT_SJIS_1265"
+      ],
+      "source_text": "【レモンステーキ弁当】\n　食材：牛肉／玉ネギ／レモン\n　効果：ミカ変身／特殊技＋１",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 81,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0951",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1266",
+      "ids": [
+        "BOOT_SJIS_1266"
+      ],
+      "source_text": "【ごめんね弁当】\n　食材：ありあわせ\n　効果：スコアアップ小",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 59,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0952",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1267",
+      "ids": [
+        "BOOT_SJIS_1267"
+      ],
+      "source_text": "ジャガイモ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0953",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1268",
+      "ids": [
+        "BOOT_SJIS_1268"
+      ],
+      "source_text": "シイタケ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0954",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1269",
+      "ids": [
+        "BOOT_SJIS_1269"
+      ],
+      "source_text": "ショウガ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0955",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1270",
+      "ids": [
+        "BOOT_SJIS_1270"
+      ],
+      "source_text": "大根",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0956",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1271",
+      "ids": [
+        "BOOT_SJIS_1271"
+      ],
+      "source_text": "ネギ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0957",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1272",
+      "ids": [
+        "BOOT_SJIS_1272"
+      ],
+      "source_text": "玉ネギ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0958",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1273",
+      "ids": [
+        "BOOT_SJIS_1273"
+      ],
+      "source_text": "ナス",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0959",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1274",
+      "ids": [
+        "BOOT_SJIS_1274"
+      ],
+      "source_text": "ニンジン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0960",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1275",
+      "ids": [
+        "BOOT_SJIS_1275"
+      ],
+      "source_text": "ニンニク",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0961",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1276",
+      "ids": [
+        "BOOT_SJIS_1276"
+      ],
+      "source_text": "リンゴ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0962",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1277",
+      "ids": [
+        "BOOT_SJIS_1277"
+      ],
+      "source_text": "レモン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0963",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1278",
+      "ids": [
+        "BOOT_SJIS_1278"
+      ],
+      "source_text": "レンコン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0964",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1279",
+      "ids": [
+        "BOOT_SJIS_1279"
+      ],
+      "source_text": "ウメ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0965",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1280",
+      "ids": [
+        "BOOT_SJIS_1280"
+      ],
+      "source_text": "アナゴ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0966",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1281",
+      "ids": [
+        "BOOT_SJIS_1281"
+      ],
+      "source_text": "エビ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0967",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1282",
+      "ids": [
+        "BOOT_SJIS_1282"
+      ],
+      "source_text": "大トロ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0968",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1283",
+      "ids": [
+        "BOOT_SJIS_1283"
+      ],
+      "source_text": "サケ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0969",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1284",
+      "ids": [
+        "BOOT_SJIS_1284"
+      ],
+      "source_text": "サバ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0970",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1285",
+      "ids": [
+        "BOOT_SJIS_1285"
+      ],
+      "source_text": "マグロ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0971",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1286",
+      "ids": [
+        "BOOT_SJIS_1286"
+      ],
+      "source_text": "牛肉",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0972",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1287",
+      "ids": [
+        "BOOT_SJIS_1287"
+      ],
+      "source_text": "豚肉",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0973",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1288",
+      "ids": [
+        "BOOT_SJIS_1288"
+      ],
+      "source_text": "鶏肉",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0974",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1289",
+      "ids": [
+        "BOOT_SJIS_1289"
+      ],
+      "source_text": "黒毛和牛",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0975",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1290",
+      "ids": [
+        "BOOT_SJIS_1290"
+      ],
+      "source_text": "ひき肉",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0976",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1291",
+      "ids": [
+        "BOOT_SJIS_1291"
+      ],
+      "source_text": "アヒルの肉",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0977",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1292",
+      "ids": [
+        "BOOT_SJIS_1292"
+      ],
+      "source_text": "米",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0978",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1293",
+      "ids": [
+        "BOOT_SJIS_1293"
+      ],
+      "source_text": "小麦粉",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0979",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1294",
+      "ids": [
+        "BOOT_SJIS_1294"
+      ],
+      "source_text": "パン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0980",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1295",
+      "ids": [
+        "BOOT_SJIS_1295"
+      ],
+      "source_text": "ケチャップ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0981",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1296",
+      "ids": [
+        "BOOT_SJIS_1296"
+      ],
+      "source_text": "酢",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0982",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1297",
+      "ids": [
+        "BOOT_SJIS_1297"
+      ],
+      "source_text": "海苔",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0983",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1298",
+      "ids": [
+        "BOOT_SJIS_1298"
+      ],
+      "source_text": "こんぶ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0984",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1299",
+      "ids": [
+        "BOOT_SJIS_1299"
+      ],
+      "source_text": "イカスミ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0985",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1300",
+      "ids": [
+        "BOOT_SJIS_1300"
+      ],
+      "source_text": "卵",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0986",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1301",
+      "ids": [
+        "BOOT_SJIS_1301"
+      ],
+      "source_text": "烏骨鶏の卵",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0987",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1302",
+      "ids": [
+        "BOOT_SJIS_1302"
+      ],
+      "source_text": "秘伝のタレ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0988",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1303",
+      "ids": [
+        "BOOT_SJIS_1303"
+      ],
+      "source_text": "コロッケやポテトサンドなど幅広く使える\n常備しておきたい食材です\n$c0エリア：$f1 $f3 $f8$cf",
+      "tokens": [
+        "$c0",
+        "$f1",
+        "$f3",
+        "$f8",
+        "$cf"
+      ],
+      "newline_count": 2,
+      "min_slot_bytes": 90,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0989",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1304",
+      "ids": [
+        "BOOT_SJIS_1304"
+      ],
+      "source_text": "食材としてポピュラーなキノコ\n精進料理によく合います\n$c0エリア：$f3 $f8 $fa$cf",
+      "tokens": [
+        "$c0",
+        "$f3",
+        "$f8",
+        "$fa",
+        "$cf"
+      ],
+      "newline_count": 2,
+      "min_slot_bytes": 78,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0990",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1305",
+      "ids": [
+        "BOOT_SJIS_1305"
+      ],
+      "source_text": "豚肉のショウガ焼きは\nごはんのおかずとして大人気です\n$c0エリア：$f3 $f7$cf",
+      "tokens": [
+        "$c0",
+        "$f3",
+        "$f7",
+        "$cf"
+      ],
+      "newline_count": 2,
+      "min_slot_bytes": 74,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0991",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1306",
+      "ids": [
+        "BOOT_SJIS_1306"
+      ],
+      "source_text": "すりおろした大根は玉子焼きや\n焼き魚などのつけあわせに最適です\n$c0エリア：$f2 $f3$cf",
+      "tokens": [
+        "$c0",
+        "$f2",
+        "$f3",
+        "$cf"
+      ],
+      "newline_count": 2,
+      "min_slot_bytes": 84,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0992",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1307",
+      "ids": [
+        "BOOT_SJIS_1307"
+      ],
+      "source_text": "シャキシャキの食感が楽しいネギ\nすき焼きに入れて食べたい食材です\n$c0エリア：$f3 $f7$cf",
+      "tokens": [
+        "$c0",
+        "$f3",
+        "$f7",
+        "$cf"
+      ],
+      "newline_count": 2,
+      "min_slot_bytes": 86,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0993",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1308",
+      "ids": [
+        "BOOT_SJIS_1308"
+      ],
+      "source_text": "切ると涙がこぼれる食材\nサンドイッチの具によく使われます\n$c0エリア：$f2 $f3 $f4$cf",
+      "tokens": [
+        "$c0",
+        "$f2",
+        "$f3",
+        "$f4",
+        "$cf"
+      ],
+      "newline_count": 2,
+      "min_slot_bytes": 82,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0994",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1309",
+      "ids": [
+        "BOOT_SJIS_1309"
+      ],
+      "source_text": "野菜天ぷらとして揚げるほか\nステーキに添えるのにも使える食材\n$c0エリア：$f3 $f7$cf",
+      "tokens": [
+        "$c0",
+        "$f3",
+        "$f7",
+        "$cf"
+      ],
+      "newline_count": 2,
+      "min_slot_bytes": 82,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0995",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1310",
+      "ids": [
+        "BOOT_SJIS_1310"
+      ],
+      "source_text": "カロチンがたっぷり入った健康野菜\n煮物やステーキのつけあわせに使います\n$c0エリア：$f2 $f3$cf",
+      "tokens": [
+        "$c0",
+        "$f2",
+        "$f3",
+        "$cf"
+      ],
+      "newline_count": 2,
+      "min_slot_bytes": 92,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0996",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1311",
+      "ids": [
+        "BOOT_SJIS_1311"
+      ],
+      "source_text": "香りのよい生ニンニク\nステーキやパスタの味付けに使います\n$c0エリア：$f3 $f7 $f9$cf",
+      "tokens": [
+        "$c0",
+        "$f3",
+        "$f7",
+        "$f9",
+        "$cf"
+      ],
+      "newline_count": 2,
+      "min_slot_bytes": 82,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0997",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1312",
+      "ids": [
+        "BOOT_SJIS_1312"
+      ],
+      "source_text": "ウサギの形に切ったリンゴがあれば\nピクニックのお弁当が楽しくなります\n$c0エリア：$f3 $fa $fb$cf",
+      "tokens": [
+        "$c0",
+        "$f3",
+        "$fa",
+        "$fb",
+        "$cf"
+      ],
+      "newline_count": 2,
+      "min_slot_bytes": 94,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0998",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1313",
+      "ids": [
+        "BOOT_SJIS_1313"
+      ],
+      "source_text": "レモンの酸味が料理の味をひきしめます\nステーキなど肉料理にかけて使います\n$c0エリア：$f2 $f3 $f7$cf",
+      "tokens": [
+        "$c0",
+        "$f2",
+        "$f3",
+        "$f7",
+        "$cf"
+      ],
+      "newline_count": 2,
+      "min_slot_bytes": 98,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0999",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1314",
+      "ids": [
+        "BOOT_SJIS_1314"
+      ],
+      "source_text": "キュートな穴のあいた食材\n煮物や天ぷらにして食べられます\n$c0エリア：$f3 $f5 $f9$cf",
+      "tokens": [
+        "$c0",
+        "$f3",
+        "$f5",
+        "$f9",
+        "$cf"
+      ],
+      "newline_count": 2,
+      "min_slot_bytes": 82,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1000",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1315",
+      "ids": [
+        "BOOT_SJIS_1315"
+      ],
+      "source_text": "おにぎりの具といえばやはりこれ\n日本の伝統的な保存食です\n$c0エリア：$f3 $f7$cf",
+      "tokens": [
+        "$c0",
+        "$f3",
+        "$f7",
+        "$cf"
+      ],
+      "newline_count": 2,
+      "min_slot_bytes": 78,
+      "code_only": false,
+      "translation": ""
+    }
+  ]
+}

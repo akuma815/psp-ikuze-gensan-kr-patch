@@ -1,0 +1,1885 @@
+{
+  "batch_id": "batch_11",
+  "count": 125,
+  "items": [
+    {
+      "uid": "U1251",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1542",
+      "ids": [
+        "BOOT_SJIS_1542"
+      ],
+      "source_text": "「静かな環境で働きたい」との\n本人の希望により遊園地から\n配属転換となりました。\n今後のやる気が期待されます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 108,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1252",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1543",
+      "ids": [
+        "BOOT_SJIS_1543"
+      ],
+      "source_text": "静かな場所が良いったって…。\n天井の裏はせますぎるだろう！\nしかもずっと逆さまなんて…。\n誰か早く降ろしてくれー！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 112,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1253",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1544",
+      "ids": [
+        "BOOT_SJIS_1544"
+      ],
+      "source_text": "クロモク組車イス運搬作業員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1254",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1545",
+      "ids": [
+        "BOOT_SJIS_1545"
+      ],
+      "source_text": "ビル　若松",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1255",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1546",
+      "ids": [
+        "BOOT_SJIS_1546"
+      ],
+      "source_text": "２２",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1256",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1547",
+      "ids": [
+        "BOOT_SJIS_1547"
+      ],
+      "source_text": "整体\n健康器具集め",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 18,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1257",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1548",
+      "ids": [
+        "BOOT_SJIS_1548"
+      ],
+      "source_text": "前職が引越し屋だったため\n荷物の上げ下げが得意技です。\n重い荷物を運びたい時は\n彼に頼むとよいでしょう。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 102,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1258",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1549",
+      "ids": [
+        "BOOT_SJIS_1549"
+      ],
+      "source_text": "ぐっ、引越し屋をやめた理由は\n腰を痛めたからだったのに！\n重い物ばかり持たせやがって！\nは、早く誰か助けてくれー！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 112,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1259",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1550",
+      "ids": [
+        "BOOT_SJIS_1550"
+      ],
+      "source_text": "クロモク組自縛霊作業員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1260",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1551",
+      "ids": [
+        "BOOT_SJIS_1551"
+      ],
+      "source_text": "磯村　寿三郎",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1261",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1553",
+      "ids": [
+        "BOOT_SJIS_1553"
+      ],
+      "source_text": "温泉めぐり",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1262",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1554",
+      "ids": [
+        "BOOT_SJIS_1554"
+      ],
+      "source_text": "顔色の悪さを利用して\n幽霊のふりをしてはぬれた床に\n電気を流して喜んでいます。\nまさに本人には天職でしょう。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 106,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1263",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1555",
+      "ids": [
+        "BOOT_SJIS_1555"
+      ],
+      "source_text": "床が水びたしのせいなのか…。\nゴホゴホッ…。寒いよ…。\nこの顔色は元からじゃなくて\nカゼひいちゃったんだよー！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 108,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1264",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1556",
+      "ids": [
+        "BOOT_SJIS_1556"
+      ],
+      "source_text": "クロモク組怪異作業員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1265",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1557",
+      "ids": [
+        "BOOT_SJIS_1557"
+      ],
+      "source_text": "ポルター　佐藤",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1266",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1559",
+      "ids": [
+        "BOOT_SJIS_1559"
+      ],
+      "source_text": "手品",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1267",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1560",
+      "ids": [
+        "BOOT_SJIS_1560"
+      ],
+      "source_text": "人をおどろかすのが大好きで\n元は手品師をしていました。\nポルター佐藤というのは\nその時の芸名だそうです。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 102,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1268",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1561",
+      "ids": [
+        "BOOT_SJIS_1561"
+      ],
+      "source_text": "捨てたはずの手品だが\nポルター佐藤、復活だ。\n今度は「お化け」ってネタで\n見事にだましきってやるぜ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 98,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1269",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1562",
+      "ids": [
+        "BOOT_SJIS_1562"
+      ],
+      "source_text": "クロモク組研究機械",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1270",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1563",
+      "ids": [
+        "BOOT_SJIS_1563"
+      ],
+      "source_text": "ドクトルタナベ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1271",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1564",
+      "ids": [
+        "BOOT_SJIS_1564"
+      ],
+      "source_text": "開発６ヶ月",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1272",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1565",
+      "ids": [
+        "BOOT_SJIS_1565"
+      ],
+      "source_text": "送風\n通電",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 10,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1273",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1566",
+      "ids": [
+        "BOOT_SJIS_1566"
+      ],
+      "source_text": "Ｄｒ．パラレルが開発した\n新型マシーンです。\n博士が寝る間も惜しんで\n開発した超力作だそうです。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 94,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1274",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1567",
+      "ids": [
+        "BOOT_SJIS_1567"
+      ],
+      "source_text": "まさか老骨にムチ打って\n作ったマシーンを田村の倅に\n破壊されるとは…くーっ…！\n（Ｄｒ．パラレル談）",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 98,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1275",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1568",
+      "ids": [
+        "BOOT_SJIS_1568"
+      ],
+      "source_text": "クロモク組マスコット",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1276",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1570",
+      "ids": [
+        "BOOT_SJIS_1570"
+      ],
+      "source_text": "１９",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1277",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1571",
+      "ids": [
+        "BOOT_SJIS_1571"
+      ],
+      "source_text": "流し打ち\nヒットエンドラン",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 26,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1278",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1572",
+      "ids": [
+        "BOOT_SJIS_1572"
+      ],
+      "source_text": "元は甲子園目指す球児でした。\nそのため野球場で暴れるのは\nあまり気乗りしない様子ですが\nバットの扱いは見事です。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 110,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1279",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1573",
+      "ids": [
+        "BOOT_SJIS_1573"
+      ],
+      "source_text": "正々堂々と試合がしたい。\n俺の一打で試合を決めたい。\nだが俺はクロモク組社員…。\n許せよ、チェストーッ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 102,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1280",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1574",
+      "ids": [
+        "BOOT_SJIS_1574"
+      ],
+      "source_text": "クロモク組二塁手",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1281",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1575",
+      "ids": [
+        "BOOT_SJIS_1575"
+      ],
+      "source_text": "原井　卓夫",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1282",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1577",
+      "ids": [
+        "BOOT_SJIS_1577"
+      ],
+      "source_text": "チームプレー\nラフプレー",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 24,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1283",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1578",
+      "ids": [
+        "BOOT_SJIS_1578"
+      ],
+      "source_text": "熱血漢らしい性格の男です。\nチームの勝利のためなら\n自分の犠牲も気にせず\n相手の犠牲も気にしません。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 98,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1284",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1579",
+      "ids": [
+        "BOOT_SJIS_1579"
+      ],
+      "source_text": "たとえラフプレーと呼ばれても\n勝利のためなら全力をつくす！\n絶対に本塁には進ません！\n俺のスパイクは痛てぇぜ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 108,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1285",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1580",
+      "ids": [
+        "BOOT_SJIS_1580"
+      ],
+      "source_text": "クロモク組ピッチングマシン係",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1286",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1581",
+      "ids": [
+        "BOOT_SJIS_1581"
+      ],
+      "source_text": "厚木　智仁",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1287",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1583",
+      "ids": [
+        "BOOT_SJIS_1583"
+      ],
+      "source_text": "デッドボール",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1288",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1584",
+      "ids": [
+        "BOOT_SJIS_1584"
+      ],
+      "source_text": "Ｄｒ．パラレルが開発した\n極悪ピッチングマシーンを駆り\n対戦相手に悪球をぶつけては\n故障者を続出させています。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 108,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1289",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1585",
+      "ids": [
+        "BOOT_SJIS_1585"
+      ],
+      "source_text": "わざと当ててるだって？\n一流の打者は避ける技術も\n一流なんだよ！　\n当たっちまう奴がヘボなのさ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 94,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1290",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1586",
+      "ids": [
+        "BOOT_SJIS_1586"
+      ],
+      "source_text": "クロモク組捕手・主将",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1291",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1587",
+      "ids": [
+        "BOOT_SJIS_1587"
+      ],
+      "source_text": "大森　弁慶（ビッグ弁）　",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1292",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1588",
+      "ids": [
+        "BOOT_SJIS_1588"
+      ],
+      "source_text": "３２",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1293",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1589",
+      "ids": [
+        "BOOT_SJIS_1589"
+      ],
+      "source_text": "他人のバットを集める",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1294",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1590",
+      "ids": [
+        "BOOT_SJIS_1590"
+      ],
+      "source_text": "自らを弁慶の子孫と名乗り\n千本のバットを集めるという\n野望に燃えているそうです。\nすでに９９９本を集めたとか。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 108,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1295",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1591",
+      "ids": [
+        "BOOT_SJIS_1591"
+      ],
+      "source_text": "ワシは弁慶の子孫じゃ！\nゆえに先祖から引き継いだ夢\n千本刀を集めるんじゃい！\n現代の刀…そう、バットをな！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 104,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1296",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1592",
+      "ids": [
+        "BOOT_SJIS_1592"
+      ],
+      "source_text": "ニセ　ビリー・ザ・ホッパー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1297",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1594",
+      "ids": [
+        "BOOT_SJIS_1594"
+      ],
+      "source_text": "４２",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1298",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1595",
+      "ids": [
+        "BOOT_SJIS_1595"
+      ],
+      "source_text": "家族旅行",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1299",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1596",
+      "ids": [
+        "BOOT_SJIS_1596"
+      ],
+      "source_text": "クロモク組で最も着ぐるみが\n似合う男として選ばれた結果\n遊園地への派遣が決定。\n大抜擢と言えるでしょう。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 102,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1300",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1597",
+      "ids": [
+        "BOOT_SJIS_1597"
+      ],
+      "source_text": "ぴょーん、ぴょーん。\n…この姿、女房子どもにだけは\n見られませんように…。\nぴょーん、ぴょーん…。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 96,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1301",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1598",
+      "ids": [
+        "BOOT_SJIS_1598"
+      ],
+      "source_text": "ニセ　フライングポーク",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1302",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1601",
+      "ids": [
+        "BOOT_SJIS_1601"
+      ],
+      "source_text": "ギャンブル全般",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1303",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1602",
+      "ids": [
+        "BOOT_SJIS_1602"
+      ],
+      "source_text": "浮き沈みの激しい人生を\n送ってきたと本人は語りますが\nその割には苦労知らずで\n浮ついた発言が目立ちます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 102,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1304",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1603",
+      "ids": [
+        "BOOT_SJIS_1603"
+      ],
+      "source_text": "パッとしない遊園地だな…。\n俺がここの支配人だったら\nカジノに改造して絶対に\n大もうけできるのになあ…！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 102,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1305",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1604",
+      "ids": [
+        "BOOT_SJIS_1604"
+      ],
+      "source_text": "ニセ　ジェントルチャッピー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1306",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1608",
+      "ids": [
+        "BOOT_SJIS_1608"
+      ],
+      "source_text": "長時間メリーゴーランドに\n乗り続けても目を回さず\n「脅威の三半規管を持つ男」と\n現場で呼ばれているようです。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 106,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1307",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1609",
+      "ids": [
+        "BOOT_SJIS_1609"
+      ],
+      "source_text": "いい加減、回ってるのにも\n飽きてきたなあ。\n遊園地は騒がしすぎるし\n次は静かな場所で働きたいぜ。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 94,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1308",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1610",
+      "ids": [
+        "BOOT_SJIS_1610"
+      ],
+      "source_text": "ニセ　キャプテンピギー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1309",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1612",
+      "ids": [
+        "BOOT_SJIS_1612"
+      ],
+      "source_text": "３８",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1310",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1613",
+      "ids": [
+        "BOOT_SJIS_1613"
+      ],
+      "source_text": "幸せな過去にひたる",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1311",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1614",
+      "ids": [
+        "BOOT_SJIS_1614"
+      ],
+      "source_text": "最近、休みがとれないうちに\n彼女にフラれたようです。\nクロモク組の見合い相談所を\n近々、紹介する予定です。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 104,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1312",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1615",
+      "ids": [
+        "BOOT_SJIS_1615"
+      ],
+      "source_text": "遊園地…。　観覧車…。\n彼女とも乗ったっけなあ…。\nぐぅ！　腹が立ってきたぜ！\nカップルなんて邪魔してやる！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 106,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1313",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1616",
+      "ids": [
+        "BOOT_SJIS_1616"
+      ],
+      "source_text": "クロモク組巨大マスコット",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1314",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1617",
+      "ids": [
+        "BOOT_SJIS_1617"
+      ],
+      "source_text": "ケーアール",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1315",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1618",
+      "ids": [
+        "BOOT_SJIS_1618"
+      ],
+      "source_text": "使用２年目",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1316",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1619",
+      "ids": [
+        "BOOT_SJIS_1619"
+      ],
+      "source_text": "とびはねる",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1317",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1620",
+      "ids": [
+        "BOOT_SJIS_1620"
+      ],
+      "source_text": "遊園地の巨大マスコットを\n戦闘用に改造した物です。\n攻撃力が上がると同時に\n子どもの人気が下がりました。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 102,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1318",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1621",
+      "ids": [
+        "BOOT_SJIS_1621"
+      ],
+      "source_text": "プシュー…\n（空気がもれる音）",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 30,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1319",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1622",
+      "ids": [
+        "BOOT_SJIS_1622"
+      ],
+      "source_text": "隕石",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1320",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1623",
+      "ids": [
+        "BOOT_SJIS_1623"
+      ],
+      "source_text": "隕　石",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1321",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1624",
+      "ids": [
+        "BOOT_SJIS_1624"
+      ],
+      "source_text": "４６億年",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1322",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1625",
+      "ids": [
+        "BOOT_SJIS_1625"
+      ],
+      "source_text": "墜落",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1323",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1626",
+      "ids": [
+        "BOOT_SJIS_1626"
+      ],
+      "source_text": "宇宙をただよう小隕石です。\nぶつかることで分裂し\n宇宙のゴミ問題を\n悪化させることでしょう。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 90,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1324",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1627",
+      "ids": [
+        "BOOT_SJIS_1627"
+      ],
+      "source_text": "…。\n（宇宙空間を突き進んでいる）",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 34,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1325",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1628",
+      "ids": [
+        "BOOT_SJIS_1628"
+      ],
+      "source_text": "巨大隕石",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1326",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1629",
+      "ids": [
+        "BOOT_SJIS_1629"
+      ],
+      "source_text": "巨大　隕石",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1327",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1630",
+      "ids": [
+        "BOOT_SJIS_1630"
+      ],
+      "source_text": "地球まで７分",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1328",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1631",
+      "ids": [
+        "BOOT_SJIS_1631"
+      ],
+      "source_text": "衝突",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1329",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1632",
+      "ids": [
+        "BOOT_SJIS_1632"
+      ],
+      "source_text": "こ、こんな巨大な隕石が\nもし地球に迫ってきたら…。\nピンチの時はぜひ我が社の\nシェルターをご購入ください。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 104,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1330",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1633",
+      "ids": [
+        "BOOT_SJIS_1633"
+      ],
+      "source_text": "…！\n（地球に激突するルートを\n　確実に進んで行っている）",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 57,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1331",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1634",
+      "ids": [
+        "BOOT_SJIS_1634"
+      ],
+      "source_text": "クロモク組ダン専用ロボ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1332",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1635",
+      "ids": [
+        "BOOT_SJIS_1635"
+      ],
+      "source_text": "マイトダーン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1333",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1636",
+      "ids": [
+        "BOOT_SJIS_1636"
+      ],
+      "source_text": "テスト初日",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1334",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1637",
+      "ids": [
+        "BOOT_SJIS_1637"
+      ],
+      "source_text": "ビーム剣道\n波動砲",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 18,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1335",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1638",
+      "ids": [
+        "BOOT_SJIS_1638"
+      ],
+      "source_text": "Ｄｒ．パラレルの最高傑作。\n八波ダン専用ロボです。\n異世界の技術を使って\n性能を極限まで上げています。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 100,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1336",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1639",
+      "ids": [
+        "BOOT_SJIS_1639"
+      ],
+      "source_text": "宿命のライバル同士\n決着をつける時が来たな！\n源三！　覚悟しやがれ！\n（パイロット八波ダン談）",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 92,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1337",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1640",
+      "ids": [
+        "BOOT_SJIS_1640"
+      ],
+      "source_text": "クロモク組人型ミサイル工作機",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1338",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1641",
+      "ids": [
+        "BOOT_SJIS_1641"
+      ],
+      "source_text": "タブ・ロックン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1339",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1642",
+      "ids": [
+        "BOOT_SJIS_1642"
+      ],
+      "source_text": "２号機",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1340",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1643",
+      "ids": [
+        "BOOT_SJIS_1643"
+      ],
+      "source_text": "空中浮遊",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1341",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1644",
+      "ids": [
+        "BOOT_SJIS_1644"
+      ],
+      "source_text": "Ｄｒ．パラレルが開発した\n人型ミサイル工作機です。\n火力と頑丈さが売りで\n百人乗っても壊れません。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 96,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1342",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1645",
+      "ids": [
+        "BOOT_SJIS_1645"
+      ],
+      "source_text": "隕石もクロモク組の敵も\nどっちも粉々にしてやるぜ！\nこの宇宙に散りな！\n（パイロット鶴田　橋雄談）",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 96,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1343",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1646",
+      "ids": [
+        "BOOT_SJIS_1646"
+      ],
+      "source_text": "～各マップの敵情報を見ることが出来ます～",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 41,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1344",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1647",
+      "ids": [
+        "BOOT_SJIS_1647"
+      ],
+      "source_text": "Ｎｏ．",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1345",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1648",
+      "ids": [
+        "BOOT_SJIS_1648"
+      ],
+      "source_text": "趣味・特技",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1346",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1649",
+      "ids": [
+        "BOOT_SJIS_1649"
+      ],
+      "source_text": "人事のコメント",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1347",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1650",
+      "ids": [
+        "BOOT_SJIS_1650"
+      ],
+      "source_text": "自己ＰＲ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1348",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1652",
+      "ids": [
+        "BOOT_SJIS_1652"
+      ],
+      "source_text": "を\n手に入れました",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 18,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1349",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1653",
+      "ids": [
+        "BOOT_SJIS_1653"
+      ],
+      "source_text": "職業「$e0」追加！\nヘルプに項目が追加されました！",
+      "tokens": [
+        "$e0"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 49,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1350",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1654",
+      "ids": [
+        "BOOT_SJIS_1654"
+      ],
+      "source_text": "ミカに「おまかせ」して\nつくってもらうお弁当です",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1351",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1655",
+      "ids": [
+        "BOOT_SJIS_1655"
+      ],
+      "source_text": "現在の職業に変身する弁当は\n選択できません",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 42,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1352",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1657",
+      "ids": [
+        "BOOT_SJIS_1657"
+      ],
+      "source_text": "「吹江湾海中」では変身できません",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1353",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1658",
+      "ids": [
+        "BOOT_SJIS_1658"
+      ],
+      "source_text": "「地球上空５００ｋｍ」では変身\nできません",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 42,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1354",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1659",
+      "ids": [
+        "BOOT_SJIS_1659"
+      ],
+      "source_text": "この食材は持っていません",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1355",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1660",
+      "ids": [
+        "BOOT_SJIS_1660"
+      ],
+      "source_text": "部乱目",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1356",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1661",
+      "ids": [
+        "BOOT_SJIS_1661"
+      ],
+      "source_text": "交差点",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1357",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1662",
+      "ids": [
+        "BOOT_SJIS_1662"
+      ],
+      "source_text": "遊園地",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1358",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1663",
+      "ids": [
+        "BOOT_SJIS_1663"
+      ],
+      "source_text": "飲食店",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1359",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1664",
+      "ids": [
+        "BOOT_SJIS_1664"
+      ],
+      "source_text": "テレビ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1360",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1665",
+      "ids": [
+        "BOOT_SJIS_1665"
+      ],
+      "source_text": "海中",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1361",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1666",
+      "ids": [
+        "BOOT_SJIS_1666"
+      ],
+      "source_text": "球場",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1362",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1667",
+      "ids": [
+        "BOOT_SJIS_1667"
+      ],
+      "source_text": "病院跡",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1363",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1668",
+      "ids": [
+        "BOOT_SJIS_1668"
+      ],
+      "source_text": "海岸",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1364",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1669",
+      "ids": [
+        "BOOT_SJIS_1669"
+      ],
+      "source_text": "寄席",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1365",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1670",
+      "ids": [
+        "BOOT_SJIS_1670"
+      ],
+      "source_text": "本社ビル",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1366",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1671",
+      "ids": [
+        "BOOT_SJIS_1671"
+      ],
+      "source_text": "宇宙",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1367",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1672",
+      "ids": [
+        "BOOT_SJIS_1672"
+      ],
+      "source_text": "お弁当",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1368",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1673",
+      "ids": [
+        "BOOT_SJIS_1673"
+      ],
+      "source_text": "メニューに戻りますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1369",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1676",
+      "ids": [
+        "BOOT_SJIS_1676"
+      ],
+      "source_text": "こんにちは　源さん",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1370",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1677",
+      "ids": [
+        "BOOT_SJIS_1677"
+      ],
+      "source_text": "今から出かけるの？\nじゃあ、お弁当つくってあげるね",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1371",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1678",
+      "ids": [
+        "BOOT_SJIS_1678"
+      ],
+      "source_text": "よーし　おいしいお弁当をつくろうっと",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 37,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1372",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1679",
+      "ids": [
+        "BOOT_SJIS_1679"
+      ],
+      "source_text": "お弁当が欲しいの？\nしょうがないなあ　つくってあげるね",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1373",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1680",
+      "ids": [
+        "BOOT_SJIS_1680"
+      ],
+      "source_text": "あっ、源さん　今から出かけるの？\nじゃあ、お弁当をつくってあげるね",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1374",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1681",
+      "ids": [
+        "BOOT_SJIS_1681"
+      ],
+      "source_text": "お弁当はどこでも食べられるようにして\nおくから、おなかがすいたら食べてね",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 72,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1375",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1682",
+      "ids": [
+        "BOOT_SJIS_1682"
+      ],
+      "source_text": "お弁当は、ステージで$b4を押すと\n食べることができます",
+      "tokens": [
+        "$b4"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 53,
+      "code_only": false,
+      "translation": ""
+    }
+  ]
+}

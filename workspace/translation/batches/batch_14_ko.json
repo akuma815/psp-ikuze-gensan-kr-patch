@@ -1,0 +1,800 @@
+{
+  "batch_id": "batch_14",
+  "count": 52,
+  "items": [
+    {
+      "uid": "U1626",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0018",
+      "ids": [
+        "M_09_01_01_0018",
+        "M_09_01_01_0022"
+      ],
+      "source_text": "へぇ～",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "헤에~"
+    },
+    {
+      "uid": "U1627",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0019",
+      "ids": [
+        "M_09_01_01_0019",
+        "M_09_01_01_0024"
+      ],
+      "source_text": "かっこい～",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "멋지다~"
+    },
+    {
+      "uid": "U1628",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0020",
+      "ids": [
+        "M_09_01_01_0020",
+        "M_09_01_01_0026"
+      ],
+      "source_text": "フェンス！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "펜스!"
+    },
+    {
+      "uid": "U1629",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0028",
+      "ids": [
+        "M_09_01_01_0028"
+      ],
+      "source_text": "和尚（おしょう）が二人で…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": "주지 스님이 둘이면…"
+    },
+    {
+      "uid": "U1630",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0029",
+      "ids": [
+        "M_09_01_01_0029",
+        "M_09_01_01_0033"
+      ],
+      "source_text": "ダブルお坊さん",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": "더블 스님"
+    },
+    {
+      "uid": "U1631",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0030",
+      "ids": [
+        "M_09_01_01_0030"
+      ],
+      "source_text": "和尚と和尚",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "스님과 스님"
+    },
+    {
+      "uid": "U1632",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0031",
+      "ids": [
+        "M_09_01_01_0031"
+      ],
+      "source_text": "和尚がツー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "주지 투(주짓수)!"
+    },
+    {
+      "uid": "U1633",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0035",
+      "ids": [
+        "M_09_01_01_0035"
+      ],
+      "source_text": "和尚（おしょう）と和尚",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": "스님과 스님"
+    },
+    {
+      "uid": "U1634",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0037",
+      "ids": [
+        "M_09_01_01_0037"
+      ],
+      "source_text": "和尚（おしょう）がツー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": "주지 투(주짓수)!"
+    },
+    {
+      "uid": "U1635",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0039",
+      "ids": [
+        "M_09_01_01_0039"
+      ],
+      "source_text": "えっ、何だって！？　魚が驚いたって！？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": "어, 뭐라고!? 물고기가 놀랐다고!?"
+    },
+    {
+      "uid": "U1636",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0040",
+      "ids": [
+        "M_09_01_01_0040",
+        "M_09_01_01_0044"
+      ],
+      "source_text": "ウォー！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "우오오!"
+    },
+    {
+      "uid": "U1637",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0041",
+      "ids": [
+        "M_09_01_01_0041",
+        "M_09_01_01_0046"
+      ],
+      "source_text": "ギョ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "어?!"
+    },
+    {
+      "uid": "U1638",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0042",
+      "ids": [
+        "M_09_01_01_0042",
+        "M_09_01_01_0048"
+      ],
+      "source_text": "オー、フィッシュ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": "오, 피시"
+    },
+    {
+      "uid": "U1639",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0050",
+      "ids": [
+        "M_09_01_01_0050"
+      ],
+      "source_text": "おっ、受けてる　受けてる\nこの調子で次の小噺に…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": "오, 먹히는데, 먹혀!\n이 기세로 다음 만담을…"
+    },
+    {
+      "uid": "U1640",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0052",
+      "ids": [
+        "M_09_01_01_0052"
+      ],
+      "source_text": "うっ、どうしたことだいっ？\nスベッちまったか…\nええい、それでも気合を入れて次の小噺に…",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 87,
+      "code_only": false,
+      "translation": "윽, 어찌 된 일이야?\n썰렁했나 보군…\n에잇, 그래도 기합을 넣고 다음 만담을…"
+    },
+    {
+      "uid": "U1641",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0053",
+      "ids": [
+        "M_09_01_01_0053"
+      ],
+      "source_text": "油にすべると、ネタもすべったことになり\n客が怒って物を投げてくるぞ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 68,
+      "code_only": false,
+      "translation": "기름에 미끄러지면 개그도 썰렁해져서\n손님들이 화가 나 물건을 던진다!"
+    },
+    {
+      "uid": "U1642",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "first_id": "M_10_01_01_0002",
+      "ids": [
+        "M_10_01_01_0002"
+      ],
+      "source_text": "くそっ　今日はこのへんにしといたる！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 37,
+      "code_only": false,
+      "translation": "제길, 오늘은 이쯤에서 봐주마!"
+    },
+    {
+      "uid": "U1643",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "first_id": "M_10_01_01_0004",
+      "ids": [
+        "M_10_01_01_0004"
+      ],
+      "source_text": "こんな時のために\n脱出用ロケットを用意しといたんや",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": "이럴 때를 대비해서\n탈출용 로켓을 준비해 뒀다 아이가!"
+    },
+    {
+      "uid": "U1644",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "first_id": "M_10_01_01_0006",
+      "ids": [
+        "M_10_01_01_0006"
+      ],
+      "source_text": "な、なんや？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "뭐, 뭐꼬?"
+    },
+    {
+      "uid": "U1645",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "first_id": "M_10_01_01_0008",
+      "ids": [
+        "M_10_01_01_0008"
+      ],
+      "source_text": "ど、どうなってるの？　きゃーっ\n源さん　助けてーっ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": "어, 어떻게 된 거야? 꺄악!\n겐씨, 도와줘!"
+    },
+    {
+      "uid": "U1646",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "first_id": "M_10_01_01_0010",
+      "ids": [
+        "M_10_01_01_0010"
+      ],
+      "source_text": "あ～っ！　ワイまだ乗っとらんぞ！\n戻らんかい！　返さんかいボケ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": "아악! 내 아직 안 탔다 아이가!\n안 돌아오나! 돌려줘라, 이 바보야!"
+    },
+    {
+      "uid": "U1647",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "first_id": "M_10_01_01_0012",
+      "ids": [
+        "M_10_01_01_0012"
+      ],
+      "source_text": "カ、カンナちゃん！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "카, 칸나 양!"
+    },
+    {
+      "uid": "U1648",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "first_id": "M_10_01_01_0014",
+      "ids": [
+        "M_10_01_01_0014"
+      ],
+      "source_text": "こうしちゃいられねえ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": "이러고 있을 때가 아니야!"
+    },
+    {
+      "uid": "U1649",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "first_id": "M_10_01_01_0016",
+      "ids": [
+        "M_10_01_01_0016"
+      ],
+      "source_text": "あ、あれ？\nなんやよう分からんが、助かった…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 44,
+      "code_only": false,
+      "translation": "어, 어라?\n뭔진 잘 모르겠지만 살았네…"
+    },
+    {
+      "uid": "U1650",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "first_id": "M_10_01_01_0017",
+      "ids": [
+        "M_10_01_01_0017"
+      ],
+      "source_text": "敵の機体の攻撃が手薄な場所を見つけろ\n意外な場所が安全かもしれないぞ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 70,
+      "code_only": false,
+      "translation": "적 기체의 공격이 뜸한 곳을 찾아라!\n의외의 장소가 안전할지도 모른다!"
+    },
+    {
+      "uid": "U1651",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "first_id": "M_10_01_01_0018",
+      "ids": [
+        "M_10_01_01_0018"
+      ],
+      "source_text": "巨大なミサイルをぶっ飛ばし返せ！\n赤い枠のミサイルはぶっ飛ばせるぞ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 68,
+      "code_only": false,
+      "translation": "거대한 미사일을 날려 되받아쳐라!\n빨간 테두리 미사일은 날려 보낼 수 있다!"
+    },
+    {
+      "uid": "U1652",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "first_id": "M_10_01_01_0019",
+      "ids": [
+        "M_10_01_01_0019"
+      ],
+      "source_text": "迫ってくるガス玉を壊しつつ\n中央の制御装置にダメージを与えろ！\n",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 63,
+      "code_only": false,
+      "translation": "다가오는 가스 방울을 부수면서\n중앙의 제어 장치에 대미지를 입혀라!\n"
+    },
+    {
+      "uid": "U1653",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "first_id": "M_10_01_01_0020",
+      "ids": [
+        "M_10_01_01_0020"
+      ],
+      "source_text": "やっかいな警棒を振り落とせ！\n相手との間合いに気をつけろ！\n",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 59,
+      "code_only": false,
+      "translation": "성가신 경봉을 쳐서 떨어뜨려라!\n상대와의 거리에 주의해라!\n"
+    },
+    {
+      "uid": "U1654",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "first_id": "M_10_01_01_0021",
+      "ids": [
+        "M_10_01_01_0021"
+      ],
+      "source_text": "ビーム警棒の射程に注意しろ！\n手榴弾は攻撃で打ち返せるぞ\n",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 57,
+      "code_only": false,
+      "translation": "빔 경봉의 사거리에 주의해라!\n수류탄은 공격으로 쳐낼 수 있다.\n"
+    },
+    {
+      "uid": "U1655",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_01.BIN",
+      "first_id": "M_11_01_01_0002",
+      "ids": [
+        "M_11_01_01_0002",
+        "M_11_01_02_0017"
+      ],
+      "source_text": "だ、誰だ？　お前は？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": "누, 누구냐? 넌?"
+    },
+    {
+      "uid": "U1656",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_01.BIN",
+      "first_id": "M_11_01_01_0004",
+      "ids": [
+        "M_11_01_01_0004",
+        "M_11_01_02_0019"
+      ],
+      "source_text": "ダンだ！　八波ダン！\nまた忘れたのか！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 38,
+      "code_only": false,
+      "translation": "단이다! 하나미 단!\n또 까먹은 거냐!"
+    },
+    {
+      "uid": "U1657",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_01.BIN",
+      "first_id": "M_11_01_01_0006",
+      "ids": [
+        "M_11_01_01_0006",
+        "M_11_01_02_0021"
+      ],
+      "source_text": "ウダウダ言ってんじゃねえ！\n今度こそ決着をつけてやるぜ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "잔소리 집어치워!\n이번에야말로 결판을 내 주지!"
+    },
+    {
+      "uid": "U1658",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_01.BIN",
+      "first_id": "M_11_01_01_0008",
+      "ids": [
+        "M_11_01_01_0008",
+        "M_11_01_02_0023"
+      ],
+      "source_text": "覚えてろ～…！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": "두고 보자~…!"
+    },
+    {
+      "uid": "U1659",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_01.BIN",
+      "first_id": "M_11_01_01_0010",
+      "ids": [
+        "M_11_01_01_0010",
+        "M_11_01_02_0025"
+      ],
+      "source_text": "手強いヤツだった…\nまあ、あいつなら大丈夫だろう",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": "만만치 않은 녀석이었어…\n뭐, 그 녀석이라면 괜찮겠지."
+    },
+    {
+      "uid": "U1660",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0001",
+      "ids": [
+        "M_11_01_02_0001"
+      ],
+      "source_text": "巨大隕石に刺さったミサイルを\nすべて破壊しろ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 46,
+      "code_only": false,
+      "translation": "거대 운석에 박힌 미사일을\n모두 파괴해라!"
+    },
+    {
+      "uid": "U1661",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0002",
+      "ids": [
+        "M_11_01_02_0002"
+      ],
+      "source_text": "銃口を水平に構えたら陽電子砲が来るぞ！\nビーム木槌で撃ち返せ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": "총구를 수평으로 겨누면 양전자포가 온다!\n빔 나무망치로 쳐내라!"
+    },
+    {
+      "uid": "U1662",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0003",
+      "ids": [
+        "M_11_01_02_0003"
+      ],
+      "source_text": "$b5で、人型（接近戦用）と\n飛行型（間接攻撃用）に切り替え可能だ！",
+      "tokens": [
+        "$b5"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 65,
+      "code_only": false,
+      "translation": "$b5로 인간형(접근전용)과\n비행형(원거리 공격용)을 전환할 수 있다!"
+    },
+    {
+      "uid": "U1663",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0005",
+      "ids": [
+        "M_11_01_02_0005"
+      ],
+      "source_text": "カンナちゃん無事みたいだな\nようし、次は…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 42,
+      "code_only": false,
+      "translation": "칸나 양은 무사한 것 같군.\n좋아, 다음은…"
+    },
+    {
+      "uid": "U1664",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0007",
+      "ids": [
+        "M_11_01_02_0007"
+      ],
+      "source_text": "シャトルは無事回収したわ\nようし、次は…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 40,
+      "code_only": false,
+      "translation": "셔틀은 무사히 회수했어.\n좋아, 다음은…"
+    },
+    {
+      "uid": "U1665",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0009",
+      "ids": [
+        "M_11_01_02_0009"
+      ],
+      "source_text": "シャトルは無事回収できたわね\nようし、次は…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 44,
+      "code_only": false,
+      "translation": "셔틀은 무사히 회수했네.\n좋아, 다음은…"
+    },
+    {
+      "uid": "U1666",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0011",
+      "ids": [
+        "M_11_01_02_0011"
+      ],
+      "source_text": "源、テヤンデーＸの力を信じろ！\n隕石をぶっ飛ばせ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": "겐, 테얀데 X의 힘을 믿어라!\n운석을 날려 버려!"
+    },
+    {
+      "uid": "U1667",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0013",
+      "ids": [
+        "M_11_01_02_0013"
+      ],
+      "source_text": "カンナ、テヤンデーＸの力を信じろ！\n隕石をぶっ飛ばせ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "칸나, 테얀데 X의 힘을 믿어라!\n운석을 날려 버려!"
+    },
+    {
+      "uid": "U1668",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0015",
+      "ids": [
+        "M_11_01_02_0015"
+      ],
+      "source_text": "テヤンデーＸの力を信じろ！\n隕石をぶっ飛ばせ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 46,
+      "code_only": false,
+      "translation": "테얀데 X의 힘을 믿어라!\n운석을 날려 버려!"
+    },
+    {
+      "uid": "U1669",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0027",
+      "ids": [
+        "M_11_01_02_0027"
+      ],
+      "source_text": "こんなでかい隕石が落ちたら\nひとたまりもないな",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 46,
+      "code_only": false,
+      "translation": "이렇게 큰 운석이 떨어지면\n꼼짝없이 끝장이겠군."
+    },
+    {
+      "uid": "U1670",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0029",
+      "ids": [
+        "M_11_01_02_0029"
+      ],
+      "source_text": "よーし、隕石破壊用くさび型ミサイル\n「クサヴィー」全弾発射だぜっ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": "좋았어, 운석 파괴용 쐐기형 미사일\n「쿠사비」 전탄 발사다!"
+    },
+    {
+      "uid": "U1671",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0031",
+      "ids": [
+        "M_11_01_02_0031"
+      ],
+      "source_text": "確か、打ち込んだ「クサヴィー」を壊せば\n隕石にヒビを入れられるって言ってたな…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 78,
+      "code_only": false,
+      "translation": "분명 박아 넣은 「쿠사비」를 부수면\n운석에 금을 낼 수 있다고 했었지…"
+    },
+    {
+      "uid": "U1672",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0033",
+      "ids": [
+        "M_11_01_02_0033"
+      ],
+      "source_text": "こんな大きい隕石が落ちたら\nひとたまりもないわ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 46,
+      "code_only": false,
+      "translation": "이렇게 큰 운석이 떨어지면\n꼼짝없이 끝장이야."
+    },
+    {
+      "uid": "U1673",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0035",
+      "ids": [
+        "M_11_01_02_0035"
+      ],
+      "source_text": "さあ、隕石破壊用くさび型ミサイル\n「クサヴィー」全弾発射よっ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": "자, 운석 파괴용 쐐기형 미사일\n「쿠사비」 전탄 발사야!"
+    },
+    {
+      "uid": "U1674",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0037",
+      "ids": [
+        "M_11_01_02_0037"
+      ],
+      "source_text": "確か、打ち込んだ「クサヴィー」を壊せば\n隕石にヒビを入れられるって言ってたわ…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 78,
+      "code_only": false,
+      "translation": "분명 박아 넣은 「쿠사비」를 부수면\n운석에 금을 낼 수 있다고 했었어…"
+    },
+    {
+      "uid": "U1675",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0039",
+      "ids": [
+        "M_11_01_02_0039"
+      ],
+      "source_text": "こんな大きい隕石が落ちたら\nひとたまりもないわね",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": "이렇게 큰 운석이 떨어지면\n꼼짝없이 끝장이겠네."
+    },
+    {
+      "uid": "U1676",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0041",
+      "ids": [
+        "M_11_01_02_0041"
+      ],
+      "source_text": "さあ、隕石破壊用くさび型ミサイル\n「クサヴィー」全弾発射するよっ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": "자, 운석 파괴용 쐐기형 미사일\n「쿠사비」 전탄 발사한다!"
+    },
+    {
+      "uid": "U1677",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "first_id": "M_11_01_02_0043",
+      "ids": [
+        "M_11_01_02_0043"
+      ],
+      "source_text": "確か、打ち込んだ「クサヴィー」を壊せば\n隕石にヒビを入れられるって言ってたわね…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 80,
+      "code_only": false,
+      "translation": "분명 박아 넣은 「쿠사비」를 부수면\n운석에 금을 낼 수 있다고 했잖아…"
+    }
+  ]
+}

@@ -1,0 +1,1946 @@
+{
+  "batch_id": "batch_12",
+  "count": 125,
+  "items": [
+    {
+      "uid": "U1376",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1683",
+      "ids": [
+        "BOOT_SJIS_1683"
+      ],
+      "source_text": "源さん\nこの前のお弁当、おいしかった？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 38,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1377",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1684",
+      "ids": [
+        "BOOT_SJIS_1684"
+      ],
+      "source_text": "…あっ！\nやっぱり、答えは聞かないでおくわ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 42,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1378",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1685",
+      "ids": [
+        "BOOT_SJIS_1685"
+      ],
+      "source_text": "源さん　お弁当持って、早くでかけよう",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 37,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1379",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1686",
+      "ids": [
+        "BOOT_SJIS_1686"
+      ],
+      "source_text": "お弁当を持って、早くでかけようっと",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1380",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1687",
+      "ids": [
+        "BOOT_SJIS_1687"
+      ],
+      "source_text": "源さん　この前はごめんなさい",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1381",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1688",
+      "ids": [
+        "BOOT_SJIS_1688"
+      ],
+      "source_text": "きれいな人と一緒にテレビ番組に出てた\nから、勘違いしちゃったの",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1382",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1689",
+      "ids": [
+        "BOOT_SJIS_1689"
+      ],
+      "source_text": "山奥の誰もいないはずの病院かあ\nちょっとドキドキするね",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1383",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1690",
+      "ids": [
+        "BOOT_SJIS_1690"
+      ],
+      "source_text": "源さん　小和井病院、恐くなかったの？\nどんどん先へ行っちゃうんだもん",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 68,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1384",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1691",
+      "ids": [
+        "BOOT_SJIS_1691"
+      ],
+      "source_text": "…お弁当が欲しいの？　ふうん…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1385",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1692",
+      "ids": [
+        "BOOT_SJIS_1692"
+      ],
+      "source_text": "…デートは楽しかった？\n今度は、一緒に連れてってね　源さん",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1386",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1693",
+      "ids": [
+        "BOOT_SJIS_1693"
+      ],
+      "source_text": "源さん　\n宇宙まで追いかけてきてくれてありがとう",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1387",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1694",
+      "ids": [
+        "BOOT_SJIS_1694"
+      ],
+      "source_text": "大きな木槌を持ったロボットを見たとき\nすごく嬉しかったよ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1388",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1695",
+      "ids": [
+        "BOOT_SJIS_1695"
+      ],
+      "source_text": "源さん　まだ、サヤさんのこと\n惜しかったと思ってるんでしょう…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1389",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1696",
+      "ids": [
+        "BOOT_SJIS_1696",
+        "BOOT_SJIS_1700"
+      ],
+      "source_text": "………",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1390",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1697",
+      "ids": [
+        "BOOT_SJIS_1697"
+      ],
+      "source_text": "ウソだよ　源さん\nちょっといじわるを言いたかっただけ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1391",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1698",
+      "ids": [
+        "BOOT_SJIS_1698",
+        "BOOT_SJIS_1702"
+      ],
+      "source_text": "これからもよろしくね　源さん",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1392",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1699",
+      "ids": [
+        "BOOT_SJIS_1699"
+      ],
+      "source_text": "…何しに来たの？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1393",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1701",
+      "ids": [
+        "BOOT_SJIS_1701"
+      ],
+      "source_text": "ウソだよ　源さん\nちょっといじわるを言いたかったの",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1394",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1703",
+      "ids": [
+        "BOOT_SJIS_1703"
+      ],
+      "source_text": "あんまり自信がないけど…\n本当に「$e4」でいい？",
+      "tokens": [
+        "$e4"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 47,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1395",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1704",
+      "ids": [
+        "BOOT_SJIS_1704"
+      ],
+      "source_text": "あんまり自信がないけど…\n本当におまかせでいい？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1396",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1705",
+      "ids": [
+        "BOOT_SJIS_1705"
+      ],
+      "source_text": "「$e4」にしようかなあ\nでも、自信ないんだよね…",
+      "tokens": [
+        "$e4"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 47,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1397",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1706",
+      "ids": [
+        "BOOT_SJIS_1706"
+      ],
+      "source_text": "思いつきで、お弁当をつくろうかなあ\nでも、自信ないんだよね…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1398",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1707",
+      "ids": [
+        "BOOT_SJIS_1707"
+      ],
+      "source_text": "わかったわ\n「$e4」をつくればいいのね？",
+      "tokens": [
+        "$e4"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1399",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1708",
+      "ids": [
+        "BOOT_SJIS_1708"
+      ],
+      "source_text": "わかったわ\n私にまかせてくれるのね？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 36,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1400",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1709",
+      "ids": [
+        "BOOT_SJIS_1709"
+      ],
+      "source_text": "「$e4」にしようかなあ？",
+      "tokens": [
+        "$e4"
+      ],
+      "newline_count": 0,
+      "min_slot_bytes": 24,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1401",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1710",
+      "ids": [
+        "BOOT_SJIS_1710"
+      ],
+      "source_text": "思いつきで、お弁当をつくろうかなあ…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 37,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1402",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1711",
+      "ids": [
+        "BOOT_SJIS_1711"
+      ],
+      "source_text": "$e4をつくってもらう",
+      "tokens": [
+        "$e4"
+      ],
+      "newline_count": 0,
+      "min_slot_bytes": 20,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1403",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1712",
+      "ids": [
+        "BOOT_SJIS_1712"
+      ],
+      "source_text": "おまかせで弁当をつくってもらう",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1404",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1713",
+      "ids": [
+        "BOOT_SJIS_1713",
+        "BOOT_SJIS_1716"
+      ],
+      "source_text": "別のお弁当にする",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1405",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1714",
+      "ids": [
+        "BOOT_SJIS_1714"
+      ],
+      "source_text": "$e4をつくる",
+      "tokens": [
+        "$e4"
+      ],
+      "newline_count": 0,
+      "min_slot_bytes": 12,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1406",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1715",
+      "ids": [
+        "BOOT_SJIS_1715"
+      ],
+      "source_text": "おまかせで弁当をつくる",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1407",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1717",
+      "ids": [
+        "BOOT_SJIS_1717"
+      ],
+      "source_text": "よーし　がんばって、おいしい\n「$e4」をつくるね",
+      "tokens": [
+        "$e4"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 47,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1408",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1718",
+      "ids": [
+        "BOOT_SJIS_1718"
+      ],
+      "source_text": "よーし　がんばって、\nおいしいお弁当をつくるね",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 46,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1409",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1719",
+      "ids": [
+        "BOOT_SJIS_1719"
+      ],
+      "source_text": "よーし　おいしい\n「$e4」をつくろうっと",
+      "tokens": [
+        "$e4"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1410",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1720",
+      "ids": [
+        "BOOT_SJIS_1720"
+      ],
+      "source_text": "よーし\nおいしいお弁当をつくろうっと",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 36,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1411",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1721",
+      "ids": [
+        "BOOT_SJIS_1721"
+      ],
+      "source_text": "うふふ　迷ってるの？　源さん",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1412",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1722",
+      "ids": [
+        "BOOT_SJIS_1722"
+      ],
+      "source_text": "うふふ　迷ってるの？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1413",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1723",
+      "ids": [
+        "BOOT_SJIS_1723"
+      ],
+      "source_text": "どうしようかなあ　迷っちゃうなあ…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1414",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1724",
+      "ids": [
+        "BOOT_SJIS_1724"
+      ],
+      "source_text": "そうだ、源さん\nお隣さんから「$e0」をもらったの",
+      "tokens": [
+        "$e0"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 47,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1415",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1725",
+      "ids": [
+        "BOOT_SJIS_1725"
+      ],
+      "source_text": "そうだ　お隣さんから\n「$e0」をもらったんだった",
+      "tokens": [
+        "$e0"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 47,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1416",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1726",
+      "ids": [
+        "BOOT_SJIS_1726"
+      ],
+      "source_text": "そうだ\nお隣さんから「$e0」をもらったの",
+      "tokens": [
+        "$e0"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1417",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1727",
+      "ids": [
+        "BOOT_SJIS_1727"
+      ],
+      "source_text": "そうだ、源さん　旅行のお土産に\n「$e0」をもらったの",
+      "tokens": [
+        "$e0"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 51,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1418",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1728",
+      "ids": [
+        "BOOT_SJIS_1728"
+      ],
+      "source_text": "そうだ　旅行のお土産に\n「$e0」をもらったんだった",
+      "tokens": [
+        "$e0"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 49,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1419",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1729",
+      "ids": [
+        "BOOT_SJIS_1729"
+      ],
+      "source_text": "そうだ　旅行のお土産に\n「$e0」をもらったの",
+      "tokens": [
+        "$e0"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 43,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1420",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1730",
+      "ids": [
+        "BOOT_SJIS_1730"
+      ],
+      "source_text": "そうだ、源さん\nお得意様から「$e0」をもらったの",
+      "tokens": [
+        "$e0"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 47,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1421",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1731",
+      "ids": [
+        "BOOT_SJIS_1731"
+      ],
+      "source_text": "そうだ　お得意様から\n「$e0」をもらったんだった",
+      "tokens": [
+        "$e0"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 47,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1422",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1732",
+      "ids": [
+        "BOOT_SJIS_1732"
+      ],
+      "source_text": "そうだ\nお得意様から「$e0」をもらったの",
+      "tokens": [
+        "$e0"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1423",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1733",
+      "ids": [
+        "BOOT_SJIS_1733"
+      ],
+      "source_text": "はい、源さん　おすそわけ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1424",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1734",
+      "ids": [
+        "BOOT_SJIS_1734"
+      ],
+      "source_text": "はい　おすそわけ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1425",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1735",
+      "ids": [
+        "BOOT_SJIS_1735"
+      ],
+      "source_text": "お弁当に使っちゃおうかなあ…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1426",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1736",
+      "ids": [
+        "BOOT_SJIS_1736"
+      ],
+      "source_text": "ところで、源さん　おいしそうな\n$e2を持ってるよね",
+      "tokens": [
+        "$e2"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 49,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1427",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1737",
+      "ids": [
+        "BOOT_SJIS_1737"
+      ],
+      "source_text": "ところで…　おいしそうな\n$e2を持ってるね",
+      "tokens": [
+        "$e2"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 41,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1428",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1738",
+      "ids": [
+        "BOOT_SJIS_1738"
+      ],
+      "source_text": "今日は、$e1にしてみない？",
+      "tokens": [
+        "$e1"
+      ],
+      "newline_count": 0,
+      "min_slot_bytes": 26,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1429",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1739",
+      "ids": [
+        "BOOT_SJIS_1739"
+      ],
+      "source_text": "さてと…　おいしそうな$e2も\nあるし、$e1にしようかなあ",
+      "tokens": [
+        "$e2",
+        "$e1"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1430",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1740",
+      "ids": [
+        "BOOT_SJIS_1740"
+      ],
+      "source_text": "はい　お弁当\n「$e5」だよ",
+      "tokens": [
+        "$e5"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1431",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1741",
+      "ids": [
+        "BOOT_SJIS_1741"
+      ],
+      "source_text": "いってらっしゃい\n源さん　がんばって",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 36,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1432",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1742",
+      "ids": [
+        "BOOT_SJIS_1742"
+      ],
+      "source_text": "「$e5」のできあがり！\nおいしそう！！",
+      "tokens": [
+        "$e5"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 37,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1433",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1743",
+      "ids": [
+        "BOOT_SJIS_1743"
+      ],
+      "source_text": "ごめんね　失敗しちゃった…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1434",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1744",
+      "ids": [
+        "BOOT_SJIS_1744"
+      ],
+      "source_text": "「ごめんね弁当」を受け取った",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1435",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1745",
+      "ids": [
+        "BOOT_SJIS_1745"
+      ],
+      "source_text": "失敗しちゃった…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1436",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1746",
+      "ids": [
+        "BOOT_SJIS_1746"
+      ],
+      "source_text": "源の字　宇宙へ行くんだってな\n今日はアタイがお弁当をつくってやるよ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1437",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1747",
+      "ids": [
+        "BOOT_SJIS_1747"
+      ],
+      "source_text": "源の字\n今日はアタイがお弁当をつくってやるよ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 44,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1438",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1748",
+      "ids": [
+        "BOOT_SJIS_1748"
+      ],
+      "source_text": "今日はアタイが弁当をつくるしかないな",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 37,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1439",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1749",
+      "ids": [
+        "BOOT_SJIS_1749"
+      ],
+      "source_text": "あれ？　確か、宇宙へ行ったはずじゃあ…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1440",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1750",
+      "ids": [
+        "BOOT_SJIS_1750"
+      ],
+      "source_text": "わかった　「$e4」だな？",
+      "tokens": [
+        "$e4"
+      ],
+      "newline_count": 0,
+      "min_slot_bytes": 24,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1441",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1751",
+      "ids": [
+        "BOOT_SJIS_1751"
+      ],
+      "source_text": "「$e4」にしようかな？",
+      "tokens": [
+        "$e4"
+      ],
+      "newline_count": 0,
+      "min_slot_bytes": 22,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1442",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1752",
+      "ids": [
+        "BOOT_SJIS_1752"
+      ],
+      "source_text": "アタイに任せてくれるのかい？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1443",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1753",
+      "ids": [
+        "BOOT_SJIS_1753"
+      ],
+      "source_text": "思いつきで、弁当をつくろうかな",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1444",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1754",
+      "ids": [
+        "BOOT_SJIS_1754"
+      ],
+      "source_text": "よし　今からつくるか",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1445",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1755",
+      "ids": [
+        "BOOT_SJIS_1755"
+      ],
+      "source_text": "ほら　早く決めた、決めた！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1446",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1756",
+      "ids": [
+        "BOOT_SJIS_1756"
+      ],
+      "source_text": "どれにしようかな…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1447",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1757",
+      "ids": [
+        "BOOT_SJIS_1757"
+      ],
+      "source_text": "「$e5」　できたぜ\nじゃあな　がんばってこいよ",
+      "tokens": [
+        "$e5"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 45,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1448",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1758",
+      "ids": [
+        "BOOT_SJIS_1758"
+      ],
+      "source_text": "うっ…　失敗した…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1449",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1759",
+      "ids": [
+        "BOOT_SJIS_1759"
+      ],
+      "source_text": "うまそうな「$e5」も\nできたし、気合入れて行くか！",
+      "tokens": [
+        "$e5"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 49,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1450",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1760",
+      "ids": [
+        "BOOT_SJIS_1760"
+      ],
+      "source_text": "食材「$e0」を手に入れた",
+      "tokens": [
+        "$e0"
+      ],
+      "newline_count": 0,
+      "min_slot_bytes": 24,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1451",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1761",
+      "ids": [
+        "BOOT_SJIS_1761"
+      ],
+      "source_text": "食材「$e0」を「$e1」個\n手に入れた",
+      "tokens": [
+        "$e0",
+        "$e1"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 34,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1452",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_01_02.BIN",
+      "first_id": "M_01_01_02_0002",
+      "ids": [
+        "M_01_01_02_0002"
+      ],
+      "source_text": "！！！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1453",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_01_02.BIN",
+      "first_id": "M_01_01_02_0004",
+      "ids": [
+        "M_01_01_02_0004"
+      ],
+      "source_text": "ワシはＤｒ.パラレル\nクロモク組の技術研究開発責任者じゃ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 55,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1454",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_01_02.BIN",
+      "first_id": "M_01_01_02_0006",
+      "ids": [
+        "M_01_01_02_0006"
+      ],
+      "source_text": "あの変な機械はあんたが造ったのか！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1455",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_01_02.BIN",
+      "first_id": "M_01_01_02_0008",
+      "ids": [
+        "M_01_01_02_0008"
+      ],
+      "source_text": "「変」とはなんじゃ！　ワシが\n丹精込めて造ったカワイイマシーンを！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1456",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_01_02.BIN",
+      "first_id": "M_01_01_02_0010",
+      "ids": [
+        "M_01_01_02_0010"
+      ],
+      "source_text": "一度痛い目にあわせてやるかの！\nウヒョヒョヒョヒョ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1457",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_01_02.BIN",
+      "first_id": "M_01_01_02_0011",
+      "ids": [
+        "M_01_01_02_0011"
+      ],
+      "source_text": "ドリル重機“ホルデーＳＳ”がウィリー\nしたら攻撃の合図だ！　気をつけろ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 72,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1458",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_01_02.BIN",
+      "first_id": "M_01_01_02_0012",
+      "ids": [
+        "M_01_01_02_0012"
+      ],
+      "source_text": "カミナリ雲が光ったら落雷の前兆！\n雲は攻撃で消すことができるぞ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1459",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0002",
+      "ids": [
+        "M_01_03_01_0002"
+      ],
+      "source_text": "カンナちゃん…　無事だったのね",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1460",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0004",
+      "ids": [
+        "M_01_03_01_0004"
+      ],
+      "source_text": "黒木氷介！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1461",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0006",
+      "ids": [
+        "M_01_03_01_0006"
+      ],
+      "source_text": "落ち着きなはれ\n今日は依頼人と話をしにきたんや",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 46,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1462",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0008",
+      "ids": [
+        "M_01_03_01_0008"
+      ],
+      "source_text": "依頼人？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1463",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0010",
+      "ids": [
+        "M_01_03_01_0010"
+      ],
+      "source_text": "そう…　私がクロモク組に頼んで\n源さんを襲わせていたの",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1464",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0012",
+      "ids": [
+        "M_01_03_01_0012"
+      ],
+      "source_text": "ええっ？　なんでそんなこと？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1465",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0014",
+      "ids": [
+        "M_01_03_01_0014"
+      ],
+      "source_text": "そうや　金はもらっとるけど\nワテらとしても、そこがどうにも納得いかん",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 68,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1466",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0016",
+      "ids": [
+        "M_01_03_01_0016"
+      ],
+      "source_text": "どうや？　ワケを聞かせてくれまへんか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1467",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0018",
+      "ids": [
+        "M_01_03_01_0018"
+      ],
+      "source_text": "源さんを襲わせた訳…？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1468",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0020",
+      "ids": [
+        "M_01_03_01_0020"
+      ],
+      "source_text": "だってそれは…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1469",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0022",
+      "ids": [
+        "M_01_03_01_0022"
+      ],
+      "source_text": "源さんが好きだから！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1470",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0024",
+      "ids": [
+        "M_01_03_01_0024"
+      ],
+      "source_text": "はあ？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1471",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0026",
+      "ids": [
+        "M_01_03_01_0026"
+      ],
+      "source_text": "なんだそりゃあ？　そんな理由かよ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1472",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0028",
+      "ids": [
+        "M_01_03_01_0028"
+      ],
+      "source_text": "あきれてものが言えないわ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1473",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0030",
+      "ids": [
+        "M_01_03_01_0030"
+      ],
+      "source_text": "最初は「なんだコイツ」って思ったわ\nムダに威勢が良くてハナについたし…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 70,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1474",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0032",
+      "ids": [
+        "M_01_03_01_0032"
+      ],
+      "source_text": "でもね、ある時思ったの「こんな純粋で、\n正義感のある人はいない」って！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 70,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1475",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0034",
+      "ids": [
+        "M_01_03_01_0034"
+      ],
+      "source_text": "カンナちゃんをロケットで打ち上げたのも、\n源さんをたぶらかす女を遠ざけるためよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 80,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1476",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0036",
+      "ids": [
+        "M_01_03_01_0036"
+      ],
+      "source_text": "ちょちょっと！　たぶらかすって何よ！\n人聞きの悪い！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1477",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0038",
+      "ids": [
+        "M_01_03_01_0038"
+      ],
+      "source_text": "あ～あ、くだらない　アタイは帰るよ\nまたな　源の字",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1478",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0040",
+      "ids": [
+        "M_01_03_01_0040"
+      ],
+      "source_text": "俺も帰るぜ　あばよ！　源三！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1479",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0042",
+      "ids": [
+        "M_01_03_01_0042"
+      ],
+      "source_text": "もうやめさせてもらうわ！\nほな、さいなら！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 42,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1480",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0043",
+      "ids": [
+        "M_01_03_01_0043"
+      ],
+      "source_text": "カンナちゃん＆サヤ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1481",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0044",
+      "ids": [
+        "M_01_03_01_0044"
+      ],
+      "source_text": "源さん！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1482",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0046",
+      "ids": [
+        "M_01_03_01_0046"
+      ],
+      "source_text": "私とサヤさん　どっちか選んで！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1483",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0048",
+      "ids": [
+        "M_01_03_01_0048"
+      ],
+      "source_text": "今すぐ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1484",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0050",
+      "ids": [
+        "M_01_03_01_0050"
+      ],
+      "source_text": "ええっ？　なんだいそりゃ？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1485",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0051",
+      "ids": [
+        "M_01_03_01_0051"
+      ],
+      "source_text": "カンナを選ぶ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1486",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0052",
+      "ids": [
+        "M_01_03_01_0052"
+      ],
+      "source_text": "サヤを選ぶ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1487",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0054",
+      "ids": [
+        "M_01_03_01_0054"
+      ],
+      "source_text": "源さん…！　うれしいっ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1488",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0055",
+      "ids": [
+        "M_01_03_01_0055",
+        "M_01_03_01_0059",
+        "M_01_03_01_0097"
+      ],
+      "source_text": "執事",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1489",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0056",
+      "ids": [
+        "M_01_03_01_0056"
+      ],
+      "source_text": "サヤお嬢様　お迎えにあがりました",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1490",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0058",
+      "ids": [
+        "M_01_03_01_0058"
+      ],
+      "source_text": "まさかサヤさんって、\nものすごいお金持ちのお嬢様～！？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1491",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0060",
+      "ids": [
+        "M_01_03_01_0060"
+      ],
+      "source_text": "サヤお嬢様は世界有数の巨大企業グループ、\n白石コンツェルンの跡取りであらせられます",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 82,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1492",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0062",
+      "ids": [
+        "M_01_03_01_0062"
+      ],
+      "source_text": "源さん　ありがとう\nあなたには色々なことを学びました",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1493",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0064",
+      "ids": [
+        "M_01_03_01_0064"
+      ],
+      "source_text": "いやいや　そんな…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1494",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0066",
+      "ids": [
+        "M_01_03_01_0066"
+      ],
+      "source_text": "あなたのことは忘れません　私はこれから\n会社経営に邁進します！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1495",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0068",
+      "ids": [
+        "M_01_03_01_0068"
+      ],
+      "source_text": "さようなら…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1496",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0070",
+      "ids": [
+        "M_01_03_01_0070"
+      ],
+      "source_text": "源さん　残念だと思ってる？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1497",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0071",
+      "ids": [
+        "M_01_03_01_0071"
+      ],
+      "source_text": "そんなことはない",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1498",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0072",
+      "ids": [
+        "M_01_03_01_0072"
+      ],
+      "source_text": "ちょっと残念",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1499",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0074",
+      "ids": [
+        "M_01_03_01_0074"
+      ],
+      "source_text": "そんなことねえよ！\n俺には今の生活が一番あってるんだいっ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1500",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0076",
+      "ids": [
+        "M_01_03_01_0076"
+      ],
+      "source_text": "それより　腹が減ったな！\n早く家に帰ろうぜ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 44,
+      "code_only": false,
+      "translation": ""
+    }
+  ]
+}

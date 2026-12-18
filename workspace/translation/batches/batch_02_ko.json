@@ -1,0 +1,1940 @@
+{
+  "batch_id": "batch_02",
+  "count": 125,
+  "items": [
+    {
+      "uid": "U0126",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0173",
+      "ids": [
+        "BOOT_SJIS_0173"
+      ],
+      "source_text": "でも大丈夫？　クロモク組の奴ら\n源さんを目の仇にしてない？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "그래도 괜찮을까? 쿠로모쿠파 녀석들\n겐씨를 눈엣가시로 여기지 않아?"
+    },
+    {
+      "uid": "U0127",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0175",
+      "ids": [
+        "BOOT_SJIS_0175"
+      ],
+      "source_text": "フフフ…　がんばってね　源さん！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": "후후후… 힘내, 겐씨!"
+    },
+    {
+      "uid": "U0128",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0177",
+      "ids": [
+        "BOOT_SJIS_0177"
+      ],
+      "source_text": "あんまり応援されてる気がしねえなあ…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 37,
+      "code_only": false,
+      "translation": "별로 응원받는 기분이 안 드는걸…"
+    },
+    {
+      "uid": "U0129",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0179",
+      "ids": [
+        "BOOT_SJIS_0179"
+      ],
+      "source_text": "源さん　ちょっと聞いていい？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": "겐씨, 잠깐 물어봐도 돼?"
+    },
+    {
+      "uid": "U0130",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0181",
+      "ids": [
+        "BOOT_SJIS_0181"
+      ],
+      "source_text": "おう！　サヤさん\nなんでえ　改まって",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 36,
+      "code_only": false,
+      "translation": "어이! 사야 씨\n새삼스럽게 무슨 일이야?"
+    },
+    {
+      "uid": "U0131",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0183",
+      "ids": [
+        "BOOT_SJIS_0183"
+      ],
+      "source_text": "いやね、どうして源さんはそんなに一生懸命\nクロモク組をやっつけようとするの？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 76,
+      "code_only": false,
+      "translation": "아니, 왜 겐씨는 그렇게 열심히\n쿠로모쿠파를 혼내 주려는 거야?"
+    },
+    {
+      "uid": "U0132",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0185",
+      "ids": [
+        "BOOT_SJIS_0185"
+      ],
+      "source_text": "そりゃあれだよ　クロモク組が\n曲がったことばかりしやがるからでい",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": "그야 뻔하지, 쿠로모쿠파가\n못된 짓만 골라서 하니까 그렇지!"
+    },
+    {
+      "uid": "U0133",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0187",
+      "ids": [
+        "BOOT_SJIS_0187"
+      ],
+      "source_text": "でも、そんなのほっとけばいいじゃない\n源さんに迷惑かけてるわけじゃないんだし",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 76,
+      "code_only": false,
+      "translation": "그래도 그냥 내버려 두면 되잖아\n겐씨한테 피해 주는 것도 아닌데"
+    },
+    {
+      "uid": "U0134",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0189",
+      "ids": [
+        "BOOT_SJIS_0189"
+      ],
+      "source_text": "そうはいかねえよ　ほっといたら奴ら\n人に迷惑ばかりかけるじゃねえか",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": "그럴 순 없지! 놔두면 저 녀석들이\n남들한테 민폐만 끼치잖냐!"
+    },
+    {
+      "uid": "U0135",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0191",
+      "ids": [
+        "BOOT_SJIS_0191"
+      ],
+      "source_text": "…ふうん　そういうものなの",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": "…흐응, 그런 거구나"
+    },
+    {
+      "uid": "U0136",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0193",
+      "ids": [
+        "BOOT_SJIS_0193"
+      ],
+      "source_text": "私帰るわね　それじゃ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": "나 먼저 갈게, 그럼"
+    },
+    {
+      "uid": "U0137",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0195",
+      "ids": [
+        "BOOT_SJIS_0195"
+      ],
+      "source_text": "相変わらず　妙なやつだな…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": "여전히 묘한 녀석이군…"
+    },
+    {
+      "uid": "U0138",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0197",
+      "ids": [
+        "BOOT_SJIS_0197"
+      ],
+      "source_text": "源さん！　いる？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": "겐씨! 있어?"
+    },
+    {
+      "uid": "U0139",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0199",
+      "ids": [
+        "BOOT_SJIS_0199"
+      ],
+      "source_text": "おう　サヤさん　なんでい慌てて",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": "어이, 사야 씨. 왜 그리 호들갑이야?"
+    },
+    {
+      "uid": "U0140",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0201",
+      "ids": [
+        "BOOT_SJIS_0201"
+      ],
+      "source_text": "あのね、クロモク組に\n秘密のアジトがあるんだって！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": "저기, 쿠로모쿠파에\n비밀 아지트가 있다지 뭐야!"
+    },
+    {
+      "uid": "U0141",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0203",
+      "ids": [
+        "BOOT_SJIS_0203"
+      ],
+      "source_text": "なんでもそこではとてつもない物を\n造ってるって話なのよ…！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "듣자 하니 거기서 어마어마한 걸\n만들고 있다는 얘기야…!"
+    },
+    {
+      "uid": "U0142",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0205",
+      "ids": [
+        "BOOT_SJIS_0205"
+      ],
+      "source_text": "とてつもない物…？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "어마어마한 거…?"
+    },
+    {
+      "uid": "U0143",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0207",
+      "ids": [
+        "BOOT_SJIS_0207"
+      ],
+      "source_text": "それにね、そのアジトには\n黒木氷介もいるんだって！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": "게다가 그 아지트에는\n쿠로모쿠 효스케도 있대!"
+    },
+    {
+      "uid": "U0144",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0209",
+      "ids": [
+        "BOOT_SJIS_0209"
+      ],
+      "source_text": "でも、いくら源さんでもさすがに無理よね\nきっと警備も厳重だろうし",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": "그래도 아무리 겐씨라도 무리겠지?\n분명 경비도 삼엄할 테니까"
+    },
+    {
+      "uid": "U0145",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0211",
+      "ids": [
+        "BOOT_SJIS_0211"
+      ],
+      "source_text": "そんなことは関係ねえ！　そこへ乗り込んで、\n黒木氷介の根性をたたき直してやる！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 78,
+      "code_only": false,
+      "translation": "그런 건 상관없어! 당장 쳐들어가서\n쿠로모쿠 효스케의 버르장머리를 고쳐 주마!"
+    },
+    {
+      "uid": "U0146",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0213",
+      "ids": [
+        "BOOT_SJIS_0213"
+      ],
+      "source_text": "ええっ？！　源さん　大丈夫？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": "에엣?! 겐씨, 괜찮겠어?"
+    },
+    {
+      "uid": "U0147",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0215",
+      "ids": [
+        "BOOT_SJIS_0215"
+      ],
+      "source_text": "心配すんなカンナちゃん\nおっと　こうしちゃいられねえ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "걱정 마, 칸나 양.\n어이쿠, 이러고 있을 때가 아니지!"
+    },
+    {
+      "uid": "U0148",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0217",
+      "ids": [
+        "BOOT_SJIS_0217"
+      ],
+      "source_text": "クロモク組のアジトに行ってくるぜ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": "쿠로모쿠파 아지트에 다녀올게!"
+    },
+    {
+      "uid": "U0149",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0219",
+      "ids": [
+        "BOOT_SJIS_0219"
+      ],
+      "source_text": "源さん　ありがとう\n泥棒ネコを捕まえてくれて…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 46,
+      "code_only": false,
+      "translation": "겐씨, 고마워\n도둑고양이를 잡아 줘서…"
+    },
+    {
+      "uid": "U0150",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0221",
+      "ids": [
+        "BOOT_SJIS_0221"
+      ],
+      "source_text": "お礼にお隣さんに遊園地の券を\nもらったの！　源さん、一緒に行かない？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 68,
+      "code_only": false,
+      "translation": "고맙다고 옆집에서 유원지 표를\n받았어! 겐씨, 같이 안 갈래?"
+    },
+    {
+      "uid": "U0151",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0223",
+      "ids": [
+        "BOOT_SJIS_0223"
+      ],
+      "source_text": "へえ、『イナセダーネ遊園地』か…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": "헤에, 『이나세다네 유원지』라…"
+    },
+    {
+      "uid": "U0152",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0225",
+      "ids": [
+        "BOOT_SJIS_0225"
+      ],
+      "source_text": "源さん、遊園地の中、ちょっと\n様子が変みたい…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 46,
+      "code_only": false,
+      "translation": "겐씨, 유원지 안이 좀\n분위기가 이상한 것 같아…"
+    },
+    {
+      "uid": "U0153",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0227",
+      "ids": [
+        "BOOT_SJIS_0227"
+      ],
+      "source_text": "カンナちゃんは外で待ってな\nちょっと見てくるぜ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 46,
+      "code_only": false,
+      "translation": "칸나 양은 밖에서 기다리고 있어\n잠깐 보고 올게"
+    },
+    {
+      "uid": "U0154",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0229",
+      "ids": [
+        "BOOT_SJIS_0229"
+      ],
+      "source_text": "源さん、気をつけてね！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": "겐씨, 조심해!"
+    },
+    {
+      "uid": "U0155",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0231",
+      "ids": [
+        "BOOT_SJIS_0231"
+      ],
+      "source_text": "えっ？　…ど、どういうこと？\nマスコットキャラが人を襲っているわ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": "어? …어, 어떻게 된 거야?\n마스코트 인형이 사람들을 덮치고 있어!"
+    },
+    {
+      "uid": "U0156",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0233",
+      "ids": [
+        "BOOT_SJIS_0233"
+      ],
+      "source_text": "またクロモク組ね　あんな子供たちの夢を\n壊すようなまねはやめさせなきゃ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 72,
+      "code_only": false,
+      "translation": "또 쿠로모쿠파구나! 저렇게 아이들의 꿈을\n짓밟는 짓은 못 하게 막아야 해!"
+    },
+    {
+      "uid": "U0157",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0235",
+      "ids": [
+        "BOOT_SJIS_0235"
+      ],
+      "source_text": "んっ？　何だい、あれは？\nマスコットキャラが人を襲っているよ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "응? 뭐야, 저건?\n마스코트 인형이 사람들을 덮치고 있잖아"
+    },
+    {
+      "uid": "U0158",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0237",
+      "ids": [
+        "BOOT_SJIS_0237"
+      ],
+      "source_text": "ウチの連中みたいだけど、子供たちの夢を\n壊すようなまねは感心しないねぇ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 70,
+      "code_only": false,
+      "translation": "우리 패거리 같은데, 아이들의 꿈을\n짓밟는 짓은 영 못마땅한걸"
+    },
+    {
+      "uid": "U0159",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0239",
+      "ids": [
+        "BOOT_SJIS_0239"
+      ],
+      "source_text": "しょうがない連中だよ\n少しお灸をすえてやらないといけないねぇ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "어쩔 수 없는 녀석들이네\n따끔하게 혼 좀 내 줘야겠어!"
+    },
+    {
+      "uid": "U0160",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0241",
+      "ids": [
+        "BOOT_SJIS_0241"
+      ],
+      "source_text": "源さん！　梅稲飲食店街の方で\nクロモク組が暴れているそうなの！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": "겐씨! 우메이네 음식점 거리 쪽에서\n쿠로모쿠파가 난동을 부리고 있대!"
+    },
+    {
+      "uid": "U0161",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0243",
+      "ids": [
+        "BOOT_SJIS_0243"
+      ],
+      "source_text": "まったく、何が「崇高な目的」なんでぃ！\n次から次へと騒ぎばかり起こしやがって！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 78,
+      "code_only": false,
+      "translation": "정말, 무슨 「숭고한 목적」이야!\n쉴 새 없이 소란만 피우고 다니기는!"
+    },
+    {
+      "uid": "U0162",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0245",
+      "ids": [
+        "BOOT_SJIS_0245"
+      ],
+      "source_text": "聞いた話だと、あの辺りのお店の人に\n無理やり立ち退きを迫っているらしいの",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 72,
+      "code_only": false,
+      "translation": "들리는 얘기로는 그 근처 가게 주인들한테\n억지로 철거하라고 협박하고 있대"
+    },
+    {
+      "uid": "U0163",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0247",
+      "ids": [
+        "BOOT_SJIS_0247"
+      ],
+      "source_text": "わかった、カンナちゃん\n俺が行って何とかしてくらあ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": "알았어, 칸나 양\n내가 가서 어떻게든 해결하고 올게!"
+    },
+    {
+      "uid": "U0164",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0249",
+      "ids": [
+        "BOOT_SJIS_0249"
+      ],
+      "source_text": "ここにもクロモク組が？\nまた無理やり立ち退きを迫ってるの？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "여기에도 쿠로모쿠파가?\n또 억지로 철거를 강요하는 거야?"
+    },
+    {
+      "uid": "U0165",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0251",
+      "ids": [
+        "BOOT_SJIS_0251"
+      ],
+      "source_text": "本当に懲りない人たち！\nいいわ　私が追い払ってあげる！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "정말 징글징글한 사람들!\n좋아, 내가 쫓아내 줄게!"
+    },
+    {
+      "uid": "U0166",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0253",
+      "ids": [
+        "BOOT_SJIS_0253"
+      ],
+      "source_text": "さあて、今日は何を食べるとするかねぇ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 37,
+      "code_only": false,
+      "translation": "자, 오늘은 뭘 먹어 볼까나"
+    },
+    {
+      "uid": "U0167",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0254",
+      "ids": [
+        "BOOT_SJIS_0254",
+        "BOOT_SJIS_0258",
+        "BOOT_SJIS_0260",
+        "BOOT_SJIS_0266",
+        "BOOT_SJIS_0268",
+        "BOOT_SJIS_0270",
+        "BOOT_SJIS_0272",
+        "BOOT_SJIS_0274",
+        "BOOT_SJIS_0686",
+        "M_01_03_01_0025",
+        "M_01_03_01_0039",
+        "M_01_03_01_0085",
+        "M_11_01_01_0003",
+        "M_11_01_01_0005",
+        "M_11_01_01_0007",
+        "M_11_01_02_0018",
+        "M_11_01_02_0020",
+        "M_11_01_02_0022"
+      ],
+      "source_text": "八波ダン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "하나미 단"
+    },
+    {
+      "uid": "U0168",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0255",
+      "ids": [
+        "BOOT_SJIS_0255"
+      ],
+      "source_text": "ミカ！　オマエも助っ人に来たのか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": "미카! 너도 도와주러 온 거냐?"
+    },
+    {
+      "uid": "U0169",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0257",
+      "ids": [
+        "BOOT_SJIS_0257"
+      ],
+      "source_text": "んっ？　ダンじゃないか\nこんなところで何してるんだい？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "응? 단 아니야?\n이런 데서 뭐 하고 있는 거야?"
+    },
+    {
+      "uid": "U0170",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0259",
+      "ids": [
+        "BOOT_SJIS_0259"
+      ],
+      "source_text": "決まってるだろ　この辺りはクロモク組が\n再開発を行うことになっている",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 68,
+      "code_only": false,
+      "translation": "뻔하잖아. 이 근처는 쿠로모쿠파가\n재개발을 하기로 돼 있어"
+    },
+    {
+      "uid": "U0171",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0261",
+      "ids": [
+        "BOOT_SJIS_0261"
+      ],
+      "source_text": "手始めに、このオレが更地（さらち）に\nしてやろうと思ってるんだ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": "그 시작으로 이 몸이 싹 밀어서\n빈터로 만들어 버릴 참이지"
+    },
+    {
+      "uid": "U0172",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0263",
+      "ids": [
+        "BOOT_SJIS_0263"
+      ],
+      "source_text": "なんだって！？　この辺りはアタイの\nお気に入りの店がたくさんあるんだよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 72,
+      "code_only": false,
+      "translation": "뭐라고?! 이 근처엔 내가\n좋아하는 단골집이 수두룩하단 말이야!"
+    },
+    {
+      "uid": "U0173",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0265",
+      "ids": [
+        "BOOT_SJIS_0265"
+      ],
+      "source_text": "それを潰そうだって？\nたとえアンタでも許さないよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": "그걸 밀어 버리겠다고?\n아무리 너라도 용서 못 해!"
+    },
+    {
+      "uid": "U0174",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0267",
+      "ids": [
+        "BOOT_SJIS_0267"
+      ],
+      "source_text": "そんなこと知ったことかよ！\nどうしてもってなら力ずくで止めてみな！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": "그딴 걸 내가 알 바냐!\n굳이 막겠다면 힘으로 덤벼 보라고!"
+    },
+    {
+      "uid": "U0175",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0269",
+      "ids": [
+        "BOOT_SJIS_0269"
+      ],
+      "source_text": "オレの名はダン、八波ダンだ！\n人読んで“ダイナマイト・ダン”",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "내 이름은 단, 하나미 단이다!\n사람들은 「다이나마이트 단」이라 부르지"
+    },
+    {
+      "uid": "U0176",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0271",
+      "ids": [
+        "BOOT_SJIS_0271"
+      ],
+      "source_text": "この辺りの飲食店街はクロモク組が\n再開発を行うことになってる",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "이 근처 음식점 거리는 쿠로모쿠파가\n재개발을 하기로 돼 있어"
+    },
+    {
+      "uid": "U0177",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0273",
+      "ids": [
+        "BOOT_SJIS_0273"
+      ],
+      "source_text": "手始めに、このオレがサラ地にしてやるぜ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 41,
+      "code_only": false,
+      "translation": "그 시작으로 이 몸이 싹 밀어 버려 주지!"
+    },
+    {
+      "uid": "U0178",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0275",
+      "ids": [
+        "BOOT_SJIS_0275"
+      ],
+      "source_text": "ハハッ！　源三！\nオレのジャマをするんじゃねえぞ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": "하핫! 겐조!\n내 앞을 가로막지 마라!"
+    },
+    {
+      "uid": "U0179",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0277",
+      "ids": [
+        "BOOT_SJIS_0277"
+      ],
+      "source_text": "源さん、大変！　クロモク組が\nテレビ局を乗っ取って…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": "겐씨, 큰일이야! 쿠로모쿠파가\n방송국을 점거해서…"
+    },
+    {
+      "uid": "U0180",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0279",
+      "ids": [
+        "BOOT_SJIS_0279"
+      ],
+      "source_text": "うちの会社のことあることないこと\n放送してるみたいなの！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "우리 회사에 대해 온갖 거짓말을\n방송하고 있나 봐!"
+    },
+    {
+      "uid": "U0181",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0281",
+      "ids": [
+        "BOOT_SJIS_0281"
+      ],
+      "source_text": "なんだってぇ？　クロモク組め！\n卑怯なことをしやがる！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "뭐라고?! 쿠로모쿠파 녀석들!\n비겁한 수작을 부리다니!"
+    },
+    {
+      "uid": "U0182",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0283",
+      "ids": [
+        "BOOT_SJIS_0283"
+      ],
+      "source_text": "テレビ局だな！　わかった！\n俺が止めてきてやる！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": "방송국이지! 알았어!\n내가 가서 막고 올게!"
+    },
+    {
+      "uid": "U0183",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0285",
+      "ids": [
+        "BOOT_SJIS_0285"
+      ],
+      "source_text": "ふぅ　今日はウチでゆっくり\nテレビでも見ようっと",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": "후우, 오늘은 집에서 느긋하게\nTV나 봐야지"
+    },
+    {
+      "uid": "U0184",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0287",
+      "ids": [
+        "BOOT_SJIS_0287",
+        "BOOT_SJIS_0295"
+      ],
+      "source_text": "本日の目玉は極悪企業『桐島組』特集！\n桐島組の手抜き工事、その実態に迫ります",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 76,
+      "code_only": false,
+      "translation": "오늘의 핵심은 극악 기업 『키리시마 건설』 특집!\n키리시마 건설의 부실공사 실태를 파헤칩니다"
+    },
+    {
+      "uid": "U0185",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0289",
+      "ids": [
+        "BOOT_SJIS_0289"
+      ],
+      "source_text": "な、何よこの番組！\n桐嶋組の悪口ばかりじゃない！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": "뭐, 뭐야 이 방송!\n키리시마 건설 험담뿐이잖아!"
+    },
+    {
+      "uid": "U0186",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0291",
+      "ids": [
+        "BOOT_SJIS_0291"
+      ],
+      "source_text": "クロモク組がテレビ局を乗っ取ったのね！\nすぐにやめさせないと！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": "쿠로모쿠파가 방송국을 점거했구나!\n당장 못 하게 막아야 해!"
+    },
+    {
+      "uid": "U0187",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0293",
+      "ids": [
+        "BOOT_SJIS_0293"
+      ],
+      "source_text": "ふぅ　今日は珍しくヒマな１日だったね\nテレビでも見るとするか",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "후우, 오늘은 웬일로 한가한 하루였네\nTV나 좀 볼까"
+    },
+    {
+      "uid": "U0188",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0294",
+      "ids": [
+        "BOOT_SJIS_0294"
+      ],
+      "source_text": "アナウンサー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "아나운서"
+    },
+    {
+      "uid": "U0189",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0297",
+      "ids": [
+        "BOOT_SJIS_0297"
+      ],
+      "source_text": "何だいこの番組は？\n桐嶋組の悪口ばかりじゃないか",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": "뭐야 이 방송은?\n키리시마 건설 험담뿐이잖아"
+    },
+    {
+      "uid": "U0190",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0299",
+      "ids": [
+        "BOOT_SJIS_0299"
+      ],
+      "source_text": "…んっ？　今、ちらっと映ったのは社長？\nどういうことだい？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "…응? 방금 언뜻 비친 건 사장이잖아?\n어떻게 된 거야?"
+    },
+    {
+      "uid": "U0191",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0301",
+      "ids": [
+        "BOOT_SJIS_0301"
+      ],
+      "source_text": "まさかクロモク組でテレビ番組を！？\nアタイは何も聞かされてないよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": "설마 쿠로모쿠파에서 TV 방송을?!\n난 아무 얘기도 못 들었다고!"
+    },
+    {
+      "uid": "U0192",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0303",
+      "ids": [
+        "BOOT_SJIS_0303"
+      ],
+      "source_text": "アタイだってテレビに出る権利が\nあるはずだよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 46,
+      "code_only": false,
+      "translation": "나한테도 TV에 나올 권리가\n있을 텐데 말이야!"
+    },
+    {
+      "uid": "U0193",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0305",
+      "ids": [
+        "BOOT_SJIS_0305"
+      ],
+      "source_text": "こうしちゃいられない！\nすぐにテレビ局に行かないとね！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "이러고 있을 수 없지!\n당장 방송국으로 가야겠어!"
+    },
+    {
+      "uid": "U0194",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0307",
+      "ids": [
+        "BOOT_SJIS_0307"
+      ],
+      "source_text": "え、ええと源さん　この人は？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": "저, 저기 겐씨, 이 사람은?"
+    },
+    {
+      "uid": "U0195",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0309",
+      "ids": [
+        "BOOT_SJIS_0309"
+      ],
+      "source_text": "私は白石サヤ\n源さんとはちょっとした仲なの",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 42,
+      "code_only": false,
+      "translation": "난 시라이시 사야야\n겐씨와는 조금 특별한 사이라지"
+    },
+    {
+      "uid": "U0196",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0311",
+      "ids": [
+        "BOOT_SJIS_0311"
+      ],
+      "source_text": "えっ？　何それ？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": "어? 그게 무슨 소리야?"
+    },
+    {
+      "uid": "U0197",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0313",
+      "ids": [
+        "BOOT_SJIS_0313"
+      ],
+      "source_text": "そんなことより源さん、\n今から海にでも行きましょうよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "그것보다 겐씨,\n지금 바다에나 같이 갈래?"
+    },
+    {
+      "uid": "U0198",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0315",
+      "ids": [
+        "BOOT_SJIS_0315"
+      ],
+      "source_text": "そ、そうだ！　源さん！　海が！\n『亜多望海岸』がクロモク組に！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": "그, 그래! 겐씨! 바다가!\n『아타보 해안』이 쿠로모쿠파한테!"
+    },
+    {
+      "uid": "U0199",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0317",
+      "ids": [
+        "BOOT_SJIS_0317"
+      ],
+      "source_text": "なんだってぇ！　よぅし！\n行ってくるぜ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 40,
+      "code_only": false,
+      "translation": "뭐라고?! 좋았어!\n당장 다녀올게!"
+    },
+    {
+      "uid": "U0200",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0319",
+      "ids": [
+        "BOOT_SJIS_0319"
+      ],
+      "source_text": "あっ…　またクロモク組なの？\nこんな所にまでどういうつもりかしら？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": "앗… 또 쿠로모쿠파야?\n이런 곳까지 무슨 속셈인 걸까?"
+    },
+    {
+      "uid": "U0201",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0321",
+      "ids": [
+        "BOOT_SJIS_0321"
+      ],
+      "source_text": "これじゃあ、せっかくの海水浴が台無しよ\nクロモク組には帰ってもらいましょう！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 76,
+      "code_only": false,
+      "translation": "이래선 모처럼 온 해수욕이 엉망이잖아\n쿠로모쿠파는 당장 쫓아내야겠어!"
+    },
+    {
+      "uid": "U0202",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0323",
+      "ids": [
+        "BOOT_SJIS_0323"
+      ],
+      "source_text": "ふぅ　今日はたまのオフだからねぇ\n海でゆっくり日光浴でも…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "후우, 오늘은 모처럼 쉬는 날이니까\n바다에서 느긋하게 일광욕이나…"
+    },
+    {
+      "uid": "U0203",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0325",
+      "ids": [
+        "BOOT_SJIS_0325"
+      ],
+      "source_text": "…って、ウチの連中じゃないかい！\nよりによって何でここにいるかねぇ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": "…어라, 우리 패거리들이잖아!\n하필이면 왜 여기 있는 거야"
+    },
+    {
+      "uid": "U0204",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0327",
+      "ids": [
+        "BOOT_SJIS_0327"
+      ],
+      "source_text": "これじゃあ、せっかくのオフが台無しだよ\nあいつらには帰ってもらうとしようかねぇ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 78,
+      "code_only": false,
+      "translation": "이래선 모처럼의 휴일이 엉망이잖아\n저 녀석들은 쫓아내 버려야겠어"
+    },
+    {
+      "uid": "U0205",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0329",
+      "ids": [
+        "BOOT_SJIS_0329"
+      ],
+      "source_text": "源さん！　お願い！\nピンチヒッターになって！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 44,
+      "code_only": false,
+      "translation": "겐씨! 부탁이야!\n대타로 좀 나가 줘!"
+    },
+    {
+      "uid": "U0206",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0331",
+      "ids": [
+        "BOOT_SJIS_0331"
+      ],
+      "source_text": "落ち着けカンナちゃん\nどういうことなんだい？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 44,
+      "code_only": false,
+      "translation": "진정해, 칸나 양\n무슨 일인데 그래?"
+    },
+    {
+      "uid": "U0207",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0333",
+      "ids": [
+        "BOOT_SJIS_0333"
+      ],
+      "source_text": "クロモク組との野球の試合で、\n桐島組がひどい目に遭ってるの！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "쿠로모쿠파와의 야구 경기에서\n키리시마 건설이 험한 꼴을 당하고 있어!"
+    },
+    {
+      "uid": "U0208",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0335",
+      "ids": [
+        "BOOT_SJIS_0335"
+      ],
+      "source_text": "分かったぜカンナちゃん　俺が\n逆転サヨナラホームランを打ってやるぜ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 68,
+      "code_only": false,
+      "translation": "알았어, 칸나 양! 내가\n역전 끝내기 홈런을 날려 주마!"
+    },
+    {
+      "uid": "U0209",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0337",
+      "ids": [
+        "BOOT_SJIS_0337"
+      ],
+      "source_text": "みんなが野球の試合をする相手が\nまさかクロモク組のチームだなんて…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": "다들 야구 시합하는 상대가\n설마 쿠로모쿠파 팀일 줄이야…"
+    },
+    {
+      "uid": "U0210",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0339",
+      "ids": [
+        "BOOT_SJIS_0339"
+      ],
+      "source_text": "しかも酷いラフプレーの連続で\nみんなケガだらけじゃない",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "게다가 거친 반칙 플레이 투성이라\n다들 상처투성이잖아"
+    },
+    {
+      "uid": "U0211",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0341",
+      "ids": [
+        "BOOT_SJIS_0341"
+      ],
+      "source_text": "なんて卑怯な人たちなの！\n許せない！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 36,
+      "code_only": false,
+      "translation": "어쩜 저렇게 비겁한 사람들이 다 있어!\n용서 못 해!"
+    },
+    {
+      "uid": "U0212",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0343",
+      "ids": [
+        "BOOT_SJIS_0343"
+      ],
+      "source_text": "おやっ　今日はウチの連中が\n試合をしてるのかい",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 46,
+      "code_only": false,
+      "translation": "어라, 오늘은 우리 패거리들이\n시합을 하고 있는 거야?"
+    },
+    {
+      "uid": "U0213",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0345",
+      "ids": [
+        "BOOT_SJIS_0345"
+      ],
+      "source_text": "…なんだいこれは？　どいつもこいつも\n気の抜けたプレイばかりじゃないか！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 72,
+      "code_only": false,
+      "translation": "…뭐야 이건? 하나같이\n김빠진 플레이만 하고 있잖아!"
+    },
+    {
+      "uid": "U0214",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0347",
+      "ids": [
+        "BOOT_SJIS_0347"
+      ],
+      "source_text": "どうやらちょっとアタイが\n揉んでやらなきゃいけないようだね！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "아무래도 내가 좀\n기강을 잡아 줘야겠는걸!"
+    },
+    {
+      "uid": "U0215",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0349",
+      "ids": [
+        "BOOT_SJIS_0349"
+      ],
+      "source_text": "ねえねえ、源さん！\n源さんは落語が好きって聞いたけど本当？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "있잖아, 겐씨!\n겐씨 만담 좋아한다던데 정말이야?"
+    },
+    {
+      "uid": "U0216",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0351",
+      "ids": [
+        "BOOT_SJIS_0351"
+      ],
+      "source_text": "ああ、寄席にもたまに寄るぜ\nでもヤブから棒に、どうかしたのかい？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": "어, 공연장에도 가끔 들르지\n근데 뜬금없이 무슨 일이야?"
+    },
+    {
+      "uid": "U0217",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0353",
+      "ids": [
+        "BOOT_SJIS_0353"
+      ],
+      "source_text": "実は私の知り合いがやっている演芸場で\n落語家の人が急に来れなくなってしまって",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 76,
+      "code_only": false,
+      "translation": "사실 아는 분이 하는 연예장에서\n만담가가 갑자기 못 오게 돼 버렸대"
+    },
+    {
+      "uid": "U0218",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0355",
+      "ids": [
+        "BOOT_SJIS_0355"
+      ],
+      "source_text": "お願いっ！\n源さんに高座へ上がってほしいの！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 44,
+      "code_only": false,
+      "translation": "부탁이야!\n겐씨가 무대에 올라가 줬으면 해!"
+    },
+    {
+      "uid": "U0219",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0357",
+      "ids": [
+        "BOOT_SJIS_0357"
+      ],
+      "source_text": "俺が！？　…仕方ねえ\nそこまで言うなら放っておけねえな！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "내가?! …할 수 없지\n그렇게까지 말하면 모른 척할 수 없잖냐!"
+    },
+    {
+      "uid": "U0220",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0359",
+      "ids": [
+        "BOOT_SJIS_0359"
+      ],
+      "source_text": "えっ？　落語家の人が来れなくなったの？\nそんなぁ　みんな、楽しみにしてたのに…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 78,
+      "code_only": false,
+      "translation": "어? 만담가가 못 오게 됐다고?\n그럴 수가… 다들 기대하고 있었는데…"
+    },
+    {
+      "uid": "U0221",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0361",
+      "ids": [
+        "BOOT_SJIS_0361"
+      ],
+      "source_text": "でも、このままじゃ怒り出すお客さんが\nいるかも…　それなら私が…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": "그래도 이대로면 화내는 손님이\n있을지도 몰라… 그렇다면 내가…"
+    },
+    {
+      "uid": "U0222",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0363",
+      "ids": [
+        "BOOT_SJIS_0363"
+      ],
+      "source_text": "落語家が来れなくなったから\n今日の寄席は中止？　冗談じゃないよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": "만담가가 못 오게 됐으니까\n오늘 공연은 취소? 장난해?!"
+    },
+    {
+      "uid": "U0223",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0365",
+      "ids": [
+        "BOOT_SJIS_0365"
+      ],
+      "source_text": "楽しみにして来てくれたお客に\n失礼だと思わないのかい！？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "기대하고 찾아온 손님들한테\n실례라고 생각 안 해?!"
+    },
+    {
+      "uid": "U0224",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0367",
+      "ids": [
+        "BOOT_SJIS_0367"
+      ],
+      "source_text": "…しょうがない　ここはアタイが\n一肌脱ぐしかないようだね！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "…어쩔 수 없지, 여긴 내가\n직접 나서는 수밖에 없겠네!"
+    },
+    {
+      "uid": "U0225",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0369",
+      "ids": [
+        "BOOT_SJIS_0369"
+      ],
+      "source_text": "そういやあ　カンナちゃん\n最近、妹のアガリちゃんは元気かい？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "그러고 보니 칸나 양,\n요즘 동생 아가리 양은 잘 지내?"
+    },
+    {
+      "uid": "U0226",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0371",
+      "ids": [
+        "BOOT_SJIS_0371"
+      ],
+      "source_text": "うん、いつもどおり源八郎さんの\n「すし源」でアルバイトしてるわ　",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": "응, 평소처럼 겐파치로 씨네\n「스시겐」에서 아르바이트하고 있어"
+    },
+    {
+      "uid": "U0227",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0373",
+      "ids": [
+        "BOOT_SJIS_0373"
+      ],
+      "source_text": "でも…　最近タコが手に入らないらしいの\n海でも急にとれなくなったらしくて…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 74,
+      "code_only": false,
+      "translation": "근데… 요즘 문어를 구할 수가 없대\n바다에서도 갑자기 안 잡힌다나 봐…"
+    },
+    {
+      "uid": "U0228",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0375",
+      "ids": [
+        "BOOT_SJIS_0375"
+      ],
+      "source_text": "寿司屋にタコがねえなんて…\nそいつは一大事じゃねえか！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "초밥집에 문어가 없다니…\n그거 큰일이잖냐!"
+    },
+    {
+      "uid": "U0229",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0377",
+      "ids": [
+        "BOOT_SJIS_0377"
+      ],
+      "source_text": "親父が昔、作った潜水服があるんでぃ\n俺がひと潜りしてタコを捕まえてやらあ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 74,
+      "code_only": false,
+      "translation": "아버지가 옛날에 만든 잠수복이 있어!\n내가 한 번 잠수해서 문어를 잡아다 주마!"
+    },
+    {
+      "uid": "U0230",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0378",
+      "ids": [
+        "BOOT_SJIS_0378"
+      ],
+      "source_text": "カンナと廃病院に入る",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": "칸나와 폐병원에 들어간다"
+    },
+    {
+      "uid": "U0231",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0379",
+      "ids": [
+        "BOOT_SJIS_0379"
+      ],
+      "source_text": "ミカと廃病院に入る",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "미카와 폐병원에 들어간다"
+    },
+    {
+      "uid": "U0232",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0381",
+      "ids": [
+        "BOOT_SJIS_0381"
+      ],
+      "source_text": "源さん知ってる？　小和井病院のウワサ…\n夜な夜な妙なうめき声が聞こえるって…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 76,
+      "code_only": false,
+      "translation": "겐씨 알아? 코와이 병원 소문…\n밤마다 기괴한 신음소리가 들린대…"
+    },
+    {
+      "uid": "U0233",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0383",
+      "ids": [
+        "BOOT_SJIS_0383"
+      ],
+      "source_text": "面白そうな話じゃないか　源の字\nその話乗った！　アタイも行くよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": "재밌겠는데, 겐!\n나도 낄게! 같이 가자!"
+    },
+    {
+      "uid": "U0234",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0385",
+      "ids": [
+        "BOOT_SJIS_0385"
+      ],
+      "source_text": "な、なによ　いきなり！\n小和井病院へは私が一緒に行くの！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "뭐, 뭐야 갑자기!\n코와이 병원엔 내가 같이 갈 거야!"
+    },
+    {
+      "uid": "U0235",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0387",
+      "ids": [
+        "BOOT_SJIS_0387"
+      ],
+      "source_text": "よし、カンナちゃん\nウワサが本当か確めに行こうぜ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": "좋아, 칸나 양\n소문이 진짜인지 확인하러 가자!"
+    },
+    {
+      "uid": "U0236",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0389",
+      "ids": [
+        "BOOT_SJIS_0389"
+      ],
+      "source_text": "う、うん！\n（やっぱりちょっと怖いけど…）",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 42,
+      "code_only": false,
+      "translation": "으, 응!\n(역시 좀 무섭긴 하지만…)"
+    },
+    {
+      "uid": "U0237",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0391",
+      "ids": [
+        "BOOT_SJIS_0391"
+      ],
+      "source_text": "よし、ミカ　よろしく頼むぜ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": "좋아, 미카. 잘 부탁한다!"
+    },
+    {
+      "uid": "U0238",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0393",
+      "ids": [
+        "BOOT_SJIS_0393"
+      ],
+      "source_text": "ああ！　じゃあ行こうか！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": "응! 그럼 가 볼까!"
+    },
+    {
+      "uid": "U0239",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0395",
+      "ids": [
+        "BOOT_SJIS_0395"
+      ],
+      "source_text": "黒木氷介！　てめえらいったい\n何をたくらんでやがるんだいっ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "쿠로모쿠 효스케! 네 녀석들 대체\n무슨 수작을 꾸미는 거냐!"
+    },
+    {
+      "uid": "U0240",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0396",
+      "ids": [
+        "BOOT_SJIS_0396",
+        "BOOT_SJIS_0400",
+        "BOOT_SJIS_0404",
+        "BOOT_SJIS_0408",
+        "BOOT_SJIS_0412",
+        "BOOT_SJIS_0416",
+        "BOOT_SJIS_0420",
+        "BOOT_SJIS_0424",
+        "BOOT_SJIS_0426",
+        "BOOT_SJIS_0434",
+        "BOOT_SJIS_0683",
+        "M_01_03_01_0005",
+        "M_01_03_01_0013",
+        "M_01_03_01_0015",
+        "M_01_03_01_0023",
+        "M_01_03_01_0041",
+        "M_01_03_01_0087",
+        "M_01_03_02_0005",
+        "M_01_03_02_0007",
+        "M_01_03_02_0009",
+        "M_01_03_02_0013",
+        "M_01_03_02_0015",
+        "M_01_03_02_0023",
+        "M_01_03_02_0025",
+        "M_01_03_02_0027",
+        "M_01_03_02_0031",
+        "M_01_03_02_0033",
+        "M_01_03_02_0037",
+        "M_01_03_02_0041",
+        "M_01_03_02_0045",
+        "M_03_01_01_0001",
+        "M_03_01_01_0009",
+        "M_03_01_01_0011",
+        "M_03_01_01_0013",
+        "M_10_01_01_0001",
+        "M_10_01_01_0003",
+        "M_10_01_01_0005",
+        "M_10_01_01_0009",
+        "M_10_01_01_0015"
+      ],
+      "source_text": "黒木氷介",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "쿠로모쿠 효스케"
+    },
+    {
+      "uid": "U0241",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0397",
+      "ids": [
+        "BOOT_SJIS_0397",
+        "BOOT_SJIS_0409"
+      ],
+      "source_text": "何のことや？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "무슨 소리고?"
+    },
+    {
+      "uid": "U0242",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0399",
+      "ids": [
+        "BOOT_SJIS_0399"
+      ],
+      "source_text": "とぼけるねぃっ\n「崇高な計画」のことでぃっ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 44,
+      "code_only": false,
+      "translation": "시치미 떼지 마!\n「숭고한 계획」 말이야!"
+    },
+    {
+      "uid": "U0243",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0401",
+      "ids": [
+        "BOOT_SJIS_0401",
+        "BOOT_SJIS_0413"
+      ],
+      "source_text": "ああ、あれか　あれは要するに\n「より高い利益を追求する」ということや",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 68,
+      "code_only": false,
+      "translation": "아아, 그거 말이가. 그건 한마디로\n「더 높은 이익을 추구한다」는 거다 아이가"
+    },
+    {
+      "uid": "U0244",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0403",
+      "ids": [
+        "BOOT_SJIS_0403"
+      ],
+      "source_text": "要するに金儲けってことか！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": "한마디로 돈벌이라는 거냐!"
+    },
+    {
+      "uid": "U0245",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0405",
+      "ids": [
+        "BOOT_SJIS_0405",
+        "BOOT_SJIS_0417"
+      ],
+      "source_text": "会社が金儲けして何が悪い！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": "회사가 돈 버는 게 뭐가 나쁘단 말이고!"
+    },
+    {
+      "uid": "U0246",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0407",
+      "ids": [
+        "BOOT_SJIS_0407"
+      ],
+      "source_text": "黒木氷介！　あなたたち、いったい\n何をたくらんでいるの！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "쿠로모쿠 효스케! 당신들 대체\n무슨 일을 꾸미고 있는 거야!"
+    },
+    {
+      "uid": "U0247",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0411",
+      "ids": [
+        "BOOT_SJIS_0411"
+      ],
+      "source_text": "とぼけないでっ！\n「崇高な計画」のことよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 42,
+      "code_only": false,
+      "translation": "시치미 떼지 마!\n「숭고한 계획」 말이야!"
+    },
+    {
+      "uid": "U0248",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0415",
+      "ids": [
+        "BOOT_SJIS_0415"
+      ],
+      "source_text": "要するにお金儲けってこと！？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": "결국 돈벌이라는 거잖아?!"
+    },
+    {
+      "uid": "U0249",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0419",
+      "ids": [
+        "BOOT_SJIS_0419"
+      ],
+      "source_text": "社長　最近のウチのやり口は\nちょっとあんまりじゃないかい？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "사장, 요즘 우리 수법은\n좀 너무한 거 아니야?"
+    },
+    {
+      "uid": "U0250",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0421",
+      "ids": [
+        "BOOT_SJIS_0421"
+      ],
+      "source_text": "なんや　ミカ？\nワイのやり方にケチつけるゆうんか？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": "와 그라노, 미카?\n내 방식에 토 달겠다는 기가?"
+    }
+  ]
+}

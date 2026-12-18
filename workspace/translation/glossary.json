@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "status": "approved",
+  "approved_by": "user",
+  "approved_at": "2026-12-18",
+  "title": "Ikuze! Gen-san - Yuuyake Daiku Monogatari (ULJS-00141 v1.01)",
+  "decisions": [
+    {
+      "decision_id": "TERM-001",
+      "source": "源さん / 大工の源さん",
+      "approved": "겐씨 / 목수 겐씨",
+      "alternatives": ["겐상 / 대공의 겐상"],
+      "scope": "global_title_and_address",
+      "state": "approved"
+    },
+    {
+      "decision_id": "TERM-002",
+      "source": "クロモク組 / 桐島組",
+      "approved": "쿠로모쿠파 / 키리시마 건설",
+      "alternatives": ["쿠로모쿠조 / 키리시마조"],
+      "scope": "global_organizations",
+      "state": "approved"
+    },
+    {
+      "decision_id": "TERM-003",
+      "source": "黒木氷介",
+      "approved": "쿠로모쿠 효스케",
+      "alternatives": ["쿠로키 효스케"],
+      "scope": "global_character_name",
+      "state": "approved"
+    },
+    {
+      "decision_id": "TERM-004",
+      "source": "カンナちゃん",
+      "approved": "칸나 양",
+      "alternatives": ["칸나", "칸나쨩"],
+      "scope": "global_character_name_and_address",
+      "state": "approved"
+    },
+    {
+      "decision_id": "TERM-005",
+      "source": "黒木氷介 関西弁",
+      "approved": "능글맞고 거만한 사투리풍(동남방언 뉘앙스)",
+      "alternatives": ["거만한 표준어 악덕 사장 말투"],
+      "scope": "speaker_voice_kuromoku",
+      "state": "approved"
+    }
+  ],
+  "terms": {
+    "いくぜっ！源さん ～夕焼け大工物語～": "가자! 겐씨 ~석양의 목수 이야기~",
+    "源さん": "겐씨",
+    "大工の源さん": "목수 겐씨",
+    "田村源三": "타무라 겐조",
+    "桐島カンナ": "키리시마 칸나",
+    "カンナちゃん": "칸나 양",
+    "刃渡ミカ": "하와타리 미카",
+    "白石サヤ": "시라이시 사야",
+    "黒木氷介": "쿠로모쿠 효스케",
+    "Ｄｒ．パラレル": "Dr. 패럴렐",
+    "八波ダン": "하나미 단",
+    "ダイナマイト・ダン": "다이나마이트 단",
+    "田村源六": "타무라 겐로쿠",
+    "田村みわ子": "타무라 미와코",
+    "田村源九郎": "타무라 겐쿠로",
+    "部乱目町": "베란메 마을",
+    "部乱目高校": "베란메 고등학교",
+    "桐島組": "키리시마 건설",
+    "クロモク組": "쿠로모쿠파",
+    "白石コンツェルン": "시라이시 콘체른",
+    "テヤンデーＸ": "테얀데 X",
+    "てやん亭源三": "테얀테이 겐조",
+    "人情フキダシ": "인정 말풍선",
+    "人情ぶっ飛ばし": "인정 날리기",
+    "横ぶっ飛ばし攻撃": "가로 날리기 공격",
+    "奥ぶっ飛ばし攻撃": "안쪽 날리기 공격",
+    "特殊技": "특수기",
+    "弁当": "도시락",
+    "お礼の手紙": "감사 편지",
+    "記念品": "기념품",
+    "履歴書": "이력서",
+    "新入り": "풋내기",
+    "職人": "장인",
+    "匠": "명장",
+    "人間国宝": "인간문화재"
+  }
+}

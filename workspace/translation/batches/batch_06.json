@@ -1,0 +1,1889 @@
+{
+  "batch_id": "batch_06",
+  "count": 125,
+  "items": [
+    {
+      "uid": "U0626",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0901",
+      "ids": [
+        "BOOT_SJIS_0901"
+      ],
+      "source_text": "マスコット",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0627",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0902",
+      "ids": [
+        "BOOT_SJIS_0902",
+        "BOOT_SJIS_0903"
+      ],
+      "source_text": "風船作業員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0628",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0904",
+      "ids": [
+        "BOOT_SJIS_0904",
+        "BOOT_SJIS_0912",
+        "BOOT_SJIS_0913"
+      ],
+      "source_text": "高校生",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0629",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0906",
+      "ids": [
+        "BOOT_SJIS_0906",
+        "BOOT_SJIS_0907",
+        "BOOT_SJIS_0908",
+        "BOOT_SJIS_0909",
+        "BOOT_SJIS_0910"
+      ],
+      "source_text": "着ぐるみ男",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0630",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0911",
+      "ids": [
+        "BOOT_SJIS_0911"
+      ],
+      "source_text": "レスラー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0631",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0914",
+      "ids": [
+        "BOOT_SJIS_0914"
+      ],
+      "source_text": "マネージャー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0632",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0915",
+      "ids": [
+        "BOOT_SJIS_0915"
+      ],
+      "source_text": "タレント",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0633",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0916",
+      "ids": [
+        "BOOT_SJIS_0916"
+      ],
+      "source_text": "縛られた男",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0634",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0917",
+      "ids": [
+        "BOOT_SJIS_0917"
+      ],
+      "source_text": "幼なじみ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0635",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0918",
+      "ids": [
+        "BOOT_SJIS_0918"
+      ],
+      "source_text": "下っ端",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0636",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0919",
+      "ids": [
+        "BOOT_SJIS_0919"
+      ],
+      "source_text": "プレハブの鬼",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0637",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0920",
+      "ids": [
+        "BOOT_SJIS_0920"
+      ],
+      "source_text": "若者",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0638",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0921",
+      "ids": [
+        "BOOT_SJIS_0921"
+      ],
+      "source_text": "サメ飼育員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0639",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0922",
+      "ids": [
+        "BOOT_SJIS_0922"
+      ],
+      "source_text": "宇宙飛行士",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0640",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0923",
+      "ids": [
+        "BOOT_SJIS_0923"
+      ],
+      "source_text": "ホラー映画好きの彼女。\n近所でも評判の心霊スポット\n「小和井病院」に行かないかって\n誘ったら一発でＯＫだった。\nでもまさか本物のお化けが出るとは…。",
+      "tokens": [],
+      "newline_count": 4,
+      "min_slot_bytes": 145,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0641",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0924",
+      "ids": [
+        "BOOT_SJIS_0924"
+      ],
+      "source_text": "彼女も本物はさすがに怖かったみたい。\n彼女に抱きつかれてうれしいのが半分\nお化けが怖いのが半分で\nどうしていいかわからなかったよ。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 128,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0642",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0925",
+      "ids": [
+        "BOOT_SJIS_0925"
+      ],
+      "source_text": "でも$jに\n恐怖をぶっとばしてもらったボクは\n震える彼女に手を差し出したんだ。\n彼女は目をぎゅっとつぶって\n夢中でしがみついてきてくれたよ。\nあの時の彼女、かわいかったなあ。\nそんなおいしい…いや甘い思い出も\n$jのおかげさ。\n本当にありがとう。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 235,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0643",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0926",
+      "ids": [
+        "BOOT_SJIS_0926"
+      ],
+      "source_text": "そんな時$jに\n下心をぶっとばされたボクは\nもう怖さで頭が一杯になって\n部屋のすみで震えるだけだった。\n当然、彼女はそんなボクを見て\nあきれてしまったよ。トホホ…。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 158,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0644",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0927",
+      "ids": [
+        "BOOT_SJIS_0927"
+      ],
+      "source_text": "でもおかげでボクは決心したよ。\n次同じようなことがあった時\nその時は彼女を守るんだって。\n決して恐怖に負けたりしないって。\n\n今度のことは自分を見つめなおすための\nいいきっかけになったよ。\n本当にありがとう。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 202,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0645",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0928",
+      "ids": [
+        "BOOT_SJIS_0928"
+      ],
+      "source_text": "ずっと一家全員で住める家が欲しいと\n思っていました。\nそうすればバラバラになった家族も\n呼び戻すことができるって。\n大工の源さんが私の想像の中の家を\nぶっとばして建ててくれたおかげで\nその夢が現実となったんです。\nこんなにうれしいことはありません。\n本当にありがとうございます。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 271,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0646",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0929",
+      "ids": [
+        "BOOT_SJIS_0929"
+      ],
+      "source_text": "こないだはどうも。\n「家が欲しい」というささやかな夢を\nむざんにも打ち砕かれた男ですよ。\nそう、あんたにね…。\nいつか立派な家を建てて\n今はバラバラになっている家族も\n呼び戻して暮らすのが夢だったのに\nその夢をあんたは打ち砕いた…。\nこの礼はいつかさせてもらうぜ…。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 259,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0647",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0930",
+      "ids": [
+        "BOOT_SJIS_0930"
+      ],
+      "source_text": "居心地が良かったこの病院も\n最近やたらと騒がしい。\nかと思ったら今度はお化けまで！\nこんなところに住んでられねぇ！\n\n$jが来るまでは\nそう思ってふるえてるだけだった。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 161,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0648",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0931",
+      "ids": [
+        "BOOT_SJIS_0931"
+      ],
+      "source_text": "だけど$jに\nそんないじけた心をぶっとばされた時\n気づいたんだ。\n戦わなければ何も守れないって。\n俺は空き缶を手に立ち向かったよ…。\n\nそれからどうしたって？\n今でも俺はあの病院に住んでるよ。\n近くに来る時は歓迎するぜ。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 211,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0649",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0932",
+      "ids": [
+        "BOOT_SJIS_0932"
+      ],
+      "source_text": "相棒と２人、各地をさまよって\nやっと手に入れた安息の地。\nだがそれも「奴ら」が来たことで\nいとも簡単に奪われてしまった。\n奪われるのは慣れてるにしても\nお化けの相手は慣れちゃいない。\n情けないことに震えるだけだったよ。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 213,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0650",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0933",
+      "ids": [
+        "BOOT_SJIS_0933"
+      ],
+      "source_text": "けど$jが来てくれて\n俺の恐怖をぶっとばしてくれて…。\nおかげで俺は震えるだけの自分から\nおさらばすることができた。\n今では自信たっぷりに\nあの病院で寝起きしてるぜ！\n本当にありがとな。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 179,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0651",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0934",
+      "ids": [
+        "BOOT_SJIS_0934"
+      ],
+      "source_text": "くそーっ！　病院で暴れてたら！\n人がいないのをいいことに\nデート場所にしてる奴らがいて！\n目の前でイチャイチャし始めやがった！\nその雰囲気を$jに\nぶっとばしてこられたせいで\nますます腹が立ってきた！\nこうなりゃ余計に暴れてやるぜ！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 224,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0652",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0935",
+      "ids": [
+        "BOOT_SJIS_0935"
+      ],
+      "source_text": "怖いのをやっと我慢して\n廃病院に隠れてたら…。\n同じく中に入ったはいいものの\n怖くて震えてる人が来たんだよ…。\nその雰囲気を$jに\nぶっとばしてこられたせいで\nますます怖くなってしまって…。\nもう仕事どころじゃないよ…。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 212,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0653",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0936",
+      "ids": [
+        "BOOT_SJIS_0936"
+      ],
+      "source_text": "私の名は日高俊之。\nクロモク組が勝戸橋野球場で暴れた時に\nその試合の球審をしていた者だ。\nクロモク組のプレーはひどかった。\nバットを完全に武器だと思っていた。\n野球とラグビーの区別がつかないような\nそんなラフプレーの連続だった。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 223,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0654",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0937",
+      "ids": [
+        "BOOT_SJIS_0937"
+      ],
+      "source_text": "しかし、奴らのラフプレーの対象が\nいつ自分に向くのかと恐怖するあまり\n球審として公平なジャッジを下すことが\nできなかったのだ。\nまさに球審としてアウトだったよ。",
+      "tokens": [],
+      "newline_count": 4,
+      "min_slot_bytes": 157,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0655",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0938",
+      "ids": [
+        "BOOT_SJIS_0938"
+      ],
+      "source_text": "だが「$j」が\n私の弱気をぶっとばしたおかげで\n現場の監督であれ、野球の監督であれ\n悪質な反則には『アウト！』の一声で\n立ち向かうことができたんだ。\nこれからも心のストライクゾーンは\nいつも正確にジャッジしようと思う。\nそういう意味で今回は助けられた。\n本当に深く感謝しているよ。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 271,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0656",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0939",
+      "ids": [
+        "BOOT_SJIS_0939"
+      ],
+      "source_text": "俺はクロモク組に入る前までは\nバリバリの高校球児だったんだ。\nそんな俺が仕事とはいえど\nマスコットのふりをして暴れて\n球審にバットを向けるなんて…。\nだから『$j』に\n球審の恐怖を伝えられた時\n俺は動けなくなってしまったんだ。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 218,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0657",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0940",
+      "ids": [
+        "BOOT_SJIS_0940"
+      ],
+      "source_text": "球審の叫んだ「アウト！」にも\nそのまま従って帰ってしまって…。\n後で社長にはひどく怒られたよ。\nでもこれで良かったのかもしれない。\n俺にとっては今でもやっぱり\nグラウンドは汚せない存在なんだ。\n\n『$j』\nあの時の俺を止めてくれてありがとう。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 233,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0658",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0941",
+      "ids": [
+        "BOOT_SJIS_0941"
+      ],
+      "source_text": "イナセダーネ遊園地に勤めて二十年。\n毎日ただ風船をふくらませる日々に\n俺は正直、飽きてたんだ。\n最新の乗り物を動かしたり\nマスコットとして写真を撮られたり\nそんな仕事がしたいって思ってた。\n俺だって人気者になりたいって。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 215,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0659",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0942",
+      "ids": [
+        "BOOT_SJIS_0942"
+      ],
+      "source_text": "でもあの日、気づいたんだ。\n俺は風船をふくらませてるだけじゃなく\nみんなの夢をふくらませてるってね。\nこれからも遊園地に来た子ども達へ\nふくらんだ夢、届けるよ。\n$jよ。\nしなびた風船みたいだった俺の心を\nかち割ってくれてありがとう！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 226,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0660",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0943",
+      "ids": [
+        "BOOT_SJIS_0943"
+      ],
+      "source_text": "そんな気持ちで仕事をしていたところ\n残っていた最後のやる気まで\nぶっとばされてしまって。\nつい仕事中にうとうとしちゃったよ。\n日差しの中のうたた寝なんて最高だね。\n心地よい睡眠をありがとう！",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 186,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0661",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0944",
+      "ids": [
+        "BOOT_SJIS_0944"
+      ],
+      "source_text": "いやー、助けられたな。\n$jにはさ。\nクラスメートの美穂を誘って\n遊園地まで来たのはいいけど。\n来た瞬間、テンション上がっちゃって。\n１人で盛り上がりすぎたせいで\n美穂もちょっと引いてたぐらいだった。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 193,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0662",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0945",
+      "ids": [
+        "BOOT_SJIS_0945"
+      ],
+      "source_text": "そこを$jが\n興奮しすぎた俺をぶっとばしてくれて\nいつものクールな俺に戻ったよ。\nマジメに将来の夢なんて語ったら\n美穂も感動したみたいで\n自分から抱き着いてきてくれて。\n最高の遊園地デートだった！\n全部$jのおかげさ。\n本当にサンキューな！",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 229,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0663",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0946",
+      "ids": [
+        "BOOT_SJIS_0946"
+      ],
+      "source_text": "『初デートにはイナセダーネ遊園地。\n見つめ合えば思いが伝わる大観覧車』\n\nそんな雑誌のキャッチフレーズから\nボクと加奈の初デートは始まりました。\n（あ、加奈はボクの幼なじみです）\n\nでもそんな気心の知れたボク達だけに\n改まってデートなんて恥ずかしくて。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 245,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0664",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0947",
+      "ids": [
+        "BOOT_SJIS_0947"
+      ],
+      "source_text": "観覧車に乗ったはいいものの\nボクと加奈、２人ともまるで…。\n相手がそこにいないかのように\n景色ばかり見つめていました。\n\nまさにそんな時でした。\nボク達のシャイな感性を\n$jによって\nぶっとばされたのは。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 195,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0665",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0948",
+      "ids": [
+        "BOOT_SJIS_0948"
+      ],
+      "source_text": "突然の物音にびっくりして\nお互いを見つめ合ったボク達。\nその時、わかったんです。\n『見つめ合えば思いが伝わる大観覧車』\nあの言葉は本当だって…。\n$j…。\n本当にありがとう…。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 169,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0666",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0949",
+      "ids": [
+        "BOOT_SJIS_0949"
+      ],
+      "source_text": "仕事で遊園地を荒らすことになった俺。\n遊園地に行くのは高校以来久しぶりで\nあの頃は若かったな…なんて\n昔を思い出しながら荒らしてたんだ。\n\nそんな時『$j』に\nあの頃のような若い情熱をぶっとばされ\n気づけば体中が熱くなっていたんだ。\nいわゆる大興奮って奴さ。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 249,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0667",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0950",
+      "ids": [
+        "BOOT_SJIS_0950"
+      ],
+      "source_text": "興奮して仕事どころじゃなかったが\nあの頃の気持ちを一瞬でも取り戻せて\nうれしかったぜ。\nしかも悪い血を出しきったのか\nその後にあった会社の健康診断では\n血流がサラサラになっていたんだ。\nこれもみんなあんたのおかげだ。\n敵ながら感謝するぜ！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 232,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0668",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0951",
+      "ids": [
+        "BOOT_SJIS_0951"
+      ],
+      "source_text": "忘れていた甘酸っぱい気持ち。\nまるで青いリンゴをかじったみたい。\nこんな気持ちをぶつけられたら\nもうどうしていいかわからない。\n遊園地を荒らすどころの話じゃないよ。\n今はこの甘酸っぱさにひたっていたい。\nああ、うれし恥ずかしい～！",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 225,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0669",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0952",
+      "ids": [
+        "BOOT_SJIS_0952"
+      ],
+      "source_text": "やはり俺はもう若くないようだ。\nせっかく思い出したあの頃の気持ちも\n一瞬で冷めてしまった。\nしかしそれでいい。\nそれが大人になったということだ。\n悔やむことなど何もない。\n俺は仕事に生きると決めたんだ！\n$jよ！\n現実を思い出させてくれてありがとよ！",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 241,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0670",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0953",
+      "ids": [
+        "BOOT_SJIS_0953"
+      ],
+      "source_text": "船に乗って遊園地を荒らしてる時\n$jに\n恥ずかしい気持ちをぶつけられたせいか\n初恋の子とボートに乗った日のことを\n思い出して、何だか恥ずかしくなった。\nあの子、今は何してるんだろう。\n久しぶりに手紙でも出そうと思って\nついでにこの手紙を送るよ。\n思い出すきっかけをありがとう。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 267,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0671",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0954",
+      "ids": [
+        "BOOT_SJIS_0954"
+      ],
+      "source_text": "考えてみれば初恋のあの子だって\nあれから何十年もたってるんだ。\nとっくに結婚して子どももいるだろう。\n手紙なんて今さら迷惑だよな。\n$jよ\n甘い考えをぶっとばしてくれて\nありがとうよ。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 177,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0672",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0955",
+      "ids": [
+        "BOOT_SJIS_0955"
+      ],
+      "source_text": "「プロレスラーになりたい！」と\n故郷を飛び出して十年。\n覆面レスラー「トンマスク」が\n今の俺の名前っス。\n…覆面レスラーは大体悪役なんス。\nだから相手にひどい反則をしたり\nときには見てるお客さんにまで\n鉄パイプでなぐりかかったりするんス。\n気の弱い俺には辛い仕事っス…。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 263,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0673",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0956",
+      "ids": [
+        "BOOT_SJIS_0956"
+      ],
+      "source_text": "でも、その悩みをぶっとばされて\nがむしゃらに砂浜を走っていった時。\n観客の泣き叫ぶ声こそが俺にとって\n最高のＢＧＭだって思い出したんス。\nだからもう迷わないっス。\n早速、次の試合で使う毒霧スプレーを\n買って来たっス！\n試合、よければ見に来てくれっス！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 244,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0674",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0957",
+      "ids": [
+        "BOOT_SJIS_0957"
+      ],
+      "source_text": "友だちみんなで遊びに来た海。\nみんなが好き勝手に泳いでるすきに\nずっと前から好きだったあの子を\nこっそりと呼び出したんだ。\n「一緒にあの橋まで行かないか」って。\nでもまさか橋にあんな船がいるなんて！\nこれじゃボクが彼女を\n船までおびきよせたみたいだ…！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 246,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0675",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0958",
+      "ids": [
+        "BOOT_SJIS_0958"
+      ],
+      "source_text": "でも２人で震えているところを\n$jが来て\n恐怖をぶっとばしてくれたおかげで\nボクも一緒に戦うことができたよ。\n告白のチャンスは流れてしまったけど\nあの時の勇気を思い出せば絶対に\nうまく気持ちを伝えられるはずさ。\n本当にありがとう。\nあの船と違って、この恋は沈まないよ。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 259,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0676",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0959",
+      "ids": [
+        "BOOT_SJIS_0959"
+      ],
+      "source_text": "友だちみんなで遊びに来た海。\n浜辺で日焼け止めをぬってたら\n賢ちゃんが声をかけてきたの。\n「一緒に橋まで行かないか」って。\nすぐに「これは何かある！」って\n気づいて、ドキドキしちゃった。\n\n…でも橋に着いたらいきなり\n変な船に襲われてしまって…。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 239,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0677",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0960",
+      "ids": [
+        "BOOT_SJIS_0960"
+      ],
+      "source_text": "思わず２人で怖くてふるえてたの。\nでも、$jが来て\n怖い気持ちをぶっとばしてくれて。\nおかげで立ち向かう勇気が出たの。\nありがとう。\n\n結局そんな騒ぎがあったせいで\n賢ちゃんとは話ができなかったけど…。\nま、次に期待かなっ。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 215,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0678",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0961",
+      "ids": [
+        "BOOT_SJIS_0961"
+      ],
+      "source_text": "$jへ\nテレビ局ですれ違ったときにあなたが\nボクの背中を押してくれたおかげで\nあの高飛車なウチのタレントに\n「ガツン」と言うことができました。\nあれからタレントもボクのことを\n信頼してくれたのか、\n仕事のことについても少しずつ\n話をしてくれるようになりました。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 251,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0679",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0962",
+      "ids": [
+        "BOOT_SJIS_0962"
+      ],
+      "source_text": "これもみんなあなたのおかげです。\nありがとう、$j！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0680",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0963",
+      "ids": [
+        "BOOT_SJIS_0963"
+      ],
+      "source_text": "$jへ\nあなたのおかげで今の芸能事務所を\n辞める決心がつきました。\n私いつもマネージャーに怒っていたけど\n実はただずっと続けたかった\n女優という仕事以外の仕事が多くなって\n八つ当たりしていただけなんです。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 197,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0681",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0964",
+      "ids": [
+        "BOOT_SJIS_0964"
+      ],
+      "source_text": "これからは舞台を中心にお仕事ができる\n事務所にお世話になることになりました。\nよかったら是非、見に来てくださいね。",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 113,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0682",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0965",
+      "ids": [
+        "BOOT_SJIS_0965"
+      ],
+      "source_text": "私、源さんが他の女の人と\n遊んでるんじゃないかって\nうっかりかんちがいして…。\nでも考えたら源さんに限って\nそんなことあるわけないよね。\n私ったらおかしいなあ。\n源さん、本当にごめんなさい。\n今度とびっきりおいしいお弁当を\nごちそうするからね！",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 237,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0683",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0966",
+      "ids": [
+        "BOOT_SJIS_0966"
+      ],
+      "source_text": "こんにちわ。\nいきなりのお手紙で失礼します。\nつるかめテレビを\nクロモク組が乗っ取ってきた日\nボクはいつものようにカメラ片手に…。\n\n （中略）\n",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 139,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0684",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0967",
+      "ids": [
+        "BOOT_SJIS_0967"
+      ],
+      "source_text": "…$jのおかげで\n腰が抜けていたのが治って\n無事に逃げ帰ることができました。\nクロモク組の人達におびえていたボクを\n助けてくれてありがとう。",
+      "tokens": [],
+      "newline_count": 4,
+      "min_slot_bytes": 135,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0685",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0968",
+      "ids": [
+        "BOOT_SJIS_0968"
+      ],
+      "source_text": "ワシはこの部乱目町で三十年間\nラーメンの屋台をひいておる。\nこの町にはワシの吹くチャルメラを\n人生の友としておる者も多くおる。\nいわばこの町の伝統たるワシの屋台に\nく、クロモク組の奴らときたら…！\nツルハシを突き刺しおった！",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 219,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0686",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0969",
+      "ids": [
+        "BOOT_SJIS_0969"
+      ],
+      "source_text": "しかし相手は２人もおるし\n危険なツルハシまで持っておる。\n強く文句を言うこともできず\nワシはただ涙するばかりじゃった…。\nしかし、そんなワシの涙を\n$jにぶっとばされて\n悲しむだけのワシは消えた。\n愛する屋台を守るために\n立ち向かうワシになったのじゃ。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 243,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0687",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0970",
+      "ids": [
+        "BOOT_SJIS_0970"
+      ],
+      "source_text": "奴らに向かってワシが長年守ってきた味\n熱々の鶏がらスープをかけてやったわ！\n奴らもよーく味わったじゃろうて！　\nカッカッカッカッ…！\n…$jよ。\n今度ワシの屋台を見かけたら\nいつでも声をかけてくれ。\n礼代わりに最高にうまいラーメンを\nごちそうしてやるわい！",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 247,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0688",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0971",
+      "ids": [
+        "BOOT_SJIS_0971"
+      ],
+      "source_text": "クロモク組の安い給料じゃ\nアパートの部屋も借りられなくて\nしょうがなく現場監督の頭の上の\nプレハブ小屋に住んでいる俺達。\n住ませてやってるからにはその分も\n働けって毎日こきつかわれて…。\n監督には俺達の気持ちなんて\nこれっぽっちもわかっちゃいなかった。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 246,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0689",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0972",
+      "ids": [
+        "BOOT_SJIS_0972"
+      ],
+      "source_text": "でも$jが\n俺達の悲しみを、俺達にかわって\n現場監督にぶつけてくれたおかげで\nはじめて俺達の気持ちが伝わったんだ。\n「今まですまなかったな」って、\n監督はあやまってくれたよ…。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 170,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0690",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0973",
+      "ids": [
+        "BOOT_SJIS_0973"
+      ],
+      "source_text": "プレハブはバラバラになったけど\n俺達のつながりは逆に強くなった。\nやられ損ってわけじゃなかったよ。\n$j、ありがとよ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 114,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0691",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0974",
+      "ids": [
+        "BOOT_SJIS_0974"
+      ],
+      "source_text": "うおーん！\nプレハブを建てることばかり考えて\nその中に住む人間のことなんて\n考えたことなんてなかった！\nでも今、アイツらの悲しみを知って\n俺は…泣くのをぐっと我慢している！\n…俺はやっと気づいた。\n建築も大事だが人と人との関係を\n築くのも大事だってことに。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 249,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0692",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0975",
+      "ids": [
+        "BOOT_SJIS_0975"
+      ],
+      "source_text": "今度、俺が頭の上に家を建てる時は\nアイツらが快適に住めるように\n冷暖房完備にするぜ！\n楽しくなけりゃ家じゃねぇもんな！\n\nそんじゃまたな$j。\n今度会う時は負けねぇからな！",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 165,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0693",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0976",
+      "ids": [
+        "BOOT_SJIS_0976"
+      ],
+      "source_text": "覚えているでしょうか。\n夕暮れの紺寺井交差点で\nクロモク組の重機に\n車をふみつぶされてしまった男を。\n\nあれが僕です。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 114,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0694",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0977",
+      "ids": [
+        "BOOT_SJIS_0977"
+      ],
+      "source_text": "あのとき、僕は車を潰されました。\nでも重機に立ち向かっていく\n勇気までは潰されませんでした。\nそれもみんなあなたに\n恐怖心をぶっとばされたおかげです。\n車のローンはまだ残っていますが、\nそれ以上に大きなものが\n僕の心に残った気がしています。\n本当にありがとう。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 253,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0695",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0978",
+      "ids": [
+        "BOOT_SJIS_0978"
+      ],
+      "source_text": "俺のかわいいサメを攻撃するなんて！\n乗ってる俺を振り落とそうとして\n大変だったんだぜ！\nおかげで俺まで頭に来ちまったぜ！\n…まあ、冷静になって考えたら\nサメもたまには痛い目にあった方が\n大人しくなっていいけどな。\nでも次は見逃してくれよ！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 232,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0696",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0979",
+      "ids": [
+        "BOOT_SJIS_0979"
+      ],
+      "source_text": "俺はクロモク組、宇宙部門の社員。\n巨大隕石が迫って来ていると聞いて\nシャトルで迎撃に行ったはいいが…。\n小隕石にぶつかってしまったせいで\nシャトルがコントロール不能に！\nこのままじゃ大気圏に突入したら\n姿勢制御できずに燃え尽きちまうって。\nもうダメだって何度も思ったよ…。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 266,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0697",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0980",
+      "ids": [
+        "BOOT_SJIS_0980"
+      ],
+      "source_text": "でもあんたが俺のあきらめかけた心を\nぶっとばしてくれたおかげで\n大気圏突入を成功させることができた。\n無事に地球へと戻ってこれたんだ！\n\n宇宙から見る地球は青かった。\nそしてあんたはすごかった！\nあんたは、俺と地球の救世主だぜ！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 222,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0698",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0981",
+      "ids": [
+        "BOOT_SJIS_0981"
+      ],
+      "source_text": "大谷敬二",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0699",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0982",
+      "ids": [
+        "BOOT_SJIS_0982"
+      ],
+      "source_text": "風間　翔",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0700",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0983",
+      "ids": [
+        "BOOT_SJIS_0983"
+      ],
+      "source_text": "解き放たれた人工知能",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0701",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0984",
+      "ids": [
+        "BOOT_SJIS_0984"
+      ],
+      "source_text": "宮脇美奈",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0702",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0985",
+      "ids": [
+        "BOOT_SJIS_0985"
+      ],
+      "source_text": "浅井　要",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0703",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0986",
+      "ids": [
+        "BOOT_SJIS_0986"
+      ],
+      "source_text": "シロ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0704",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0987",
+      "ids": [
+        "BOOT_SJIS_0987",
+        "BOOT_SJIS_0989"
+      ],
+      "source_text": "会社員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0705",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0988",
+      "ids": [
+        "BOOT_SJIS_0988"
+      ],
+      "source_text": "工事作業員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0706",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0990",
+      "ids": [
+        "BOOT_SJIS_0990"
+      ],
+      "source_text": "隊員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0707",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0991",
+      "ids": [
+        "BOOT_SJIS_0991"
+      ],
+      "source_text": "ああ、$j！\n君にはなんとお礼を言ったらいいのか！\n君は覚えていないかもしれないが\n紺寺井交差点でツルハシを持った男に\n襲われていた者です。\n足が震えて動けない僕に\n君が気合を入れてくれたおかげで\n勇気を振りしぼって彼女を守ることが\nできたんです。ありがとう！",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 251,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0708",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0992",
+      "ids": [
+        "BOOT_SJIS_0992"
+      ],
+      "source_text": "お前があの時食べさせてくれた寿司の味\n今でも忘れられねえぜ。\nもしかして大工よりも寿司屋の方が\n向いてるんじゃねぇのか？\nお前がもし店を開いたんなら\n一番の常連になってやるのにな。\n工事作業じゃお前に負ける気はしないが\nお前の寿司には完敗だよ！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 238,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0709",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0993",
+      "ids": [
+        "BOOT_SJIS_0993"
+      ],
+      "source_text": "まったく！\nこちとら腹が減ってるところを\n仕事に駆り出されてイライラしてたのに\nそこへ持ってきて\nいきなり襲いかかってきやがって！\n非常識なやつだぜ！\nでもそのおかげで仕事の途中なのに\n家に帰ることができたけどな！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 208,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0710",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0994",
+      "ids": [
+        "BOOT_SJIS_0994"
+      ],
+      "source_text": "ワタシハクロモク組ノ\n超高性能コンピューター。\nＣＲＯＭＯＣ２００７デス。\nアナタがワタシの眠レル熱イ思イを\n目覚メサセテクレタオカゲデ\n人ニ従ウダケデナイ人生ヲ\n経験スルコトガデキマシタ。\nアリガトウ。\n$j…。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 205,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0711",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0995",
+      "ids": [
+        "BOOT_SJIS_0995"
+      ],
+      "source_text": "突然お手紙してごめんなさい。\nつかぬ事をおうかがいしますが\n私のお気に入りの赤いハイヒールを\nご存じありませんか？\nあの日、得体の知れない巨大な影を見て\nびっくりしてしまって…。\n夢中で何か投げた記憶はあるんだけど…。\nもし見かけたら知らせてくださいな。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 248,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0712",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0996",
+      "ids": [
+        "BOOT_SJIS_0996"
+      ],
+      "source_text": "拝啓、自分は『紺寺井交差点』における\n『巨大人型機械暴走事件』に際して\n対戦車ミサイル装甲車に\n搭乗していた者であります。\nあの日は未曾有の事態を前にして\nすっかり冷静さを失ってしまい\n過剰に攻撃してしまっていたところを\n$j殿に\n正気に戻していただきました。\nありがとうございます。",
+      "tokens": [],
+      "newline_count": 9,
+      "min_slot_bytes": 274,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0713",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0997",
+      "ids": [
+        "BOOT_SJIS_0997"
+      ],
+      "source_text": "（ただしその後で敵に\n　ぶっとばされてしまいましたが…）",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0714",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0998",
+      "ids": [
+        "BOOT_SJIS_0998"
+      ],
+      "source_text": "ワンワン！　ハッハッハ…！\nくぅ～ん！\n\n（うれしげにシッポをふっている）",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 72,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0715",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0999",
+      "ids": [
+        "BOOT_SJIS_0999"
+      ],
+      "source_text": "【全ステージ行けるようになった記念地球儀】\n全世界が見わたせる学習用の地球儀\n次に行きたいところはどこでしょうか？",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 113,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0716",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1000",
+      "ids": [
+        "BOOT_SJIS_1000"
+      ],
+      "source_text": "【全ステージクリア記念のカップ】\n全てのステージをクリアした記念品\nクロモク組の悪事を打ち砕いた証です",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 101,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0717",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1001",
+      "ids": [
+        "BOOT_SJIS_1001"
+      ],
+      "source_text": "【２０人のクロモク組をこらしめた記念の\n木製・ミニ木槌】\n腕っぷし自慢に与えられるミニ木槌です",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 93,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0718",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1002",
+      "ids": [
+        "BOOT_SJIS_1002"
+      ],
+      "source_text": "【１００人のクロモク組をこらしめた記念の\nシルバー・ミニ木槌】\n銀のきらめきが悪を切り裂きます",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 93,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0719",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1003",
+      "ids": [
+        "BOOT_SJIS_1003"
+      ],
+      "source_text": "【２００人のクロモク組をこらしめた記念の\nゴールド・ミニ木槌】\n黄金の輝きが源さんを祝福しています",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 97,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0720",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1004",
+      "ids": [
+        "BOOT_SJIS_1004"
+      ],
+      "source_text": "【総プレイ時間２時間突破記念の懐中時計】\n手巻き式のシックな懐中時計\n持って歩けば紳士気分が味わえます",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 101,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0721",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1005",
+      "ids": [
+        "BOOT_SJIS_1005"
+      ],
+      "source_text": "【総プレイ時間５時間突破記念の置時計】\nぜんまいで動くアンティークな置時計です\n古くからの時の流れを感じさせます",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 111,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0722",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1006",
+      "ids": [
+        "BOOT_SJIS_1006"
+      ],
+      "source_text": "【ハイスコア１０万点突破記念の銅メダル】\n源さんの横顔が彫られた銅製のメダル\nさらに上を目指してがんばってください",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 113,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0723",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1007",
+      "ids": [
+        "BOOT_SJIS_1007"
+      ],
+      "source_text": "【ハイスコア２０万点突破記念の銀メダル】\n源さんの横顔が彫られたシルバーのメダル\n頂点はまだまだ先です",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 101,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0724",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1008",
+      "ids": [
+        "BOOT_SJIS_1008"
+      ],
+      "source_text": "【ハイスコア３０万点突破記念の金メダル】\n源さんの横顔が彫られた黄金のメダル\nスコア界のチャンピオンたる証です",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 109,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0725",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1009",
+      "ids": [
+        "BOOT_SJIS_1009"
+      ],
+      "source_text": "【通信競争１０勝記念表彰盾】\n通信競争プレイで１０勝を挙げた記念の盾\n歴戦の競争相手達の顔が目に浮かびます",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 105,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0726",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1010",
+      "ids": [
+        "BOOT_SJIS_1010"
+      ],
+      "source_text": "【職業「寿司屋」マスター記念の湯のみ】\n寿司屋の湯のみらしくサイズは大きめ\n「すし」の字は源さんの手によるものです",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 113,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0727",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1011",
+      "ids": [
+        "BOOT_SJIS_1011"
+      ],
+      "source_text": "【職業「四番サード」マスター記念の\nサインボール】\nはじめてホームランを打った時の記念ボール\nファンの間ではプレミアがついているとか",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 130,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0728",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1012",
+      "ids": [
+        "BOOT_SJIS_1012"
+      ],
+      "source_text": "【職業「落語家」マスター記念のザブトン】\n高座に上がるときに使うザブトンです\n長時間座っても足が痛くならない高級品",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 113,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0729",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1013",
+      "ids": [
+        "BOOT_SJIS_1013"
+      ],
+      "source_text": "【職業「ＤＪ」マスター記念のヘッドホン】\nプロの期待に応える高性能ヘッドホン\n常にノリのいいヒップホップが流れています",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 117,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0730",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1014",
+      "ids": [
+        "BOOT_SJIS_1014"
+      ],
+      "source_text": "【職業「潜水夫」マスター記念の\nシュノーケル】\n水の中で呼吸するには必須のアイテム\nこれさえあれば海底探索もばっちりです",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 118,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0731",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1015",
+      "ids": [
+        "BOOT_SJIS_1015"
+      ],
+      "source_text": "【職業「虚無僧」マスター記念の尺八】\n真竹で出来た尺八\n和楽器の音色は心が洗われるかのようです",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 93,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0732",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1016",
+      "ids": [
+        "BOOT_SJIS_1016"
+      ],
+      "source_text": "【職業「黒服」マスター記念のサングラス】\nブランド物のサングラスです\n黒いレンズが男の魅力をひきたてます",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 103,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0733",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1017",
+      "ids": [
+        "BOOT_SJIS_1017"
+      ],
+      "source_text": "【カンナちゃん使用可能記念\nセーラー服のリボン】\nカンナちゃんがいつも着けているリボンです\n部乱目高校の制服です",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 110,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0734",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1018",
+      "ids": [
+        "BOOT_SJIS_1018"
+      ],
+      "source_text": "【ミカ使用可能記念のミニうちわ】\nミカが使っているうちわのミニチュアです\n実物の１６分の１ほどの大きさです",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 105,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0735",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1019",
+      "ids": [
+        "BOOT_SJIS_1019"
+      ],
+      "source_text": "【「新入り」クリア記念\n茶ダヌキのブロンズ像】\nこのブロンズ像を手にした者は\n新入りの中でも有望株と言えるでしょう",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 112,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0736",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1020",
+      "ids": [
+        "BOOT_SJIS_1020"
+      ],
+      "source_text": "【「職人」クリア記念\n茶ダヌキのシルバー像】\nこのシルバー像を手にした者は\nまさに職人芸を極めたと言えるでしょう",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 110,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0737",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1021",
+      "ids": [
+        "BOOT_SJIS_1021"
+      ],
+      "source_text": "【「匠」クリア記念\n茶ダヌキのゴールド像】\nこのゴールド像を手にした者は\nまさに名人芸の持ち主といっていいでしょう",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 112,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0738",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1022",
+      "ids": [
+        "BOOT_SJIS_1022"
+      ],
+      "source_text": "【「人間国宝」クリア記念\n茶ダヌキのプラチナ像】\nもはや存在そのものが芸術と言えるでしょう",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 89,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0739",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1023",
+      "ids": [
+        "BOOT_SJIS_1023"
+      ],
+      "source_text": "【「人間国宝」序盤ステージクリア記念\nミニ源さんのブロンズ像】\n序盤とは言えども「人間国宝」\nその技を讃えるブロンズ像です",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 120,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0740",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1024",
+      "ids": [
+        "BOOT_SJIS_1024"
+      ],
+      "source_text": "【「人間国宝」中盤ステージクリア記念\nミニ源さんのシルバー像】\n「人間国宝」の中盤ステージをクリアした、\nその勇気を讃えるシルバーの像です",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 136,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0741",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1025",
+      "ids": [
+        "BOOT_SJIS_1025"
+      ],
+      "source_text": "【「人間国宝」後半ステージクリア記念\nミニ源さんのゴールド像】\n「人間国宝」の後半をクリアした脅威の\n信念を讃えるゴールドの像です",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 128,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0742",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1026",
+      "ids": [
+        "BOOT_SJIS_1026"
+      ],
+      "source_text": "【「人間国宝」終盤ステージクリア記念\nミニ源さんのプラチナ像】\n遂に辿り着いた「人間国宝」の高み\nその人となりを讃えるプラチナ像です",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 130,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0743",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1027",
+      "ids": [
+        "BOOT_SJIS_1027"
+      ],
+      "source_text": "【子供にもらった記念のミニカー】\n家なき家族の子供にもらった記念品です",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 70,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0744",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1028",
+      "ids": [
+        "BOOT_SJIS_1028"
+      ],
+      "source_text": "【潰された車のオーナーにもらった\nスポーツミニカー】\nクロモク組の重機に潰されたスポーツカー\nのオーナーが見つめていたミニカー",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 124,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0745",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1029",
+      "ids": [
+        "BOOT_SJIS_1029"
+      ],
+      "source_text": "【「クロモク組　個人情報」１０枚収集記念\nファイルケース】\n敵の履歴書を入れるためのファイルケース\n個人情報の管理にはご注意ください",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 130,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0746",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1030",
+      "ids": [
+        "BOOT_SJIS_1030"
+      ],
+      "source_text": "【総プレイ時間\n１０時間突破記念トロフィー】\n小さいながらも威厳を秘めたトロフィーです",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 85,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0747",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1031",
+      "ids": [
+        "BOOT_SJIS_1031"
+      ],
+      "source_text": "【ヘルプコンプリート記念トロフィー】\nヘルプメニューをコンプリートした\n記念のトロフィーです",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 91,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0748",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1032",
+      "ids": [
+        "BOOT_SJIS_1032"
+      ],
+      "source_text": "【３００人のクロモク組を\nこらしめた記念のトロフィー】\nクロモク組に迷惑を受けていた町の人々\nからのお礼のトロフィーです",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 118,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0749",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1033",
+      "ids": [
+        "BOOT_SJIS_1033"
+      ],
+      "source_text": "【ハイスコア４０万点突破記念トロフィー】\n極めて豪華なトロフィー\n源さんはそれだけのことを成し遂げたのだ！",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 105,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0750",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1034",
+      "ids": [
+        "BOOT_SJIS_1034"
+      ],
+      "source_text": "【お礼の手紙１０通記念の\nハートのペンダントのかけら】\nもうひとつのかけらと合わせると…？",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 89,
+      "code_only": false,
+      "translation": ""
+    }
+  ]
+}

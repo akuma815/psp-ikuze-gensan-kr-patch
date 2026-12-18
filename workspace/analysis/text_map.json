@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "source_profile": {
+    "profile_id": "psp_uljs00141_v101",
+    "disc_id": "ULJS-00141",
+    "disc_version": "1.01",
+    "iso_sha256": "7997291EC677FFC1B2E77871B0533373989C7E7CBD20FF8CA2BDD0681E81E6C7"
+  },
+  "denominator_status": {
+    "boot_and_map_overlays": "established_pointer_first",
+    "gim_graphics_text": "unresolved_separate_scope",
+    "pmf_video_text": "unresolved_separate_scope"
+  },
+  "totals": {
+    "files": 15,
+    "physical_entries": 2217,
+    "unique_logical_strings": 1677,
+    "duplicate_entries": 540,
+    "sjis_entries": 2178,
+    "utf8_entries": 39,
+    "total_source_chars": 46650,
+    "unique_source_chars": 43389,
+    "total_source_bytes": 91237
+  },
+  "control_tokens": {
+    "$b0": {
+      "count": 12,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$b1": {
+      "count": 12,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$b2": {
+      "count": 2,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$b3": {
+      "count": 1,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$b4": {
+      "count": 2,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$b5": {
+      "count": 2,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$c0": {
+      "count": 36,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$cf": {
+      "count": 31,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$e0": {
+      "count": 12,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "variable_substitution"
+    },
+    "$e1": {
+      "count": 3,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "variable_substitution"
+    },
+    "$e2": {
+      "count": 3,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "variable_substitution"
+    },
+    "$e4": {
+      "count": 10,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "variable_substitution"
+    },
+    "$e5": {
+      "count": 4,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "variable_substitution"
+    },
+    "$ec": {
+      "count": 9,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "variable_substitution"
+    },
+    "$ed": {
+      "count": 2,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "variable_substitution"
+    },
+    "$f0": {
+      "count": 7,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$f1": {
+      "count": 6,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$f2": {
+      "count": 5,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$f3": {
+      "count": 28,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$f4": {
+      "count": 6,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$f5": {
+      "count": 9,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$f6": {
+      "count": 4,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$f7": {
+      "count": 7,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$f8": {
+      "count": 7,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$f9": {
+      "count": 3,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$fa": {
+      "count": 6,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    },
+    "$fb": {
+      "count": 2,
+      "byte_width": 3,
+      "policy": "preserve",
+      "role": "inline_format_or_icon_code_hypothesis"
+    }
+  },
+  "files": [
+    {
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "file_size": 1816512,
+      "file_sha256": "8EC26575BAC5ADAD078E33D09EBA2ECFB5C35DE7604FDC70ED53FE18B4F027AE",
+      "pointer_targets_scanned": 9176,
+      "extracted_count": 1800,
+      "sjis_count": 1761,
+      "utf8_count": 39,
+      "source_chars": 40916,
+      "source_bytes": 79911,
+      "non_text_ptr_targets_excluded": 7376
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_01_02.BIN",
+      "file_size": 578944,
+      "file_sha256": "82180DFF066BCCBDD5D242E6B4D41568F1DC42E57631D35968361EBF7B72D913",
+      "pointer_targets_scanned": 159,
+      "extracted_count": 12,
+      "sjis_count": 12,
+      "utf8_count": 0,
+      "source_chars": 203,
+      "source_bytes": 400,
+      "non_text_ptr_targets_excluded": 147
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "file_size": 493184,
+      "file_sha256": "2A5BD49BC91B11C6428ACA4CD57C1A9C797A34B7B3DD783B8EB1FB40C514C52F",
+      "pointer_targets_scanned": 177,
+      "extracted_count": 104,
+      "sjis_count": 104,
+      "utf8_count": 0,
+      "source_chars": 1128,
+      "source_bytes": 2236,
+      "non_text_ptr_targets_excluded": 73
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "file_size": 560256,
+      "file_sha256": "DB21A3F20612057ED47FA6DA800FE64E5FB08A0B21EDE0FAD24D96646FD0DFD5",
+      "pointer_targets_scanned": 162,
+      "extracted_count": 47,
+      "sjis_count": 47,
+      "utf8_count": 0,
+      "source_chars": 691,
+      "source_bytes": 1367,
+      "non_text_ptr_targets_excluded": 115
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.BIN",
+      "file_size": 578688,
+      "file_sha256": "2349F2E81D0F17160756A2E6C4A25FEA865F53A852A40A6AC00EF6507FB079CF",
+      "pointer_targets_scanned": 165,
+      "extracted_count": 13,
+      "sjis_count": 13,
+      "utf8_count": 0,
+      "source_chars": 347,
+      "source_bytes": 684,
+      "non_text_ptr_targets_excluded": 152
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "file_size": 565248,
+      "file_sha256": "CF7E90DF4796185B7EDEEBBE2F95A1FDC6E28B3ACB3C1580BA397C7058922932",
+      "pointer_targets_scanned": 143,
+      "extracted_count": 48,
+      "sjis_count": 48,
+      "utf8_count": 0,
+      "source_chars": 736,
+      "source_bytes": 1454,
+      "non_text_ptr_targets_excluded": 95
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP04/M_04_01_01.BIN",
+      "file_size": 566400,
+      "file_sha256": "9C0ECEE1BCA52B814DDB6340F566996981D51298B3DBAEDDA4197566965797BD",
+      "pointer_targets_scanned": 164,
+      "extracted_count": 8,
+      "sjis_count": 8,
+      "utf8_count": 0,
+      "source_chars": 137,
+      "source_bytes": 271,
+      "non_text_ptr_targets_excluded": 156
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP05/M_05_01_01.BIN",
+      "file_size": 597376,
+      "file_sha256": "829AC6A77D34F66127C9030E0BB4DE91A88828C92B0981AD61B23203261AA997",
+      "pointer_targets_scanned": 207,
+      "extracted_count": 2,
+      "sjis_count": 2,
+      "utf8_count": 0,
+      "source_chars": 64,
+      "source_bytes": 126,
+      "non_text_ptr_targets_excluded": 205
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "file_size": 564480,
+      "file_sha256": "741ABE3B3EFA9B89DA0BE63BA3B169AFBB8497C22276131EECD124116EC0F06C",
+      "pointer_targets_scanned": 163,
+      "extracted_count": 38,
+      "sjis_count": 38,
+      "utf8_count": 0,
+      "source_chars": 400,
+      "source_bytes": 790,
+      "non_text_ptr_targets_excluded": 125
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.BIN",
+      "file_size": 565504,
+      "file_sha256": "92F5E163EF6939E3F864DC4C62C2A42C0851168749A2EB819184338B4E938373",
+      "pointer_targets_scanned": 123,
+      "extracted_count": 16,
+      "sjis_count": 16,
+      "utf8_count": 0,
+      "source_chars": 291,
+      "source_bytes": 575,
+      "non_text_ptr_targets_excluded": 107
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP08/M_08_01_01.BIN",
+      "file_size": 582912,
+      "file_sha256": "533792F2B52D1B3AA921FFAFF4D66DC2DA9FDA01500002DD99104D3188119997",
+      "pointer_targets_scanned": 157,
+      "extracted_count": 2,
+      "sjis_count": 2,
+      "utf8_count": 0,
+      "source_chars": 39,
+      "source_bytes": 78,
+      "non_text_ptr_targets_excluded": 155
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "file_size": 516096,
+      "file_sha256": "42C8CBBCAA51F530595CE96F2CD6E1D8CA5958DC5C79D741488BC36DA367C28B",
+      "pointer_targets_scanned": 120,
+      "extracted_count": 53,
+      "sjis_count": 53,
+      "utf8_count": 0,
+      "source_chars": 576,
+      "source_bytes": 1140,
+      "non_text_ptr_targets_excluded": 67
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP10/M_10_01_01.BIN",
+      "file_size": 598016,
+      "file_sha256": "A3293B5965AAD3A489D97A06D097EA50E6B0C16ABAF37C69742A0EFE29D89CF4",
+      "pointer_targets_scanned": 204,
+      "extracted_count": 21,
+      "sjis_count": 21,
+      "utf8_count": 0,
+      "source_chars": 341,
+      "source_bytes": 670,
+      "non_text_ptr_targets_excluded": 183
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_01.BIN",
+      "file_size": 512384,
+      "file_sha256": "44A49EC38B591C36A05DFBF75375F3D2945F02F58D18F1D9C2B5549D8F9FD223",
+      "pointer_targets_scanned": 42,
+      "extracted_count": 10,
+      "sjis_count": 10,
+      "utf8_count": 0,
+      "source_chars": 106,
+      "source_bytes": 209,
+      "non_text_ptr_targets_excluded": 32
+    },
+    {
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP11/M_11_01_02.BIN",
+      "file_size": 544128,
+      "file_sha256": "2AEA3BAB61AECD2A2BA45D1F47A2A840DF61A34A2055F99B8FFAFEE1A0330098",
+      "pointer_targets_scanned": 152,
+      "extracted_count": 43,
+      "sjis_count": 43,
+      "utf8_count": 0,
+      "source_chars": 675,
+      "source_bytes": 1326,
+      "non_text_ptr_targets_excluded": 109
+    }
+  ]
+}

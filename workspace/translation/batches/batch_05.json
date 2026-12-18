@@ -1,0 +1,1948 @@
+{
+  "batch_id": "batch_05",
+  "count": 125,
+  "items": [
+    {
+      "uid": "U0501",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0756",
+      "ids": [
+        "BOOT_SJIS_0756"
+      ],
+      "source_text": "通信競争プレイにおける\n基本ルールについて説明します",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0502",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0757",
+      "ids": [
+        "BOOT_SJIS_0757"
+      ],
+      "source_text": "通信競争プレイにおける\nポイントの入手方法の説明です",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0503",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0758",
+      "ids": [
+        "BOOT_SJIS_0758"
+      ],
+      "source_text": "通信競争プレイにおける\n合流地点についての説明です",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0504",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0759",
+      "ids": [
+        "BOOT_SJIS_0759"
+      ],
+      "source_text": "通信競争プレイにおける\nボスとの戦いについての説明です",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0505",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0760",
+      "ids": [
+        "BOOT_SJIS_0760"
+      ],
+      "source_text": "ムービーについての説明です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0506",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0761",
+      "ids": [
+        "BOOT_SJIS_0761"
+      ],
+      "source_text": "源さんこと田村源三。\n部乱目（べらんめ）町育ちの１９歳。\n建設会社「桐島組」に祖父の代から\n三代勤める大工で、花のお江戸っ子。\n木づちさばきは天下一品で\n曲がったことは大嫌いな「歩く正義感」\nとも言われるがらっぱち野郎。\n困ってる人を見過ごしておけないという\n人情に厚い性格をしています。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 281,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0507",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0762",
+      "ids": [
+        "BOOT_SJIS_0762"
+      ],
+      "source_text": "カンナちゃんこと桐島カンナ。\n建設会社「桐島組」の跡取り娘で\n源さんとは幼なじみの１８歳。\n現在は部乱目高校の３年生です。\n料理を趣味としており\n源さんに弁当を作ってあげることも。\n源さんとはおたがい意識しているものの\nなかなか進展しない関係です。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 242,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0508",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0763",
+      "ids": [
+        "BOOT_SJIS_0763"
+      ],
+      "source_text": "クロモク組が起こした騒ぎに居合わせた\n若い女性。源さんに対して、何か思う\nところがある様子。",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 91,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0509",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0764",
+      "ids": [
+        "BOOT_SJIS_0764"
+      ],
+      "source_text": "極悪な建設会社、クロモク組です。\n社長である黒木氷介の命令に従って\n各地で騒ぎを起こしています。",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 95,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0510",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0765",
+      "ids": [
+        "BOOT_SJIS_0765"
+      ],
+      "source_text": "金もうけが大好きなクロモク組の社長。\nお金のために悪さばかりしており\nこれまで何度も悪事をたくらんでは\nそのたび源さんに止められています。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 136,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0511",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0766",
+      "ids": [
+        "BOOT_SJIS_0766"
+      ],
+      "source_text": "自称「悪の天才科学者」\n様々なメカやアイテムを生み出しては\nクロモク組に提供しています。\n同じくメカ作りを趣味とする源六には\nライバル心があるようです。",
+      "tokens": [],
+      "newline_count": 4,
+      "min_slot_bytes": 149,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0512",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0767",
+      "ids": [
+        "BOOT_SJIS_0767"
+      ],
+      "source_text": "顔はかわいいけれど\n少し乱暴なところのある１８歳。\n源さんのことを悪く思ってはいませんが\nクロモク組の社員として戦うことも。\n「チェーンソー・ミカ」の通り名どおり\nチェーンソーを武器としています。\n巨大なうちわを持つことも。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 219,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0513",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0768",
+      "ids": [
+        "BOOT_SJIS_0768"
+      ],
+      "source_text": "クロモク組に雇われている若大工で\n通称「ダイナマイト・ダン」\n名前の通り、爆弾の扱いが大得意。\n源さんを一方的にライバル視しており\nたびたび勝負をふっかけていますが\n源さんはあまり相手にしていない様子。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 198,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0514",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0769",
+      "ids": [
+        "BOOT_SJIS_0769"
+      ],
+      "source_text": "【田村　源六】\n源さんのお父さん。\n大工としての腕は一流なのですが\nへんてこなメカばかり作る趣味があり\n周囲の人を困らせています。",
+      "tokens": [],
+      "newline_count": 4,
+      "min_slot_bytes": 127,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0515",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0770",
+      "ids": [
+        "BOOT_SJIS_0770"
+      ],
+      "source_text": "【田村　みわ子】\n源さんのお母さん。\n気は荒いが意外に優しいしっかりタイプ。\n元レディース。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 90,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0516",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0771",
+      "ids": [
+        "BOOT_SJIS_0771"
+      ],
+      "source_text": "【田村　源九郎】\n源さんのおじいさん。\nその昔は「鬼の源九郎」と呼ばれ\n恐れられていたそうです。\n趣味は大型バイクに乗ること。",
+      "tokens": [],
+      "newline_count": 4,
+      "min_slot_bytes": 123,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0517",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0772",
+      "ids": [
+        "BOOT_SJIS_0772"
+      ],
+      "source_text": "方向キー左または方向キー右で\n源さんが走ります。\n\n$b2でジャンプをします。\n\n方向キー下か$b3を押すと\nその場に伏せます。",
+      "tokens": [
+        "$b2",
+        "$b3"
+      ],
+      "newline_count": 6,
+      "min_slot_bytes": 117,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0518",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0773",
+      "ids": [
+        "BOOT_SJIS_0773"
+      ],
+      "source_text": "$b0を押した時に出る攻撃が\n「横ぶっ飛ばし攻撃」です。\n威力はそこそこですが、隙が少ない攻撃\nです。",
+      "tokens": [
+        "$b0"
+      ],
+      "newline_count": 3,
+      "min_slot_bytes": 97,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0519",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0774",
+      "ids": [
+        "BOOT_SJIS_0774"
+      ],
+      "source_text": "$b1を押した時に出る攻撃が\n「奥ぶっ飛ばし攻撃」です。\n隙は大きいですが威力の高い攻撃です。\n\nこの攻撃は敵や物を画面の奥へ\nぶっ飛ばすことができます。\n色々な物を画面奥へとぶっ飛ばすことが\nゲームを進める上で鍵となるでしょう。",
+      "tokens": [
+        "$b1"
+      ],
+      "newline_count": 7,
+      "min_slot_bytes": 221,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0520",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0775",
+      "ids": [
+        "BOOT_SJIS_0775"
+      ],
+      "source_text": "ジャンプ中に方向キー下と$b1を\n同時に押すと、職業ごとに個性的な\n「特殊技」が発動します。\n\n特殊技を１度使うごとに\n特殊技ストックを１つ消費します。",
+      "tokens": [
+        "$b1"
+      ],
+      "newline_count": 5,
+      "min_slot_bytes": 145,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0521",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0776",
+      "ids": [
+        "BOOT_SJIS_0776"
+      ],
+      "source_text": "弁当を持っている時に$b4を押すと\n源さんが弁当を食べ始めます。\n食べた弁当の種類によって\n「特殊技ストック」を回復したり\n「パワーアップ」するなど、様々な\n効果が得られます。",
+      "tokens": [
+        "$b4"
+      ],
+      "newline_count": 5,
+      "min_slot_bytes": 169,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0522",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0777",
+      "ids": [
+        "BOOT_SJIS_0777"
+      ],
+      "source_text": "源さんを操作して各ステージのボスを\n倒すことでステージクリアとなります。\n源さんが敵の攻撃に当たると\nアウトとなり残り人数が１人減ります。\nただしヘルメットをつけているときは\n敵の攻撃を防ぐことができます。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 202,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0523",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0778",
+      "ids": [
+        "BOOT_SJIS_0778"
+      ],
+      "source_text": "残り人数が０の時にアウトになると\nゲームオーバーとなります。",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0524",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0779",
+      "ids": [
+        "BOOT_SJIS_0779"
+      ],
+      "source_text": "ステージの中には\n様々な悩みを抱えた人たちがいます。\n悩みを抱えている人は\n悩みがフキダシとなって出ています。\nこれを「人情フキダシ」と言います。\nこのフキダシをぶっ飛ばすことにより\n悩みを解決することができます。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 209,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0525",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0780",
+      "ids": [
+        "BOOT_SJIS_0780"
+      ],
+      "source_text": "敵によっては、ぶっ飛ばした人情フキダ\nシをくっつけることができます。\n人情フキダシがくっついた敵は、普段と\n違う行動を起こすようになります。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 138,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0526",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0781",
+      "ids": [
+        "BOOT_SJIS_0781"
+      ],
+      "source_text": "ゲームオーバーになった時の画面で\n「コンティニュー」を選ぶと\nプレイ中のステージから再開します。\n「出直す」を選ぶとステージを中断して\nメニュー画面に戻ります。",
+      "tokens": [],
+      "newline_count": 4,
+      "min_slot_bytes": 157,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0527",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0782",
+      "ids": [
+        "BOOT_SJIS_0782"
+      ],
+      "source_text": "このゲームオーバーになった時の画面で\nゲームを進めるためのヒントが\n表示される場合があります。\nヒントを活用することができれば\n敵の弱点が見つかるかもしれません。",
+      "tokens": [],
+      "newline_count": 4,
+      "min_slot_bytes": 159,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0528",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0783",
+      "ids": [
+        "BOOT_SJIS_0783"
+      ],
+      "source_text": "ステージ中の敵や落ちている箱から\nアイテムを手に入れることができます。\nアイテムには次のような効果があります。\n\n【パワーアップ】\n持っている武器が強化されます。\n【防御力アップ】\n源さんがヘルメットを装備します。\n装備している間、敵の攻撃を防ぎます。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 245,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0529",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0784",
+      "ids": [
+        "BOOT_SJIS_0784"
+      ],
+      "source_text": "【特殊技ストック増加】\n特殊技の使用回数が１つ増えます。\n【スコア】\nスコアがアップします。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 90,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0530",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0785",
+      "ids": [
+        "BOOT_SJIS_0785"
+      ],
+      "source_text": "メニュー画面から「移動」を選ぶと\n源さんが現在いるエリアから\n他のエリアへ移動することができます。",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 97,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0531",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0786",
+      "ids": [
+        "BOOT_SJIS_0786"
+      ],
+      "source_text": "メニュー画面から「職業」を選ぶと\n源さんの職業を変えることができます。\n職業を変えることで源さんの武器や\n特殊技が変化します。\nそれぞれ入手条件を満たすことで\n新たな職業が手に入ります。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 182,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0532",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0787",
+      "ids": [
+        "BOOT_SJIS_0787"
+      ],
+      "source_text": "メニュー画面から「状態」を選ぶと\n源さんの状態が確認できます。\n今までのプレイ時間や、\nつくったことのある弁当のレシピ数、\nステージごとのベストスコアなど\n現在の状態を見ることができます。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 184,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0533",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0788",
+      "ids": [
+        "BOOT_SJIS_0788"
+      ],
+      "source_text": "メニュー画面から「セーブ」を選ぶと\nこれまでのプレイが記録できます。\nここで記録したセーブデータは\nタイトルメニューの「つづきから」にて\n読み込むことができます。",
+      "tokens": [],
+      "newline_count": 4,
+      "min_slot_bytes": 159,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0534",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0789",
+      "ids": [
+        "BOOT_SJIS_0789"
+      ],
+      "source_text": "【横ぶっ飛ばし攻撃】\n地上で$b0を連打することで\n素手によるコンボ攻撃を放ちます。\n連打している間、攻撃は続きます。\n\n【奥ぶっ飛ばし攻撃】\n$b1を押し続けることで\nため攻撃を放つことができます。\nため時間が長いほど攻撃力は上がります。",
+      "tokens": [
+        "$b0",
+        "$b1"
+      ],
+      "newline_count": 8,
+      "min_slot_bytes": 227,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0535",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0790",
+      "ids": [
+        "BOOT_SJIS_0790"
+      ],
+      "source_text": "【特殊技】\n特殊技は「ワサビフラッシュ」です。\nワサビの波で画面内の敵を押し流して\nダメージを与えます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 102,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0536",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0791",
+      "ids": [
+        "BOOT_SJIS_0791"
+      ],
+      "source_text": "【横ぶっ飛ばし攻撃】\n$b0によりバットで攻撃します。\n\n【奥ぶっ飛ばし攻撃】\n$b1によりバットで攻撃します。\n\n【特殊技】\n特殊技は「剛速球」です。\n剛速球を投げて前方の敵を攻撃します。",
+      "tokens": [
+        "$b0",
+        "$b1"
+      ],
+      "newline_count": 8,
+      "min_slot_bytes": 177,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0537",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0792",
+      "ids": [
+        "BOOT_SJIS_0792"
+      ],
+      "source_text": "【横ぶっ飛ばし攻撃】\n$b0によりイカリで攻撃します。\n\n【奥ぶっ飛ばし攻撃】\n$b1によりイカリで攻撃します。\n\n【特殊技】\n特殊技は「イカリスクリュー」です。\nイカリを振り回して敵を攻撃します。",
+      "tokens": [
+        "$b0",
+        "$b1"
+      ],
+      "newline_count": 8,
+      "min_slot_bytes": 185,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0538",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0793",
+      "ids": [
+        "BOOT_SJIS_0793"
+      ],
+      "source_text": "【その他の特殊な操作】\n潜水夫の時には潜水服を着ています。\nそのため海中を移動することができます。\n\n$b2で上昇します。\n方向キー下で下降します。",
+      "tokens": [
+        "$b2"
+      ],
+      "newline_count": 5,
+      "min_slot_bytes": 141,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0539",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0794",
+      "ids": [
+        "BOOT_SJIS_0794"
+      ],
+      "source_text": "【横ぶっ飛ばし攻撃】\n$b0によりレコードを投げます。\n\n【奥ぶっ飛ばし攻撃】\n$b1によりラジカセで攻撃します。",
+      "tokens": [
+        "$b0",
+        "$b1"
+      ],
+      "newline_count": 4,
+      "min_slot_bytes": 105,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0540",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0795",
+      "ids": [
+        "BOOT_SJIS_0795"
+      ],
+      "source_text": "【特殊技】\n特殊技は「超重低音」です。\nラジカセから流れる爆音で\n画面内の敵へダメージを与えます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 96,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0541",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0796",
+      "ids": [
+        "BOOT_SJIS_0796"
+      ],
+      "source_text": "【横ぶっ飛ばし攻撃】\n地上で$b0を連打することで\nセンスのコンボ攻撃を放ちます。\n連打している間、攻撃は続きます。\n\n【奥ぶっ飛ばし攻撃】\n$b1により紙吹雪で攻撃します。",
+      "tokens": [
+        "$b0",
+        "$b1"
+      ],
+      "newline_count": 6,
+      "min_slot_bytes": 163,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0542",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0797",
+      "ids": [
+        "BOOT_SJIS_0797"
+      ],
+      "source_text": "【特殊技】\n特殊技は「大爆笑ウエーブ」です。\n笑いの渦を巻き起こして\n画面内の敵へダメージを与えます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 100,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0543",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0798",
+      "ids": [
+        "BOOT_SJIS_0798"
+      ],
+      "source_text": "【横ぶっ飛ばし攻撃】\n地上で$b0を連打することで\n警棒のコンボ攻撃を放ちます。\n連打している間、攻撃は続きます。\n\n【奥ぶっ飛ばし攻撃】\n$b1を押し続けることで\nため攻撃を放つことができます。\nため時間が長いほど攻撃力は上がります。",
+      "tokens": [
+        "$b0",
+        "$b1"
+      ],
+      "newline_count": 8,
+      "min_slot_bytes": 223,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0544",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0799",
+      "ids": [
+        "BOOT_SJIS_0799"
+      ],
+      "source_text": "【特殊技】\n特殊技は「暗黒流星踏みつけ」です。\n上空から急降下しながら\n敵を踏みつけてダメージを与えます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 104,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0545",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0800",
+      "ids": [
+        "BOOT_SJIS_0800"
+      ],
+      "source_text": "【横ぶっ飛ばし攻撃】\n$b0により尺八を吹いて攻撃します。\n\n【奥ぶっ飛ばし攻撃】\n$b1を押し続けることで\nため攻撃を放つことができます。\nため時間が長いほど攻撃力は上がります。",
+      "tokens": [
+        "$b0",
+        "$b1"
+      ],
+      "newline_count": 6,
+      "min_slot_bytes": 169,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0546",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0801",
+      "ids": [
+        "BOOT_SJIS_0801"
+      ],
+      "source_text": "【特殊技】\n特殊技は「言霊の陣」です。\n尺八の音色にこめられた言霊によって\n画面内の敵へダメージを与えます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 106,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0547",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0802",
+      "ids": [
+        "BOOT_SJIS_0802"
+      ],
+      "source_text": "【横ぶっ飛ばし攻撃】\n$b0によりハリセンで攻撃します。\n\n【奥ぶっ飛ばし攻撃】\n$b1によりハリセンで攻撃します。\n\n【特殊技】\n特殊技は「怒涛のハリセン」です。\n敵に激しくツッコミを入れて倒します。",
+      "tokens": [
+        "$b0",
+        "$b1"
+      ],
+      "newline_count": 8,
+      "min_slot_bytes": 189,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0548",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0803",
+      "ids": [
+        "BOOT_SJIS_0803"
+      ],
+      "source_text": "【横ぶっ飛ばし攻撃】\n$b0によりうちわをあおいで\n竜巻を起こします。\n\n【奥ぶっ飛ばし攻撃】\n$b1を押し続けることで\nため攻撃を放つことができます。\nため時間が長いほど攻撃力は上がります。",
+      "tokens": [
+        "$b0",
+        "$b1"
+      ],
+      "newline_count": 7,
+      "min_slot_bytes": 180,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0549",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0804",
+      "ids": [
+        "BOOT_SJIS_0804"
+      ],
+      "source_text": "【特殊技】\n特殊技は「うちわストーム」です。\nうちわを左右に激しくあおいで\n竜巻を同時に２つ発生させます。\n竜巻に触れた敵はダメージを受けます。",
+      "tokens": [],
+      "newline_count": 4,
+      "min_slot_bytes": 141,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0550",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0805",
+      "ids": [
+        "BOOT_SJIS_0805"
+      ],
+      "source_text": "【横ぶっ飛ばし攻撃】\n$b0により木づちで攻撃します。\n\n【奥ぶっ飛ばし攻撃】\n$b1により木づちで攻撃します。\n\n【特殊技】\n特殊技は「地響き攻撃」です。\n木づちを地面に叩きつけて揺らします。",
+      "tokens": [
+        "$b0",
+        "$b1"
+      ],
+      "newline_count": 8,
+      "min_slot_bytes": 181,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0551",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0806",
+      "ids": [
+        "BOOT_SJIS_0806"
+      ],
+      "source_text": "「物置」から「記念品」を選ぶと\nゲーム中にこれまで手に入れた記念品を\n確認することができます。\nベストスコアの点数や敵を倒した数など\nゲーム中の様々な条件を満たすことで\n記念品を手に入れることができます。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 200,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0552",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0807",
+      "ids": [
+        "BOOT_SJIS_0807"
+      ],
+      "source_text": "「物置」の「お礼の手紙リスト」では\n人情ぶっ飛ばしによって\n悩み事が解決した人たちから届いた\nお礼の手紙を読むことができます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 124,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0553",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0808",
+      "ids": [
+        "BOOT_SJIS_0808"
+      ],
+      "source_text": "「物置」の「クロモク組　個人情報」で\nこれまでに手に入れた敵の履歴書を\n確認することができます。\n履歴書はステージで敵を倒した後\nステージクリアした時に手に入ります。\n（倒す以外で手に入る場合もあります）\n「名前」「趣味」「自己ＰＲ」など\n敵の個人情報が読めるようになります。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 270,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0554",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0809",
+      "ids": [
+        "BOOT_SJIS_0809"
+      ],
+      "source_text": "目的地へ出かけるときに、カンナ\nちゃんにつくって欲しい「お弁当」を\nお願いすると、３種類の食材を使って\n様々な職業に変身できるお弁当を\nつくってくれます。\n例えば“おにぎり弁当”を食べると、\nステージ中に「大工」に変身します。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 221,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0555",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0810",
+      "ids": [
+        "BOOT_SJIS_0810"
+      ],
+      "source_text": "食材はステージ中で倒した敵や箱から\n手に入れることができます。\n色々な食材を集めて、弁当レシピを\n充実させていきましょう。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 120,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0556",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0811",
+      "ids": [
+        "BOOT_SJIS_0811"
+      ],
+      "source_text": "【通信競争プレイとは？】\n通信機能を使い、１つのステージの中で\nどれだけ多くのポイントを手に入れたか\n他のプレイヤーと競って遊ぶモードです。\nステージをクリアした時に\nポイントが多かったプレイヤーの\n「勝利」となります。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 215,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0557",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0812",
+      "ids": [
+        "BOOT_SJIS_0812"
+      ],
+      "source_text": "【通信競争プレイのはじめ方】\n「タイトルメニュー」の画面から\n「通信競争プレイ」を選ぶと\nまずホストの選択画面が表示されます。\nホストとなったプレイヤーが\nステージ選択などの設定を行います。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 186,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0558",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0813",
+      "ids": [
+        "BOOT_SJIS_0813"
+      ],
+      "source_text": "通信競争プレイにおいて\nポイントを手に入れる方法には\n次のようなものがあります。\n\n（１）相手よりもステージの先にいる\n（２）敵を倒す\n（３）アイテムを手に入れる\n（４）悩みのフキダシをぶっ飛ばす",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 190,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0559",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0814",
+      "ids": [
+        "BOOT_SJIS_0814"
+      ],
+      "source_text": "また画面の奥にある様々な物へと\n敵や物をぶっ飛ばして当てることで\nポイントを手に入れることができます。",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 101,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0560",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0815",
+      "ids": [
+        "BOOT_SJIS_0815"
+      ],
+      "source_text": "【合流地点とは？】\n通信競争プレイではステージの中に\n旗が立っている場所があります。\nこの旗が立っている場所が合流地点。\nステージでのチェックポイントです。\n\n【合流地点ボーナス】\n合流地点へ先に着いたプレイヤーには\nボーナスポイントが手に入ります。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 243,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0561",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0816",
+      "ids": [
+        "BOOT_SJIS_0816"
+      ],
+      "source_text": "【合流地点でのプレイヤー】\nホスト・ゲスト双方のプレイヤーが\n合流地点までたどりつくと\n相手プレイヤーが自分の画面の中で\n実体化します。\n実体化した相手プレイヤーに対しては\n道をふさいだりして、お互いに邪魔を\nすることもできます。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 224,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0562",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0817",
+      "ids": [
+        "BOOT_SJIS_0817"
+      ],
+      "source_text": "ステージ中のボスとの戦いでは\nボスを倒した時だけでなく\n攻撃を当てるたびにポイントが入ります。\nさらにボスを倒したプレイヤーには\n大きなポイントが与えられます。\nボスとの戦いは大逆転のチャンスです。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 194,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0563",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0818",
+      "ids": [
+        "BOOT_SJIS_0818"
+      ],
+      "source_text": "タイトルメニューの「お楽しみ」から\nアニメ「いくぜっ！源さん」を見ること\nができます。",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 85,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0564",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0819",
+      "ids": [
+        "BOOT_SJIS_0819"
+      ],
+      "source_text": "「クロモク組個人情報」が追加されました",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0565",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0821",
+      "ids": [
+        "BOOT_SJIS_0821"
+      ],
+      "source_text": "龍尾ヒロコ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0566",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0822",
+      "ids": [
+        "BOOT_SJIS_0822"
+      ],
+      "source_text": "私の父と彼のお父さんはとても仲が\n悪いんです。\nお互いの親が交際に反対していることを\n理由にいつまでも煮えきれない彼。\nだけど、やっぱり彼と一緒に居たい。\n親が反対しても、大切なのは\nお互いの気持ちなんだと\nはっきり言って欲しい。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 224,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0567",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0823",
+      "ids": [
+        "BOOT_SJIS_0823"
+      ],
+      "source_text": "とうとうマサオさんが勇気を出して\n告白してくれました。\n彼からあなたに勇気をもらったと\n聞きました。\n今でも双方の親は反対しているけど\nきっとわかってもらえる、\nそう思っています。\nありがとう…。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 190,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0568",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0824",
+      "ids": [
+        "BOOT_SJIS_0824"
+      ],
+      "source_text": "中華店員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0569",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0825",
+      "ids": [
+        "BOOT_SJIS_0825"
+      ],
+      "source_text": "龍尾元徳",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0570",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0826",
+      "ids": [
+        "BOOT_SJIS_0826"
+      ],
+      "source_text": "けしからん話じゃ\nうちの娘があんな日本料理屋の息子と\n付き合うなど！！\nわしは絶対に許さんぞ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 92,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0571",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0827",
+      "ids": [
+        "BOOT_SJIS_0827"
+      ],
+      "source_text": "中華店主",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0572",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0828",
+      "ids": [
+        "BOOT_SJIS_0828"
+      ],
+      "source_text": "道田十郎",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0573",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0829",
+      "ids": [
+        "BOOT_SJIS_0829"
+      ],
+      "source_text": "まったく中華飯店の娘と付き合うとは\nマサオは一体何を考えているんだ！\n\n私の跡を継いでこの店を背負って\nいかねばならんというのに\nまったくけしからん！",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 146,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0574",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0830",
+      "ids": [
+        "BOOT_SJIS_0830"
+      ],
+      "source_text": "料理屋大将",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0575",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0831",
+      "ids": [
+        "BOOT_SJIS_0831",
+        "BOOT_SJIS_0833"
+      ],
+      "source_text": "道田マサオ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0576",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0832",
+      "ids": [
+        "BOOT_SJIS_0832"
+      ],
+      "source_text": "中華飯店のヒロコさんの気持ちには\n気づいていました。\nだけど、今まで育ててくれた父のことを\n思うとどうしても逆らうことが\nできなくて…\nでも、今日はあなたのおかげで体中に\nパワーがみなぎりました。\n今なら空を飛ぶことさえできそうです。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 228,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0577",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0834",
+      "ids": [
+        "BOOT_SJIS_0834"
+      ],
+      "source_text": "今はとても幸せです。\nこれからヒロコさんと\n頑張っていきます。\n\nきっと両方の親も分かってくれる\nでしょう。\nありがとう…。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 119,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0578",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0835",
+      "ids": [
+        "BOOT_SJIS_0835"
+      ],
+      "source_text": "料理屋見習",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0579",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0836",
+      "ids": [
+        "BOOT_SJIS_0836",
+        "BOOT_SJIS_0838",
+        "BOOT_SJIS_0840",
+        "BOOT_SJIS_0842",
+        "BOOT_SJIS_0844",
+        "BOOT_SJIS_0846",
+        "BOOT_SJIS_0848",
+        "BOOT_SJIS_0850"
+      ],
+      "source_text": "くにひろ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0580",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0837",
+      "ids": [
+        "BOOT_SJIS_0837"
+      ],
+      "source_text": "いつの間にかボクはこの日本料理屋の\n屋根裏に住んでいる。\n\n「お腹が空いた」と思っていたら\n突然、あんたが現れて\nおいしいお寿司を食べさせてくれた。\n\n満たされた。だからもう一眠りしよう。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 182,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0581",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0839",
+      "ids": [
+        "BOOT_SJIS_0839"
+      ],
+      "source_text": "いつの間にかボクはこの日本料理屋の\n屋根裏に住んでいる。\n\n「面白いことはないか」と思っていたら\n突然、あんたが現れて\n面白い話をしてくれた。\n\n満たされた。だからもう一眠りしよう。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 176,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0582",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0841",
+      "ids": [
+        "BOOT_SJIS_0841"
+      ],
+      "source_text": "いつの間にかボクはこの日本料理屋の\n屋根裏に住んでいる。\n\n気持ちが沈んでいると感じている時に\n突然、あんたが現れて\nノリのいいサウンドを聴かせてくれた。\n\n満たされた。だからもう一眠りしよう。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 188,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0583",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0843",
+      "ids": [
+        "BOOT_SJIS_0843"
+      ],
+      "source_text": "いつの間にかボクはこの日本料理屋の\n屋根裏に住んでいる。\n\n「説教を受けたい」と思っていたが\nあんたは何も言ってくれなかった。\n\nだけどいいんだ、コレで・・・\nとにかくもう一眠りしよう。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 180,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0584",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0845",
+      "ids": [
+        "BOOT_SJIS_0845"
+      ],
+      "source_text": "いつの間にかボクはこの日本料理屋の\n屋根裏に住んでいる。\n\n「ワイルドに生きたい」と思っていたら\n突然、あんたが現れた。\n\nシビれたぜ。だからもう一眠りしよう。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 155,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0585",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0847",
+      "ids": [
+        "BOOT_SJIS_0847"
+      ],
+      "source_text": "いつの間にかボクはこの日本料理屋の\n屋根裏に住んでいる。\n\n「癒されたい」と思っていたら\n突然、あんたが現れて優しくしてくれた。\n\nたまらない。だからもう一眠りしよう。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 163,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0586",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0849",
+      "ids": [
+        "BOOT_SJIS_0849"
+      ],
+      "source_text": "いつの間にはボクはこの日本料理屋の\n屋根裏に住んでいる。\n\n「誰かに叱ってもらいたい」と\n思っていたら\n突然、あんたが現れて叱ってくれた。\n\nたまらない。だからもう一眠りしよう。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 172,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0587",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0851",
+      "ids": [
+        "BOOT_SJIS_0851"
+      ],
+      "source_text": "いつの間にかボクはこの日本料理屋の\n屋根裏に住んでいる。\nなぜだか分からない。\nそして元気が出ない。\n\nふぁ～、眠くなったので\n眠ることにする。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 139,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0588",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0852",
+      "ids": [
+        "BOOT_SJIS_0852"
+      ],
+      "source_text": "屋根裏の男",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0589",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0853",
+      "ids": [
+        "BOOT_SJIS_0853"
+      ],
+      "source_text": "西谷喜美子",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0590",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0854",
+      "ids": [
+        "BOOT_SJIS_0854"
+      ],
+      "source_text": "私、６年間勤務してきたこの会社で\nずっと不満だったことがあったの。\nそれは、来客に対して警棒で乱暴な\n扱いをするうちの黒服スタッフ！\nさらには、安い給料。有給休暇も\n中々取らせてくれないし・・・\nだけど、総務課長に不満をぶつけて\nすっきりしたわ\nあなたのおかげで踏ん切りがついたわ",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 273,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0591",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0855",
+      "ids": [
+        "BOOT_SJIS_0855"
+      ],
+      "source_text": "受付担当",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0592",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0856",
+      "ids": [
+        "BOOT_SJIS_0856"
+      ],
+      "source_text": "ナンシー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0593",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0857",
+      "ids": [
+        "BOOT_SJIS_0857"
+      ],
+      "source_text": "彼（Ｒ９）と離れているのが\nせつなくて仕方がないのに、\n正直に自分の気持ちを伝えることが\nできなかった私。\nそんな私に彼の胸に飛び込む勇気を\nくれてありがとう。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 156,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0594",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0858",
+      "ids": [
+        "BOOT_SJIS_0858"
+      ],
+      "source_text": "フォース",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0595",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0859",
+      "ids": [
+        "BOOT_SJIS_0859"
+      ],
+      "source_text": "駿府　駆",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0596",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0860",
+      "ids": [
+        "BOOT_SJIS_0860"
+      ],
+      "source_text": "中華麺店主",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0597",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0861",
+      "ids": [
+        "BOOT_SJIS_0861",
+        "BOOT_SJIS_0862"
+      ],
+      "source_text": "北　敏夫",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0598",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0863",
+      "ids": [
+        "BOOT_SJIS_0863",
+        "BOOT_SJIS_0864"
+      ],
+      "source_text": "篠田よしお",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0599",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0865",
+      "ids": [
+        "BOOT_SJIS_0865"
+      ],
+      "source_text": "浅沼茂吉",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0600",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0866",
+      "ids": [
+        "BOOT_SJIS_0866"
+      ],
+      "source_text": "天道　流",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0601",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0867",
+      "ids": [
+        "BOOT_SJIS_0867",
+        "BOOT_SJIS_0868"
+      ],
+      "source_text": "堀田真人",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0602",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0869",
+      "ids": [
+        "BOOT_SJIS_0869"
+      ],
+      "source_text": "日高俊之",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0603",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0870",
+      "ids": [
+        "BOOT_SJIS_0870",
+        "BOOT_SJIS_1569"
+      ],
+      "source_text": "山中　隆",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0604",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0871",
+      "ids": [
+        "BOOT_SJIS_0871",
+        "BOOT_SJIS_0872"
+      ],
+      "source_text": "不蔵　升　",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0605",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0873",
+      "ids": [
+        "BOOT_SJIS_0873"
+      ],
+      "source_text": "若木　炎",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0606",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0874",
+      "ids": [
+        "BOOT_SJIS_0874"
+      ],
+      "source_text": "持木　祐",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0607",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0875",
+      "ids": [
+        "BOOT_SJIS_0875",
+        "BOOT_SJIS_1593"
+      ],
+      "source_text": "鳶　羽男",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0608",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0876",
+      "ids": [
+        "BOOT_SJIS_0876",
+        "BOOT_SJIS_0877",
+        "BOOT_SJIS_1599"
+      ],
+      "source_text": "浮田　樹",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0609",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0878",
+      "ids": [
+        "BOOT_SJIS_0878",
+        "BOOT_SJIS_0879",
+        "BOOT_SJIS_1611"
+      ],
+      "source_text": "碇　和幸",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0610",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0880",
+      "ids": [
+        "BOOT_SJIS_0880"
+      ],
+      "source_text": "トンマスク",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0611",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0881",
+      "ids": [
+        "BOOT_SJIS_0881"
+      ],
+      "source_text": "浅野　賢",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0612",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0882",
+      "ids": [
+        "BOOT_SJIS_0882"
+      ],
+      "source_text": "森永桃子",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0613",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0883",
+      "ids": [
+        "BOOT_SJIS_0883"
+      ],
+      "source_text": "四谷　大",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0614",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0884",
+      "ids": [
+        "BOOT_SJIS_0884"
+      ],
+      "source_text": "藤美和子",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0615",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0885",
+      "ids": [
+        "BOOT_SJIS_0885"
+      ],
+      "source_text": "吉原　直",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0616",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0886",
+      "ids": [
+        "BOOT_SJIS_0886"
+      ],
+      "source_text": "桐島カンナ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0617",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0887",
+      "ids": [
+        "BOOT_SJIS_0887"
+      ],
+      "source_text": "岡星哲也",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0618",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0888",
+      "ids": [
+        "BOOT_SJIS_0888"
+      ],
+      "source_text": "鉄一郎",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0619",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0889",
+      "ids": [
+        "BOOT_SJIS_0889"
+      ],
+      "source_text": "君白貴志",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0620",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0890",
+      "ids": [
+        "BOOT_SJIS_0890"
+      ],
+      "source_text": "深田洋一",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0621",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0891",
+      "ids": [
+        "BOOT_SJIS_0891"
+      ],
+      "source_text": "阿法　朗",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0622",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0892",
+      "ids": [
+        "BOOT_SJIS_0892",
+        "BOOT_SJIS_0893",
+        "BOOT_SJIS_0905"
+      ],
+      "source_text": "カップル",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0623",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0894",
+      "ids": [
+        "BOOT_SJIS_0894",
+        "BOOT_SJIS_0895",
+        "BOOT_SJIS_0896",
+        "BOOT_SJIS_0897"
+      ],
+      "source_text": "自由人",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0624",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0898",
+      "ids": [
+        "BOOT_SJIS_0898",
+        "BOOT_SJIS_0899"
+      ],
+      "source_text": "独身男",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U0625",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0900",
+      "ids": [
+        "BOOT_SJIS_0900"
+      ],
+      "source_text": "球審",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    }
+  ]
+}

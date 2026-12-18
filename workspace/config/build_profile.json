@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source_profile_path": "workspace/config/source_profile.json",
+  "ssot_path": "workspace/translation/text_ssot.json",
+  "font": {
+    "status": "approved_release_pgf",
+    "pgf_path": "workspace/font/RiaSans_Bold.pgf",
+    "jis2ucs_hangul_start_row": 48,
+    "jis2ucs_hangul_rows": 25,
+    "repertoire": "KS_X_1001_2350",
+    "notes": "Custom PGF0 built from RiaSans-Bold.ttf (OFL) via workspace/scripts/build_pgf.py with narrow half-width ASCII digits matching DFKANTEIRYUW6.PGF."
+  },
+  "default_input_policy": "development",
+  "xdelta_exe": "../../Tools/xdelta3-3.2.0-windows-x86_64/xdelta3-3.2.0-x86_64.exe"
+}

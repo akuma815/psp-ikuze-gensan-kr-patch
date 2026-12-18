@@ -1,0 +1,32 @@
+# Copyrighted source media, extracted game data, and remuxed video
+/original/
+/extracted/
+/workspace/graphics/pmf/
+
+# Reproducible scratch, caches, and full-image outputs
+/work/
+/build/
+
+# Distribution binaries belong in GitHub Releases, not git history
+/dist/
+
+# Local runtime evidence
+/qa/screenshots/
+/qa/logs/
+
+# Full-image formats must never be tracked in distribution staging
+/dist/*.iso
+/dist/*.cso
+/dist/*.img
+/dist/*.bin
+/dist/*.cue
+/dist/*.pbp
+
+# Python and local OS noise
+__pycache__/
+*.pyc
+.pytest_cache/
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak

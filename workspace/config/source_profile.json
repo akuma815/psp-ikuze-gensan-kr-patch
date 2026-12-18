@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "profile_id": "psp_uljs00141_v101",
+  "status": "established_survey",
+  "platform": "PSP",
+  "title": "いくぜっ！源さん ～夕焼け大工物語～",
+  "title_romaji": "Ikuze! Gen-san - Yuuyake Daiku Monogatari",
+  "disc_id": "ULJS-00141",
+  "disc_id_sfo": "ULJS00141",
+  "disc_version": "1.01",
+  "psp_system_ver": "3.93",
+  "umd_data": "ULJS-00141|AC7D809F02708F62|0001|G             |",
+  "default_relative_path": "original/Ikuze! Gen-san - Yuuyake Daiku Monogatari (Korea).iso",
+  "size_bytes": 237273088,
+  "sha256": "7997291EC677FFC1B2E77871B0533373989C7E7CBD20FF8CA2BDD0681E81E6C7",
+  "notes": "Filename says (Korea).iso, while UMD_DATA.BIN and PARAM.SFO identify the Japanese retail disc ID ULJS-00141 rev 1.01 (sold in Korea as Japanese-language retail release). ISO9660 contains 63 files totaling 219,664,929 bytes."
+}

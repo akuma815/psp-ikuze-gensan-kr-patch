@@ -1,0 +1,1887 @@
+{
+  "batch_id": "batch_10",
+  "count": 125,
+  "items": [
+    {
+      "uid": "U1126",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1408",
+      "ids": [
+        "BOOT_SJIS_1408"
+      ],
+      "source_text": "就航後９年目",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1127",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1409",
+      "ids": [
+        "BOOT_SJIS_1409"
+      ],
+      "source_text": "日焼けサロン通い",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1128",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1410",
+      "ids": [
+        "BOOT_SJIS_1410"
+      ],
+      "source_text": "地球軍を引退した戦艦を安く\n買い取り改修を加えました。\n何故、宇宙戦艦が我が社に\n必要なのかは謎のままです。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 106,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1129",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1411",
+      "ids": [
+        "BOOT_SJIS_1411"
+      ],
+      "source_text": "我が社、いや我が軍の総旗艦。\n大型迎撃ミサイルである\nギャラルホルン砲を左右に６門\n計１２門を搭載。（開発者談）",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 110,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1130",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1412",
+      "ids": [
+        "BOOT_SJIS_1412"
+      ],
+      "source_text": "クロモク組次元戦闘機",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1131",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1413",
+      "ids": [
+        "BOOT_SJIS_1413"
+      ],
+      "source_text": "マイスヰートハニー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1132",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1414",
+      "ids": [
+        "BOOT_SJIS_1414"
+      ],
+      "source_text": "運用３ヶ月目",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1133",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1415",
+      "ids": [
+        "BOOT_SJIS_1415"
+      ],
+      "source_text": "杭打ち運動",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1134",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1416",
+      "ids": [
+        "BOOT_SJIS_1416"
+      ],
+      "source_text": "社長専用の社有機で高い経費が\n経理部門の頭痛の種です。\n対策として機体に貼りつける\n広告のスポンサーを募集中。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 108,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1135",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1417",
+      "ids": [
+        "BOOT_SJIS_1417"
+      ],
+      "source_text": "単機で大気圏内外での戦闘を\nこなす高性能次元戦闘機です。\n自律式レーザー触媒ユニットや\n超電磁杭を搭載。（開発者談）",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 114,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1136",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1418",
+      "ids": [
+        "BOOT_SJIS_1418"
+      ],
+      "source_text": "クロモク組脱出用シャトル",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1137",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1419",
+      "ids": [
+        "BOOT_SJIS_1419"
+      ],
+      "source_text": "グリーナー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1138",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1420",
+      "ids": [
+        "BOOT_SJIS_1420"
+      ],
+      "source_text": "就航後２３年",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1139",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1421",
+      "ids": [
+        "BOOT_SJIS_1421"
+      ],
+      "source_text": "二度寝\n大気圏脱出",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 18,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1140",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1422",
+      "ids": [
+        "BOOT_SJIS_1422"
+      ],
+      "source_text": "何かとすぐピンチに陥る\n社長の危機を幾度となく\n救ってきたシャトルです。\n我が社一の功労者と言えます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 100,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1141",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1423",
+      "ids": [
+        "BOOT_SJIS_1423"
+      ],
+      "source_text": "何度でも使えてとても経済的な\n脱出用のシャトルです。\n機体後部に大気圏脱出用の\nブースターが装着可能。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 100,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1142",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1424",
+      "ids": [
+        "BOOT_SJIS_1424"
+      ],
+      "source_text": "クロモク組ツルハシ作業員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1143",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1425",
+      "ids": [
+        "BOOT_SJIS_1425"
+      ],
+      "source_text": "鶴田　橋雄",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1144",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1427",
+      "ids": [
+        "BOOT_SJIS_1427"
+      ],
+      "source_text": "大食い",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1145",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1428",
+      "ids": [
+        "BOOT_SJIS_1428"
+      ],
+      "source_text": "入社したばかりの新入社員。\nこれから様々な場所に派遣して\nクロモク組の「仕事」を\n覚えていってもらいましょう。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 108,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1146",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1429",
+      "ids": [
+        "BOOT_SJIS_1429"
+      ],
+      "source_text": "俺はあの社長にあこがれて\nクロモク組に入社したんだ。\n俺も絶対に金持ちになる！\nそのためなら何でもするぜ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 104,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1147",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1430",
+      "ids": [
+        "BOOT_SJIS_1430"
+      ],
+      "source_text": "通りすがりの泥棒",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1148",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1431",
+      "ids": [
+        "BOOT_SJIS_1431"
+      ],
+      "source_text": "大福　圭介",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1149",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1432",
+      "ids": [
+        "BOOT_SJIS_1432",
+        "BOOT_SJIS_1456"
+      ],
+      "source_text": "？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 3,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1150",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1433",
+      "ids": [
+        "BOOT_SJIS_1433"
+      ],
+      "source_text": "盗み\n居直り",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 12,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1151",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1434",
+      "ids": [
+        "BOOT_SJIS_1434"
+      ],
+      "source_text": "クロモク組の現場付近で\n盗みを働いていました。\n我が社の社員ではありませんが\n記念に載せておきます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 98,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1152",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1435",
+      "ids": [
+        "BOOT_SJIS_1435"
+      ],
+      "source_text": "何だお前ら、いきなり来て！\n何、コメントしろだって！？\n俺はさっさと逃げないと\n捕まるんだよ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 92,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1153",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1436",
+      "ids": [
+        "BOOT_SJIS_1436"
+      ],
+      "source_text": "クロモク組現場監督",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1154",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1437",
+      "ids": [
+        "BOOT_SJIS_1437"
+      ],
+      "source_text": "プレハブの鬼　鉄一郎",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1155",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1439",
+      "ids": [
+        "BOOT_SJIS_1439"
+      ],
+      "source_text": "建設",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1156",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1440",
+      "ids": [
+        "BOOT_SJIS_1440"
+      ],
+      "source_text": "クロモク組きっての建設好き。\n建設を愛するあまり\nプレハブ小屋を自分の頭の\n上に建ててしまったほどです。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 102,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1157",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1441",
+      "ids": [
+        "BOOT_SJIS_1441"
+      ],
+      "source_text": "クロモク組の事業と\nこの俺の建設を邪魔する奴は\nみんな鉄骨で打ち砕いてやる！\nかかってこいや！　オラッ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 102,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1158",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1442",
+      "ids": [
+        "BOOT_SJIS_1442"
+      ],
+      "source_text": "クロモク組スパナ投擲作業員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1159",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1443",
+      "ids": [
+        "BOOT_SJIS_1443"
+      ],
+      "source_text": "須場　仁　",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1160",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1444",
+      "ids": [
+        "BOOT_SJIS_1444"
+      ],
+      "source_text": "２４",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1161",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1445",
+      "ids": [
+        "BOOT_SJIS_1445"
+      ],
+      "source_text": "スパ通い",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1162",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1446",
+      "ids": [
+        "BOOT_SJIS_1446"
+      ],
+      "source_text": "人や車にスパナを投げつけ\n傷をつけては喜んでいます。\nまさに我がクロモク組にとって\n得がたい人材でしょう。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 104,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1163",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1447",
+      "ids": [
+        "BOOT_SJIS_1447"
+      ],
+      "source_text": "え、スパナが当たったって？\n知らねぇなあ。\nそんなところに立ってる方が\n悪いんだぜ！　ヒヒッ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 92,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1164",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1448",
+      "ids": [
+        "BOOT_SJIS_1448"
+      ],
+      "source_text": "クロモク組高機動重機",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1165",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1449",
+      "ids": [
+        "BOOT_SJIS_1449"
+      ],
+      "source_text": "ホルデーＳＳ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1166",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1450",
+      "ids": [
+        "BOOT_SJIS_1450"
+      ],
+      "source_text": "走行５万キロ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1167",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1451",
+      "ids": [
+        "BOOT_SJIS_1451"
+      ],
+      "source_text": "好物は重油",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1168",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1452",
+      "ids": [
+        "BOOT_SJIS_1452"
+      ],
+      "source_text": "Ｄｒ．パラレル製作の\n高機動重機です。\n製作者によると何やら\n隠された機能もあるとか…？",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 86,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1169",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1453",
+      "ids": [
+        "BOOT_SJIS_1453"
+      ],
+      "source_text": "ピッピッピッ…。\nワタシハ…目覚メル時ヲ…\n待ッテイル…。",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 57,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1170",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1454",
+      "ids": [
+        "BOOT_SJIS_1454"
+      ],
+      "source_text": "自称天才科学者",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1171",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1457",
+      "ids": [
+        "BOOT_SJIS_1457"
+      ],
+      "source_text": "発明",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1172",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1458",
+      "ids": [
+        "BOOT_SJIS_1458"
+      ],
+      "source_text": "様々な発明によって\nクロモク組の新たな戦力を\n生み出している老科学者です。\n自らを天才と呼んでいます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 100,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1173",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1459",
+      "ids": [
+        "BOOT_SJIS_1459"
+      ],
+      "source_text": "見るがよいワシの科学力を！\n天気すら自由に操るとは…。\nまさに神のごとき力じゃろう！\n神のカミナリを食らえいっ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 110,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1174",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1460",
+      "ids": [
+        "BOOT_SJIS_1460"
+      ],
+      "source_text": "クロモク組モリ投擲作業員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1175",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1461",
+      "ids": [
+        "BOOT_SJIS_1461"
+      ],
+      "source_text": "森　真治",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1176",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1462",
+      "ids": [
+        "BOOT_SJIS_1462"
+      ],
+      "source_text": "２３",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1177",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1463",
+      "ids": [
+        "BOOT_SJIS_1463"
+      ],
+      "source_text": "不平不満",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1178",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1464",
+      "ids": [
+        "BOOT_SJIS_1464"
+      ],
+      "source_text": "最近の勤務態度に\n投げやりなものが見られるため\nリフレッシュをかねて\n海への派遣を決定しました。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 94,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1179",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1465",
+      "ids": [
+        "BOOT_SJIS_1465"
+      ],
+      "source_text": "ブクブク…。\nせっかく海に来たっていうのに\nもぐって待ってるだけなんて！\nくそ、八つ当たりしてやるぜ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 100,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1180",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1467",
+      "ids": [
+        "BOOT_SJIS_1467"
+      ],
+      "source_text": "八波　ダン　空中戦仕様",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1181",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1470",
+      "ids": [
+        "BOOT_SJIS_1470"
+      ],
+      "source_text": "「空さえ飛べれば勝てるのに」\nという本人の強い希望により\n空中戦装備を開発しました。\nクロモク組の技術の結晶です。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 112,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1182",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1471",
+      "ids": [
+        "BOOT_SJIS_1471"
+      ],
+      "source_text": "行くぜ、源三！\n俺の空中殺法を受けてみな！\nお前をこの砂浜に沈めて\nその上に城を作ってやるぜ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 92,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1183",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1472",
+      "ids": [
+        "BOOT_SJIS_1472"
+      ],
+      "source_text": "クロモク組カニ型爆弾",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1184",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1473",
+      "ids": [
+        "BOOT_SJIS_1473"
+      ],
+      "source_text": "カニカニ君",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1185",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1474",
+      "ids": [
+        "BOOT_SJIS_1474"
+      ],
+      "source_text": "製造３日間",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1186",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1475",
+      "ids": [
+        "BOOT_SJIS_1475"
+      ],
+      "source_text": "爆発",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1187",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1476",
+      "ids": [
+        "BOOT_SJIS_1476"
+      ],
+      "source_text": "カニと思ってのん気に近寄ると\n爆発するという仕組みですが\n見た目がすでに危険なので\nなかなか近付かれません。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 106,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1188",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1477",
+      "ids": [
+        "BOOT_SJIS_1477"
+      ],
+      "source_text": "チッチッチッチ…。\n（時限装置が働いている）",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 44,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1189",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1478",
+      "ids": [
+        "BOOT_SJIS_1478"
+      ],
+      "source_text": "クロモク組ビーチバレー部員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1190",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1479",
+      "ids": [
+        "BOOT_SJIS_1479"
+      ],
+      "source_text": "浜岡　省吾",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1191",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1480",
+      "ids": [
+        "BOOT_SJIS_1480",
+        "BOOT_SJIS_1552"
+      ],
+      "source_text": "２８",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1192",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1481",
+      "ids": [
+        "BOOT_SJIS_1481"
+      ],
+      "source_text": "ビーチバレー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1193",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1482",
+      "ids": [
+        "BOOT_SJIS_1482"
+      ],
+      "source_text": "ビーチバレーは格闘技だと\n豪語してはばからない熱い男。\n対戦相手を病院送りにしたため\n地元の海は出入り禁止だとか。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 112,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1194",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1483",
+      "ids": [
+        "BOOT_SJIS_1483"
+      ],
+      "source_text": "俺は強い！　強すぎる！\n俺のサーブを返すなんて\nたとえオリンピック選手でも\n無理だろうよ！　ガハハッ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 100,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1195",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1484",
+      "ids": [
+        "BOOT_SJIS_1484"
+      ],
+      "source_text": "クロモク組コンテナ工作船",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1196",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1485",
+      "ids": [
+        "BOOT_SJIS_1485"
+      ],
+      "source_text": "成金丸",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1197",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1486",
+      "ids": [
+        "BOOT_SJIS_1486"
+      ],
+      "source_text": "就航７年",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1198",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1487",
+      "ids": [
+        "BOOT_SJIS_1487"
+      ],
+      "source_text": "積みこみ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1199",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1488",
+      "ids": [
+        "BOOT_SJIS_1488"
+      ],
+      "source_text": "我が社が所有する工作船です。\n亜多望海岸をクロモク組の\n保養施設に改造するための\n資材を山ほど積んでいます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 106,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1200",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1489",
+      "ids": [
+        "BOOT_SJIS_1489"
+      ],
+      "source_text": "鋼鉄製のコンテナを軽々と\n振り回すパワーが売りです。\n積み込んだコンテナはすべて\nクロモク組のマーク入りです。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 108,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1201",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1490",
+      "ids": [
+        "BOOT_SJIS_1490"
+      ],
+      "source_text": "クロモク組社員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1202",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1491",
+      "ids": [
+        "BOOT_SJIS_1491"
+      ],
+      "source_text": "刃渡　ミカ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1203",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1492",
+      "ids": [
+        "BOOT_SJIS_1492"
+      ],
+      "source_text": "１８",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1204",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1493",
+      "ids": [
+        "BOOT_SJIS_1493"
+      ],
+      "source_text": "うちわ集め",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1205",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1494",
+      "ids": [
+        "BOOT_SJIS_1494"
+      ],
+      "source_text": "クロモク組一の女丈夫で\n通称はチェーンソーミカ。\nきっぷの良い性格のため\n汚い命令を嫌います。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 92,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1206",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1495",
+      "ids": [
+        "BOOT_SJIS_1495"
+      ],
+      "source_text": "うちの社長の悪だくみには\n正直付き合いきれないけど…。\nこれも仕事さ。\nきっちり働かせてもらうよ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 96,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1207",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1496",
+      "ids": [
+        "BOOT_SJIS_1496"
+      ],
+      "source_text": "クロモク組報道カメラマン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1208",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1497",
+      "ids": [
+        "BOOT_SJIS_1497"
+      ],
+      "source_text": "亀田　東吾",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1209",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1499",
+      "ids": [
+        "BOOT_SJIS_1499"
+      ],
+      "source_text": "カメラで近所の猫を撮影",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1210",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1500",
+      "ids": [
+        "BOOT_SJIS_1500"
+      ],
+      "source_text": "子どものころの夢が\nテレビカメラマンだったらしく\n今回テレビ局を占拠したことで\nハリキリすぎているようです。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 106,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1211",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1501",
+      "ids": [
+        "BOOT_SJIS_1501"
+      ],
+      "source_text": "スクープを撮るコツは１つ！\n事件は待つもんじゃない。\n自分から起こすんだ！\n食らえ、ミサイル！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 92,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1212",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1502",
+      "ids": [
+        "BOOT_SJIS_1502"
+      ],
+      "source_text": "クロモク組大型カメラマン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1213",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1503",
+      "ids": [
+        "BOOT_SJIS_1503"
+      ],
+      "source_text": "鳥伊　次郎",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1214",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1505",
+      "ids": [
+        "BOOT_SJIS_1505"
+      ],
+      "source_text": "星占い",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1215",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1506",
+      "ids": [
+        "BOOT_SJIS_1506"
+      ],
+      "source_text": "大きなカメラを持ってる割に\n気の小さなところがあり\nちょっと驚かされただけで\nすぐに逃げ出してしまいます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 104,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1216",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1507",
+      "ids": [
+        "BOOT_SJIS_1507"
+      ],
+      "source_text": "どうだこの大きなドリル。\n刺さったら絶対痛いぞ～。\nだから…。\n近寄ってこないでくれ～！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 86,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1217",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1508",
+      "ids": [
+        "BOOT_SJIS_1508"
+      ],
+      "source_text": "クロモク組潜水作業員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1218",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1509",
+      "ids": [
+        "BOOT_SJIS_1509"
+      ],
+      "source_text": "大場　渚",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1219",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1510",
+      "ids": [
+        "BOOT_SJIS_1510",
+        "BOOT_SJIS_1582"
+      ],
+      "source_text": "２１",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1220",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1511",
+      "ids": [
+        "BOOT_SJIS_1511"
+      ],
+      "source_text": "スキューバ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1221",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1512",
+      "ids": [
+        "BOOT_SJIS_1512"
+      ],
+      "source_text": "結婚願望が強いのですが\n女の子たちからはいつも\nプレゼントばかり要求されて\n泳がされているようです。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 98,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1222",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1513",
+      "ids": [
+        "BOOT_SJIS_1513"
+      ],
+      "source_text": "もっと海の深くまでもぐって\nでっかい真珠を探しあてたら\n久美にプレゼントするんだ！\n待てよ、それともマリアに…。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 110,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1223",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1514",
+      "ids": [
+        "BOOT_SJIS_1514"
+      ],
+      "source_text": "クロモク組サメ飼育員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1224",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1515",
+      "ids": [
+        "BOOT_SJIS_1515"
+      ],
+      "source_text": "深田　洋一",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1225",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1516",
+      "ids": [
+        "BOOT_SJIS_1516"
+      ],
+      "source_text": "２５",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1226",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1517",
+      "ids": [
+        "BOOT_SJIS_1517"
+      ],
+      "source_text": "魚とのふれあい",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1227",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1518",
+      "ids": [
+        "BOOT_SJIS_1518"
+      ],
+      "source_text": "コントローラーをつけることで\n凶暴化に成功したサメを駆り\n海中を暴れ回っています。\n海では最強のタッグでしょう。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 110,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1228",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1519",
+      "ids": [
+        "BOOT_SJIS_1519"
+      ],
+      "source_text": "今乗ってるサメからもし\nコントローラーが外れたら…\nもしかして俺…。\nいや、考えるのはよそう…。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 94,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1229",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1520",
+      "ids": [
+        "BOOT_SJIS_1520"
+      ],
+      "source_text": "クロモク組カニ型潜水艦",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1230",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1521",
+      "ids": [
+        "BOOT_SJIS_1521"
+      ],
+      "source_text": "クロモククラブ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1231",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1522",
+      "ids": [
+        "BOOT_SJIS_1522"
+      ],
+      "source_text": "２万マイル",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1232",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1523",
+      "ids": [
+        "BOOT_SJIS_1523"
+      ],
+      "source_text": "潜行",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1233",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1524",
+      "ids": [
+        "BOOT_SJIS_1524"
+      ],
+      "source_text": "Ｄｒ．パラレルが海底探査用に\n作ったカニ型の潜水艦です。\nハサミで海底の物資をつかみ\n足で岸壁を下りていきます。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 110,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1234",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1525",
+      "ids": [
+        "BOOT_SJIS_1525"
+      ],
+      "source_text": "陸、海、空！\nこのワシ、パラレルの発明は\nその全てを制するのじゃ！\n（Ｄｒ．パラレル談）",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 86,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1235",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1526",
+      "ids": [
+        "BOOT_SJIS_1526"
+      ],
+      "source_text": "クロモク組軟体生物",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1236",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1527",
+      "ids": [
+        "BOOT_SJIS_1527"
+      ],
+      "source_text": "クロモクオクトパシー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1237",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1528",
+      "ids": [
+        "BOOT_SJIS_1528"
+      ],
+      "source_text": "飼育７日目",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1238",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1529",
+      "ids": [
+        "BOOT_SJIS_1529"
+      ],
+      "source_text": "触手",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1239",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1530",
+      "ids": [
+        "BOOT_SJIS_1530"
+      ],
+      "source_text": "Ｄｒ．パラレルが捕まえて\n手なずけた謎の巨大生命体。\n「巨大なタコでは」という説も\n社内では持ち上がっています。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 110,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1240",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1531",
+      "ids": [
+        "BOOT_SJIS_1531"
+      ],
+      "source_text": "キュポッ！\n（好戦的な音をたてている）",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 38,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1241",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1532",
+      "ids": [
+        "BOOT_SJIS_1532"
+      ],
+      "source_text": "クロモク組追跡作業員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1242",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1533",
+      "ids": [
+        "BOOT_SJIS_1533"
+      ],
+      "source_text": "ストーク　鈴木",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1243",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1534",
+      "ids": [
+        "BOOT_SJIS_1534"
+      ],
+      "source_text": "２６",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1244",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1535",
+      "ids": [
+        "BOOT_SJIS_1535"
+      ],
+      "source_text": "追跡\n人間観察",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 14,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1245",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1536",
+      "ids": [
+        "BOOT_SJIS_1536"
+      ],
+      "source_text": "我が社の新たな研究施設である\n廃病院に派遣された社員です。\n独特の性格のせいか現場でも\n話相手はいないようです。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 110,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1246",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1537",
+      "ids": [
+        "BOOT_SJIS_1537"
+      ],
+      "source_text": "どうして逃げるの？\n誰だろうとこの僕からは\n逃げ切れないんだよフフ…。\nさあ僕のふところへおいで…。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 98,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1247",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1538",
+      "ids": [
+        "BOOT_SJIS_1538"
+      ],
+      "source_text": "クロモク組婦長作業員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1248",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1539",
+      "ids": [
+        "BOOT_SJIS_1539",
+        "BOOT_SJIS_1605"
+      ],
+      "source_text": "黒須　基樹",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1249",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1540",
+      "ids": [
+        "BOOT_SJIS_1540",
+        "BOOT_SJIS_1606"
+      ],
+      "source_text": "３４",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": ""
+    },
+    {
+      "uid": "U1250",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1541",
+      "ids": [
+        "BOOT_SJIS_1541",
+        "BOOT_SJIS_1607"
+      ],
+      "source_text": "回転寿司へ行くこと",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": ""
+    }
+  ]
+}

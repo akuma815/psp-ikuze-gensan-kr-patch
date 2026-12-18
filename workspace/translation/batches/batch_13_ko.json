@@ -1,0 +1,1911 @@
+{
+  "batch_id": "batch_13",
+  "count": 125,
+  "items": [
+    {
+      "uid": "U1501",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0078",
+      "ids": [
+        "M_01_03_01_0078"
+      ],
+      "source_text": "あっ　源さん　まって～！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": "앗, 겐씨 기다려~!"
+    },
+    {
+      "uid": "U1502",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0080",
+      "ids": [
+        "M_01_03_01_0080"
+      ],
+      "source_text": "ま、まあ、ちょっとは…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": "뭐, 뭐어, 조금은…"
+    },
+    {
+      "uid": "U1503",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0082",
+      "ids": [
+        "M_01_03_01_0082"
+      ],
+      "source_text": "うわあああああああああああ…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": "으아아아아아아아아아아아…"
+    },
+    {
+      "uid": "U1504",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0084",
+      "ids": [
+        "M_01_03_01_0084"
+      ],
+      "source_text": "あれ？　今の源の字じゃなかったか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": "어라? 방금 겐 아니었나?"
+    },
+    {
+      "uid": "U1505",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0086",
+      "ids": [
+        "M_01_03_01_0086"
+      ],
+      "source_text": "ああ？　気のせいだろ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": "어? 기분 탓이겠지."
+    },
+    {
+      "uid": "U1506",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0088",
+      "ids": [
+        "M_01_03_01_0088"
+      ],
+      "source_text": "さあ！　気持ちを入れ替えて\n明日からバリバリ金儲けするでえ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "자! 마음 다잡고\n내일부터 팍팍 돈 벌어 보자카이!"
+    },
+    {
+      "uid": "U1507",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0090",
+      "ids": [
+        "M_01_03_01_0090"
+      ],
+      "source_text": "ええっ！？　そんなあ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": "에엣!? 그럴 수가!"
+    },
+    {
+      "uid": "U1508",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0092",
+      "ids": [
+        "M_01_03_01_0092"
+      ],
+      "source_text": "ありがとう　源さん\nでもその気持ちは受け取れないの…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": "고마워, 겐씨.\n하지만 그 마음은 받을 수 없어…"
+    },
+    {
+      "uid": "U1509",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0094",
+      "ids": [
+        "M_01_03_01_0094"
+      ],
+      "source_text": "は？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": "어?"
+    },
+    {
+      "uid": "U1510",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0096",
+      "ids": [
+        "M_01_03_01_0096"
+      ],
+      "source_text": "私はいずれ、世界有数の巨大企業グループ、\n白石コンツェルンを継がなきゃならないの",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 80,
+      "code_only": false,
+      "translation": "난 언젠가 세계 유수의 거대 기업 그룹,\n시라이시 콘체른을 물려받아야 하거든."
+    },
+    {
+      "uid": "U1511",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0098",
+      "ids": [
+        "M_01_03_01_0098"
+      ],
+      "source_text": "お嬢様、お早く\n海外留学の準備はできておりますぞ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": "아가씨, 서두르시지요.\n해외 유학 준비가 다 되었사옵니다."
+    },
+    {
+      "uid": "U1512",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0100",
+      "ids": [
+        "M_01_03_01_0100"
+      ],
+      "source_text": "ええ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": "네."
+    },
+    {
+      "uid": "U1513",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0102",
+      "ids": [
+        "M_01_03_01_0102"
+      ],
+      "source_text": "さようなら源さん　次会う時は…\n私の家を建ててくださいね",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "안녕, 겐씨. 다음에 만날 때는…\n제 집을 지어 주세요."
+    },
+    {
+      "uid": "U1514",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_01.BIN",
+      "first_id": "M_01_03_01_0104",
+      "ids": [
+        "M_01_03_01_0104"
+      ],
+      "source_text": "それじゃあ…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "그럼 이만…"
+    },
+    {
+      "uid": "U1515",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0002",
+      "ids": [
+        "M_01_03_02_0002"
+      ],
+      "source_text": "んっ？　ありゃあ…！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": "응? 저건…!"
+    },
+    {
+      "uid": "U1516",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0004",
+      "ids": [
+        "M_01_03_02_0004"
+      ],
+      "source_text": "お前はクロモク組の黒木氷介！\nそこで何してやがるんでぃ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "네놈은 쿠로모쿠파의 쿠로모쿠 효스케!\n거기서 무슨 짓을 꾸미는 거냐!"
+    },
+    {
+      "uid": "U1517",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0006",
+      "ids": [
+        "M_01_03_02_0006",
+        "M_01_03_02_0024"
+      ],
+      "source_text": "見て分からんか？　この土地から出て\n行ってもらおうと話し合いをしとるところや",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 76,
+      "code_only": false,
+      "translation": "보고도 모르겠나? 이 땅에서\n나가 달라고 얘기 나누는 중 아이가."
+    },
+    {
+      "uid": "U1518",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0008",
+      "ids": [
+        "M_01_03_02_0008"
+      ],
+      "source_text": "こちとらおまえにかまってるヒマはあらへん",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 41,
+      "code_only": false,
+      "translation": "이 몸은 네놈 상대해 줄 시간 없다카이."
+    },
+    {
+      "uid": "U1519",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0010",
+      "ids": [
+        "M_01_03_02_0010",
+        "M_01_03_02_0028"
+      ],
+      "source_text": "ワイら建設会社クロモク組には、\n崇高な目的があるさかいにな！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "우리 건설사 쿠로모쿠파에는\n숭고한 목적이 있단 말이다!"
+    },
+    {
+      "uid": "U1520",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0012",
+      "ids": [
+        "M_01_03_02_0012"
+      ],
+      "source_text": "崇高な目的だぁ？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": "숭고한 목적이라고?"
+    },
+    {
+      "uid": "U1521",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0014",
+      "ids": [
+        "M_01_03_02_0014",
+        "M_01_03_02_0032"
+      ],
+      "source_text": "おおっと　しゃべりすぎたわい",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": "어이쿠, 말이 너무 많았구먼."
+    },
+    {
+      "uid": "U1522",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0016",
+      "ids": [
+        "M_01_03_02_0016"
+      ],
+      "source_text": "田村の倅の相手をしてやれ\nずいぶんと血気盛んなようやからな",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "타무라네 꼬마 좀 상대해 줘라.\n아주 혈기가 넘치는 모양이니까 말이다."
+    },
+    {
+      "uid": "U1523",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0018",
+      "ids": [
+        "M_01_03_02_0018"
+      ],
+      "source_text": "今日のお弁当、源さん喜んでくれたかな？\nうふふっ　明日は何を作ろう？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 68,
+      "code_only": false,
+      "translation": "오늘 도시락, 겐씨가 좋아해 줬을까?\n우후훗, 내일은 뭘 만들까?"
+    },
+    {
+      "uid": "U1524",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0020",
+      "ids": [
+        "M_01_03_02_0020"
+      ],
+      "source_text": "えっ？　あれは…！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "어? 저건…!"
+    },
+    {
+      "uid": "U1525",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0022",
+      "ids": [
+        "M_01_03_02_0022"
+      ],
+      "source_text": "あなたはクロモク組の黒木氷介！\nそこで何をしてるの！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": "당신은 쿠로모쿠파의 쿠로모쿠 효스케!\n거기서 무슨 짓을 하는 거야!"
+    },
+    {
+      "uid": "U1526",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0026",
+      "ids": [
+        "M_01_03_02_0026"
+      ],
+      "source_text": "フフフン　こちとら\nお嬢ちゃんにかまってるヒマはあらへん",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "후후흥, 이 몸은\n아가씨 상대해 줄 시간 없다카이."
+    },
+    {
+      "uid": "U1527",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0030",
+      "ids": [
+        "M_01_03_02_0030"
+      ],
+      "source_text": "崇高な目的？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "숭고한 목적?"
+    },
+    {
+      "uid": "U1528",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0034",
+      "ids": [
+        "M_01_03_02_0034"
+      ],
+      "source_text": "桐島のお嬢ちゃんの相手をしてやれ\nずいぶんとじゃじゃ馬なようやからな",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 68,
+      "code_only": false,
+      "translation": "키리시마네 아가씨 좀 상대해 줘라.\n아주 말괄량이인 모양이니까 말이다."
+    },
+    {
+      "uid": "U1529",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0036",
+      "ids": [
+        "M_01_03_02_0036"
+      ],
+      "source_text": "あ～あ　やっと仕事が終わったよ…\n早く帰ってシャワー浴びよっと",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": "아~아, 겨우 일이 끝났네…\n빨리 집에 가서 샤워나 해야지."
+    },
+    {
+      "uid": "U1530",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0038",
+      "ids": [
+        "M_01_03_02_0038"
+      ],
+      "source_text": "おうミカやないか　丁度ええ\nお前もこの辺りの立ち退きを手伝え！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": "어이 미카 아이가, 마침 잘됐네.\n너도 이 근처 퇴거 작업 좀 거들어라!"
+    },
+    {
+      "uid": "U1531",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0040",
+      "ids": [
+        "M_01_03_02_0040"
+      ],
+      "source_text": "立ち退き？　あんまり気乗りがしないねえ…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 41,
+      "code_only": false,
+      "translation": "퇴거 작업? 별로 내키지 않는데…"
+    },
+    {
+      "uid": "U1532",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0042",
+      "ids": [
+        "M_01_03_02_0042"
+      ],
+      "source_text": "こらっ！　ぶつくさ言わんと　はよ手伝え！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 41,
+      "code_only": false,
+      "translation": "이놈아! 투덜대지 말고 빨리 거들어라!"
+    },
+    {
+      "uid": "U1533",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0044",
+      "ids": [
+        "M_01_03_02_0044"
+      ],
+      "source_text": "断るっ！　立ち退きとか気が進まないし\n何より今日はもう帰りたいの！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": "거절한다! 퇴거니 뭐니 내키지도 않고\n무엇보다 오늘은 이제 집에 가고 싶다고!"
+    },
+    {
+      "uid": "U1534",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0046",
+      "ids": [
+        "M_01_03_02_0046"
+      ],
+      "source_text": "アカン　キレた…！　おいお前ら！\nミカを取り押さえろ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "아이구, 뚜껑 열렸네…! 야, 너희들!\n미카를 붙잡아라!"
+    },
+    {
+      "uid": "U1535",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP01/M_01_03_02.BIN",
+      "first_id": "M_01_03_02_0047",
+      "ids": [
+        "M_01_03_02_0047"
+      ],
+      "source_text": "ボスの２種類の鉄骨攻撃に注意！\n振りかぶった時のポーズの違いを見極めろ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 72,
+      "code_only": false,
+      "translation": "보스의 2가지 철골 공격에 주의!\n휘두르기 전 자세 차이를 잘 간파하라!"
+    },
+    {
+      "uid": "U1536",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.BIN",
+      "first_id": "M_02_01_01_0001",
+      "ids": [
+        "M_02_01_01_0001",
+        "M_02_01_01_0007"
+      ],
+      "source_text": "浜岡省吾",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "하마오카 쇼고"
+    },
+    {
+      "uid": "U1537",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.BIN",
+      "first_id": "M_02_01_01_0002",
+      "ids": [
+        "M_02_01_01_0002"
+      ],
+      "source_text": "ガハハハハッ！\nこれでこの砂浜はクロモク組のものだ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": "가하하하핫!\n이제 이 백사장은 쿠로모쿠파 거다!"
+    },
+    {
+      "uid": "U1538",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.BIN",
+      "first_id": "M_02_01_01_0003",
+      "ids": [
+        "M_02_01_01_0003",
+        "M_02_01_01_0005"
+      ],
+      "source_text": "瀬田明美",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "세타 아케미"
+    },
+    {
+      "uid": "U1539",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.BIN",
+      "first_id": "M_02_01_01_0004",
+      "ids": [
+        "M_02_01_01_0004"
+      ],
+      "source_text": "お願い、助けて！　このままじゃビーチが\nクロモク組のものになっちゃう！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 70,
+      "code_only": false,
+      "translation": "제발 도와줘요! 이러다간 해변이\n쿠로모쿠파 차지가 돼 버려요!"
+    },
+    {
+      "uid": "U1540",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.BIN",
+      "first_id": "M_02_01_01_0006",
+      "ids": [
+        "M_02_01_01_0006"
+      ],
+      "source_text": "あいつのサーブを私の方にぶっ飛ばして！\nそうしたら私がトスを上げるから、\nあいつに向かってアタックをお願い！",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 107,
+      "code_only": false,
+      "translation": "저 녀석의 서브를 내 쪽으로 날려 줘요!\n그럼 내가 토스를 올려 줄 테니까\n저 녀석을 향해 어택을 부탁해요!"
+    },
+    {
+      "uid": "U1541",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.BIN",
+      "first_id": "M_02_01_01_0008",
+      "ids": [
+        "M_02_01_01_0008"
+      ],
+      "source_text": "なんだ？　次はオマエがやるつもりか？\n俺のサーブの餌食にしてやるぜ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 68,
+      "code_only": false,
+      "translation": "뭐야? 다음은 네가 덤빌 셈이냐?\n내 서브의 먹잇감으로 만들어 주지!"
+    },
+    {
+      "uid": "U1542",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.BIN",
+      "first_id": "M_02_01_01_0009",
+      "ids": [
+        "M_02_01_01_0009"
+      ],
+      "source_text": "爆弾ガニは砂の中から次々に出現する\n時にはジャンプでやり過ごすのも手だ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 72,
+      "code_only": false,
+      "translation": "폭탄 게는 모래 속에서 계속 나타난다.\n때로는 점프로 피해 가는 것도 방법이다!"
+    },
+    {
+      "uid": "U1543",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.BIN",
+      "first_id": "M_02_01_01_0010",
+      "ids": [
+        "M_02_01_01_0010"
+      ],
+      "source_text": "相手のサーブを奥にぶっ飛ばすとトスが\n上がるぞ！　強烈なスパイクを叩きこめ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 76,
+      "code_only": false,
+      "translation": "상대 서브를 안쪽으로 날리면 토스가\n올라간다! 강렬한 스파이크를 꽂아 넣어라!"
+    },
+    {
+      "uid": "U1544",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.BIN",
+      "first_id": "M_02_01_01_0011",
+      "ids": [
+        "M_02_01_01_0011"
+      ],
+      "source_text": "海上を飛びかうモリ攻撃は無理をせずに\n確実に避けながら前進しよう　",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": "바다 위 작살 공격은 무리하지 말고\n확실히 피하면서 전진하자."
+    },
+    {
+      "uid": "U1545",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.BIN",
+      "first_id": "M_02_01_01_0012",
+      "ids": [
+        "M_02_01_01_0012"
+      ],
+      "source_text": "海の家では爆弾ガニへの対処がカギになる\nモタモタしていると竜巻に巻き込まれるぞ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 80,
+      "code_only": false,
+      "translation": "바다의 집에서는 폭탄 게 대처가 핵심이다.\n꾸물거리다간 회오리에 휘말린다!"
+    },
+    {
+      "uid": "U1546",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP02/M_02_01_01.BIN",
+      "first_id": "M_02_01_01_0013",
+      "ids": [
+        "M_02_01_01_0013"
+      ],
+      "source_text": "コンテナに飛び乗り、吊り下がったフックを\n操縦席に向かってぶっ飛ばせ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 70,
+      "code_only": false,
+      "translation": "컨테이너에 올라타 매달린 갈고리를\n조종석을 향해 날려 버려라!"
+    },
+    {
+      "uid": "U1547",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0002",
+      "ids": [
+        "M_03_01_01_0002"
+      ],
+      "source_text": "これで桐島組も、当分おとなしくなるやろう",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 41,
+      "code_only": false,
+      "translation": "이걸로 키리시마 건설도 당분간 조용해질 기라."
+    },
+    {
+      "uid": "U1548",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0004",
+      "ids": [
+        "M_03_01_01_0004"
+      ],
+      "source_text": "やいやい！　黒木氷介！\nテレビで大ウソつくなんて卑怯だぞ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "어이! 쿠로모쿠 효스케!\nTV에서 새빨간 거짓말을 하다니 비겁하다!"
+    },
+    {
+      "uid": "U1549",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0006",
+      "ids": [
+        "M_03_01_01_0006"
+      ],
+      "source_text": "テレビで、ウチの会社の\n悪口を言いふらすなんてヒドイわ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "TV에서 우리 회사\n험담을 퍼뜨리다니 너무해!"
+    },
+    {
+      "uid": "U1550",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0007",
+      "ids": [
+        "M_03_01_01_0007"
+      ],
+      "source_text": "刃渡りミカ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "하와타리 미카"
+    },
+    {
+      "uid": "U1551",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0008",
+      "ids": [
+        "M_03_01_01_0008"
+      ],
+      "source_text": "何でアタイの偽物がいるのさ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": "왜 내 가짜가 있는 거야?"
+    },
+    {
+      "uid": "U1552",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0010",
+      "ids": [
+        "M_03_01_01_0010"
+      ],
+      "source_text": "んっ？　田村んところの倅かいな\n…おい、ミカ　後は任せたで",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "응? 타무라네 꼬마 아이가.\n…어이 미카, 뒤는 맡긴데이."
+    },
+    {
+      "uid": "U1553",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0012",
+      "ids": [
+        "M_03_01_01_0012"
+      ],
+      "source_text": "んっ？　桐島んとこの娘やないかい\n…おい、ミカ　後は任せたで",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "응? 키리시마네 딸내미 아이가.\n…어이 미카, 뒤는 맡긴데이."
+    },
+    {
+      "uid": "U1554",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0014",
+      "ids": [
+        "M_03_01_01_0014"
+      ],
+      "source_text": "んっ？　…おい、どうなってんのや？\n…ミカ　後は任せたで",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "응? …어이, 이게 우째 된 일이고?\n…미카, 뒤는 맡긴데이."
+    },
+    {
+      "uid": "U1555",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0016",
+      "ids": [
+        "M_03_01_01_0016"
+      ],
+      "source_text": "源の字！　アタイが相手をしたげるよ\nついて来られるものなら、ついてきな！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 72,
+      "code_only": false,
+      "translation": "겐! 내가 상대해 줄게.\n따라올 테면 따라와 보라고!"
+    },
+    {
+      "uid": "U1556",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0018",
+      "ids": [
+        "M_03_01_01_0018"
+      ],
+      "source_text": "アタイが相手をしたげるよ\nついて来られるものなら、ついてきな！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": "내가 상대해 줄게.\n따라올 테면 따라와 보라고!"
+    },
+    {
+      "uid": "U1557",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0019",
+      "ids": [
+        "M_03_01_01_0019",
+        "M_03_01_01_0023",
+        "M_03_01_01_0025",
+        "M_03_01_01_0027",
+        "M_03_01_01_0045"
+      ],
+      "source_text": "刃渡ミカ？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "하와타리 미카?"
+    },
+    {
+      "uid": "U1558",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0020",
+      "ids": [
+        "M_03_01_01_0020"
+      ],
+      "source_text": "本物の前に姿を見せるとはいい度胸だね！\nアタイが相手をしたげるよ\nついて来られるものなら、ついてきな！",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 101,
+      "code_only": false,
+      "translation": "진짜 앞에 모습을 드러내다니 배짱 좋네!\n내가 상대해 줄게.\n따라올 테면 따라와 보라고!"
+    },
+    {
+      "uid": "U1559",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0022",
+      "ids": [
+        "M_03_01_01_0022",
+        "M_03_01_01_0024"
+      ],
+      "source_text": "いたたたた…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "아야야야야…"
+    },
+    {
+      "uid": "U1560",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0026",
+      "ids": [
+        "M_03_01_01_0026"
+      ],
+      "source_text": "遅かったじゃないか　源の字",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": "늦었잖아, 겐."
+    },
+    {
+      "uid": "U1561",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0028",
+      "ids": [
+        "M_03_01_01_0028"
+      ],
+      "source_text": "フン　遅かったじゃないか",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": "흥, 늦었잖아."
+    },
+    {
+      "uid": "U1562",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0030",
+      "ids": [
+        "M_03_01_01_0030"
+      ],
+      "source_text": "源さん！？　その女の人は…誰？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": "겐씨!? 그 여자는… 누구야?"
+    },
+    {
+      "uid": "U1563",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0032",
+      "ids": [
+        "M_03_01_01_0032"
+      ],
+      "source_text": "あなたは誰！？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": "당신은 누구야!?"
+    },
+    {
+      "uid": "U1564",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0034",
+      "ids": [
+        "M_03_01_01_0034"
+      ],
+      "source_text": "やっぱりあなたたちがテレビ局を\nめちゃくちゃにしていたのね…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "역시 당신들이 방송국을\n엉망으로 만든 거구나…"
+    },
+    {
+      "uid": "U1565",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0036",
+      "ids": [
+        "M_03_01_01_0036"
+      ],
+      "source_text": "…何でこんな「あの人に愛たい」って\n番組に出ているの？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "…왜 이런 「그 사람을 사랑해」라는\n프로에 나와 있는 거야?"
+    },
+    {
+      "uid": "U1566",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0038",
+      "ids": [
+        "M_03_01_01_0038"
+      ],
+      "source_text": "…あなた、私のマネをして源さんに\n近づいている人ね！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": "…당신, 내 흉내를 내서 겐씨에게\n접근하려는 사람이지!"
+    },
+    {
+      "uid": "U1567",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0040",
+      "ids": [
+        "M_03_01_01_0040"
+      ],
+      "source_text": "…桐島組のために、クロモク組を\n追っ払っていると思ってたのに…！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": "…키리시마 건설을 위해 쿠로모쿠파를\n쫓아내고 있는 줄 알았는데…!"
+    },
+    {
+      "uid": "U1568",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0042",
+      "ids": [
+        "M_03_01_01_0042"
+      ],
+      "source_text": "じゃ、じゃあな　源の字\nアタイは帰らしてもらうよ　",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": "그, 그럼 잘 있어, 겐.\n난 이만 가 볼게."
+    },
+    {
+      "uid": "U1569",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0044",
+      "ids": [
+        "M_03_01_01_0044"
+      ],
+      "source_text": "なんなのさ　これは…\n気味が悪いから、アタイは帰らしてもらうよ　",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": "뭐야 이건…\n기분 나쁘니까 난 이만 가 볼게."
+    },
+    {
+      "uid": "U1570",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0046",
+      "ids": [
+        "M_03_01_01_0046"
+      ],
+      "source_text": "アタイは知らないよ\n後はあんたががんばりな！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 44,
+      "code_only": false,
+      "translation": "난 모른다!\n뒤는 네가 알아서 해 봐!"
+    },
+    {
+      "uid": "U1571",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0047",
+      "ids": [
+        "M_03_01_01_0047"
+      ],
+      "source_text": "ミカはテレビ局のあらゆるものを切り刻ん\nでくるぞ！　距離を保って追いかけよう！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 78,
+      "code_only": false,
+      "translation": "미카는 방송국의 온갖 물건을 베어\n넘긴다! 거리를 유지하며 쫓아가자!"
+    },
+    {
+      "uid": "U1572",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP03/M_03_01_01.BIN",
+      "first_id": "M_03_01_01_0048",
+      "ids": [
+        "M_03_01_01_0048"
+      ],
+      "source_text": "ゲストコメンターの上に、ジャンプをして\n飛び乗ると、ライトに乗りやすくなるぞ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 76,
+      "code_only": false,
+      "translation": "게스트 패널 위로 점프해서\n올라타면 조명에 타기 쉬워진다."
+    },
+    {
+      "uid": "U1573",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP04/M_04_01_01.BIN",
+      "first_id": "M_04_01_01_0001",
+      "ids": [
+        "M_04_01_01_0001",
+        "M_04_01_01_0003",
+        "M_04_01_01_0005"
+      ],
+      "source_text": "ダイナマイト・ダン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "다이나마이트 단"
+    },
+    {
+      "uid": "U1574",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP04/M_04_01_01.BIN",
+      "first_id": "M_04_01_01_0002",
+      "ids": [
+        "M_04_01_01_0002"
+      ],
+      "source_text": "源三、オレのジャマをするなよ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": "겐조, 내 방해하지 마라!"
+    },
+    {
+      "uid": "U1575",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP04/M_04_01_01.BIN",
+      "first_id": "M_04_01_01_0004",
+      "ids": [
+        "M_04_01_01_0004"
+      ],
+      "source_text": "カンナちゃん\nオレのジャマをするなよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 38,
+      "code_only": false,
+      "translation": "칸나 양,\n내 방해하지 마라!"
+    },
+    {
+      "uid": "U1576",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP04/M_04_01_01.BIN",
+      "first_id": "M_04_01_01_0006",
+      "ids": [
+        "M_04_01_01_0006"
+      ],
+      "source_text": "ミカ、オレのジャマをするなよ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": "미카, 내 방해하지 마라!"
+    },
+    {
+      "uid": "U1577",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP04/M_04_01_01.BIN",
+      "first_id": "M_04_01_01_0007",
+      "ids": [
+        "M_04_01_01_0007"
+      ],
+      "source_text": "砲身の上に乗り、最上段の運転席を狙え！\nハシゴ隊員のスプレーには注意が必要だ",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 76,
+      "code_only": false,
+      "translation": "포신 위에 올라타 맨 위 운전석을 노려라!\n사다리 대원의 스프레이에 주의해야 한다."
+    },
+    {
+      "uid": "U1578",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP04/M_04_01_01.BIN",
+      "first_id": "M_04_01_01_0008",
+      "ids": [
+        "M_04_01_01_0008"
+      ],
+      "source_text": "ダンのダイナマイトは打ち返せるぞ\n狙ってみよう",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 46,
+      "code_only": false,
+      "translation": "단의 다이나마이트는 쳐낼 수 있다.\n노려 보자."
+    },
+    {
+      "uid": "U1579",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP05/M_05_01_01.BIN",
+      "first_id": "M_05_01_01_0001",
+      "ids": [
+        "M_05_01_01_0001"
+      ],
+      "source_text": "カニの巨大なハサミを狙ってみよう\n動ける範囲が広くなるぞ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "게의 거대한 집게발을 노려 보자.\n움직일 수 있는 범위가 넓어진다!"
+    },
+    {
+      "uid": "U1580",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP05/M_05_01_01.BIN",
+      "first_id": "M_05_01_01_0002",
+      "ids": [
+        "M_05_01_01_0002"
+      ],
+      "source_text": "ボスが投げる木箱や樽を壊してみよう\n思いがけないアイテムが出るかも？！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 70,
+      "code_only": false,
+      "translation": "보스가 던지는 상자나 통을 부숴 보자.\n뜻밖의 아이템이 나올지도?!"
+    },
+    {
+      "uid": "U1581",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0002",
+      "ids": [
+        "M_06_01_01_0002"
+      ],
+      "source_text": "ここが噂の廃病院か…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": "여기가 소문의 폐병원인가…"
+    },
+    {
+      "uid": "U1582",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0004",
+      "ids": [
+        "M_06_01_01_0004"
+      ],
+      "source_text": "あ！　源さん！　女の子が…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": "앗! 겐씨! 여자아이가…"
+    },
+    {
+      "uid": "U1583",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0006",
+      "ids": [
+        "M_06_01_01_0006"
+      ],
+      "source_text": "ちょっと！　危ないわよ！\n戻ってらっしゃい",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 42,
+      "code_only": false,
+      "translation": "잠깐! 위험해!\n어서 돌아와!"
+    },
+    {
+      "uid": "U1584",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0008",
+      "ids": [
+        "M_06_01_01_0008"
+      ],
+      "source_text": "源さん　あんな小さい子を放っておけないわ\n追いかけましょう",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "겐씨, 저런 어린아이를 내버려 둘 순 없어.\n뒤쫓아가자."
+    },
+    {
+      "uid": "U1585",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0010",
+      "ids": [
+        "M_06_01_01_0010"
+      ],
+      "source_text": "よし！　オバケも女の子もまとめて\n解決してやるぜ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": "좋았어! 유령이고 여자아이고 한꺼번에\n해결해 주마!"
+    },
+    {
+      "uid": "U1586",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0012",
+      "ids": [
+        "M_06_01_01_0012"
+      ],
+      "source_text": "お？　源の字！　女の子が…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": "어? 겐! 여자아이가…"
+    },
+    {
+      "uid": "U1587",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0014",
+      "ids": [
+        "M_06_01_01_0014"
+      ],
+      "source_text": "おい！　危ないぞ！\n戻ってきな！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 32,
+      "code_only": false,
+      "translation": "어이! 위험해!\n돌아오라고!"
+    },
+    {
+      "uid": "U1588",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0016",
+      "ids": [
+        "M_06_01_01_0016"
+      ],
+      "source_text": "あんな小さな子を放っておけないね\nほら！　行くよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": "저런 어린아이를 내버려 둘 순 없지.\n자! 가자고!"
+    },
+    {
+      "uid": "U1589",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0018",
+      "ids": [
+        "M_06_01_01_0018"
+      ],
+      "source_text": "ごほっごほっ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "콜록콜록"
+    },
+    {
+      "uid": "U1590",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0020",
+      "ids": [
+        "M_06_01_01_0020"
+      ],
+      "source_text": "あっ　おめぇは…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": "앗, 너는…"
+    },
+    {
+      "uid": "U1591",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0021",
+      "ids": [
+        "M_06_01_01_0021",
+        "M_06_01_01_0035"
+      ],
+      "source_text": "クロモク組組員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": "쿠로모쿠파 조직원"
+    },
+    {
+      "uid": "U1592",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0022",
+      "ids": [
+        "M_06_01_01_0022"
+      ],
+      "source_text": "ドクタ～",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "닥터~"
+    },
+    {
+      "uid": "U1593",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0024",
+      "ids": [
+        "M_06_01_01_0024"
+      ],
+      "source_text": "役に立たん奴等め…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "쓸모없는 녀석들 같으니…"
+    },
+    {
+      "uid": "U1594",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0026",
+      "ids": [
+        "M_06_01_01_0026"
+      ],
+      "source_text": "するってえと\n幽霊騒ぎも全部お前らの仕業だったんだな",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": "그렇다는 건\n유령 소동도 전부 네놈들 짓이었군!"
+    },
+    {
+      "uid": "U1595",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0028",
+      "ids": [
+        "M_06_01_01_0028"
+      ],
+      "source_text": "うぅ…\nせっかく新しい研究施設が出来たのに…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 44,
+      "code_only": false,
+      "translation": "으으…\n모처럼 새 연구 시설이 생겼는데…"
+    },
+    {
+      "uid": "U1596",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0030",
+      "ids": [
+        "M_06_01_01_0030"
+      ],
+      "source_text": "毎度ながら困ったやつらだぜ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": "매번 못 말리는 녀석들이라니까."
+    },
+    {
+      "uid": "U1597",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0032",
+      "ids": [
+        "M_06_01_01_0032"
+      ],
+      "source_text": "ありがとう…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "고마워요…"
+    },
+    {
+      "uid": "U1598",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0034",
+      "ids": [
+        "M_06_01_01_0034"
+      ],
+      "source_text": "え？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": "어?"
+    },
+    {
+      "uid": "U1599",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0036",
+      "ids": [
+        "M_06_01_01_0036"
+      ],
+      "source_text": "ひえ～っ！\n本物がでた～！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 26,
+      "code_only": false,
+      "translation": "히익!\n진짜가 나타났다~!"
+    },
+    {
+      "uid": "U1600",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0037",
+      "ids": [
+        "M_06_01_01_0037"
+      ],
+      "source_text": "軌道を見極めてヒットアンドアウェイで\n切り抜けろ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": "궤도를 잘 보고 히트 앤드 어웨이로\n돌파하라!"
+    },
+    {
+      "uid": "U1601",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP06/M_06_01_01.BIN",
+      "first_id": "M_06_01_01_0038",
+      "ids": [
+        "M_06_01_01_0038"
+      ],
+      "source_text": "ボスが横の壁に出現したら\n吸い込まれないように注意しろ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "보스가 옆 벽에 나타나면\n빨려 들어가지 않게 주의하라!"
+    },
+    {
+      "uid": "U1602",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.BIN",
+      "first_id": "M_07_01_01_0001",
+      "ids": [
+        "M_07_01_01_0001",
+        "M_07_01_01_0005",
+        "M_07_01_01_0009"
+      ],
+      "source_text": "元四番サード・茂田",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "전 4번 3루수 시게타"
+    },
+    {
+      "uid": "U1603",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.BIN",
+      "first_id": "M_07_01_01_0002",
+      "ids": [
+        "M_07_01_01_0002"
+      ],
+      "source_text": "くそぅ、あんなの野球じゃねえ…！\n源さん…あとは任せたぜ……",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 60,
+      "code_only": false,
+      "translation": "젠장, 저건 야구가 아니야…!\n겐씨… 뒤는 부탁하네……"
+    },
+    {
+      "uid": "U1604",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.BIN",
+      "first_id": "M_07_01_01_0004",
+      "ids": [
+        "M_07_01_01_0004"
+      ],
+      "source_text": "おい、しっかりしろぃ！\nクロモク組め～",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 38,
+      "code_only": false,
+      "translation": "어이, 정신 차려!\n쿠로모쿠파 녀석들~"
+    },
+    {
+      "uid": "U1605",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.BIN",
+      "first_id": "M_07_01_01_0006",
+      "ids": [
+        "M_07_01_01_0006"
+      ],
+      "source_text": "くそぅ、あんなの野球じゃねえ…！\nカンナさん…あとは任せたぜ……",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": "젠장, 저건 야구가 아니야…!\n칸나 씨… 뒤는 부탁하네……"
+    },
+    {
+      "uid": "U1606",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.BIN",
+      "first_id": "M_07_01_01_0008",
+      "ids": [
+        "M_07_01_01_0008"
+      ],
+      "source_text": "反則プレイだなんてひきょうなマネは、\n絶対に許さないんだから！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": "반칙 플레이라니 그런 비겁한 짓은\n절대 용서 못 해!"
+    },
+    {
+      "uid": "U1607",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.BIN",
+      "first_id": "M_07_01_01_0010",
+      "ids": [
+        "M_07_01_01_0010"
+      ],
+      "source_text": "くそぅ、あんなの野球じゃねえ…！\nミカさん…あとは任せたぜ……",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": "젠장, 저건 야구가 아니야…!\n미카 씨… 뒤는 부탁하네……"
+    },
+    {
+      "uid": "U1608",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.BIN",
+      "first_id": "M_07_01_01_0012",
+      "ids": [
+        "M_07_01_01_0012"
+      ],
+      "source_text": "あいつら、ちょっとおイタが過ぎるようね\nアタイがお仕置きしてあげるよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 70,
+      "code_only": false,
+      "translation": "저 녀석들, 장난이 좀 지나치잖아.\n내가 혼내 줄게!"
+    },
+    {
+      "uid": "U1609",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.BIN",
+      "first_id": "M_07_01_01_0013",
+      "ids": [
+        "M_07_01_01_0013"
+      ],
+      "source_text": "捕手・主将　ビッグ弁",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": "포수・주장 빅 벤"
+    },
+    {
+      "uid": "U1610",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.BIN",
+      "first_id": "M_07_01_01_0014",
+      "ids": [
+        "M_07_01_01_0014"
+      ],
+      "source_text": "ホームベースには指一本触れさせん！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": "홈베이스엔 손가락 하나 못 대게 하겠다!"
+    },
+    {
+      "uid": "U1611",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.BIN",
+      "first_id": "M_07_01_01_0015",
+      "ids": [
+        "M_07_01_01_0015"
+      ],
+      "source_text": "無防備な状態を狙って剛速球を打ち返せ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": "무방비 상태를 노려 강속구를 받아쳐라!"
+    },
+    {
+      "uid": "U1612",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP07/M_07_01_01.BIN",
+      "first_id": "M_07_01_01_0016",
+      "ids": [
+        "M_07_01_01_0016"
+      ],
+      "source_text": "弱点を守るパーツを破壊できれば\n勝利がぐっと近づくぞ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "약점을 지키는 파츠를 파괴하면\n승리가 한층 가까워진다!"
+    },
+    {
+      "uid": "U1613",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP08/M_08_01_01.BIN",
+      "first_id": "M_08_01_01_0001",
+      "ids": [
+        "M_08_01_01_0001"
+      ],
+      "source_text": "体当たりを食らう直前が最大のチャンスだ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 41,
+      "code_only": false,
+      "translation": "몸통 박치기를 당하기 직전이 절호의 찬스다!"
+    },
+    {
+      "uid": "U1614",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP08/M_08_01_01.BIN",
+      "first_id": "M_08_01_01_0002",
+      "ids": [
+        "M_08_01_01_0002"
+      ],
+      "source_text": "背ビレに気をとられすぎないように注意！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": "등지느러미에 너무 신경 쓰지 않도록 주의!"
+    },
+    {
+      "uid": "U1615",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0002",
+      "ids": [
+        "M_09_01_01_0002"
+      ],
+      "source_text": "また、出たな！\nＤｒ．パラレル！！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 34,
+      "code_only": false,
+      "translation": "또 나왔냐!\nDr. 패럴렐!!"
+    },
+    {
+      "uid": "U1616",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0004",
+      "ids": [
+        "M_09_01_01_0004"
+      ],
+      "source_text": "ひょひょひょ\nこの演芸場はワシの手でちゃんと\n改造しておいてやったぞい",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 69,
+      "code_only": false,
+      "translation": "효효효.\n이 연예장은 내 손으로 단단히\n개조해 두었다네."
+    },
+    {
+      "uid": "U1617",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0006",
+      "ids": [
+        "M_09_01_01_0006"
+      ],
+      "source_text": "何だとっ！？\nここはオイラが皆をどっと笑わせて\n嫌なことを忘れてもらうんでぃ！",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 77,
+      "code_only": false,
+      "translation": "뭐라고!?\n여긴 내가 모두를 빵 터뜨려서\n안 좋은 일을 잊게 해 줄 곳이라고!"
+    },
+    {
+      "uid": "U1618",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0008",
+      "ids": [
+        "M_09_01_01_0008"
+      ],
+      "source_text": "おまえの笑いなど、この鉄蜜蜘蛛６号で\nおもいっきりスベらせてくれるわ\nひょひょひょ",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 81,
+      "code_only": false,
+      "translation": "네놈의 웃음 따윈 이 철밀거미 6호로\n완전히 썰렁하게 만들어 주지.\n효효효."
+    },
+    {
+      "uid": "U1619",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0009",
+      "ids": [
+        "M_09_01_01_0009",
+        "M_09_01_01_0011",
+        "M_09_01_01_0016",
+        "M_09_01_01_0021",
+        "M_09_01_01_0023",
+        "M_09_01_01_0025",
+        "M_09_01_01_0027",
+        "M_09_01_01_0032",
+        "M_09_01_01_0034",
+        "M_09_01_01_0036",
+        "M_09_01_01_0038",
+        "M_09_01_01_0043",
+        "M_09_01_01_0045",
+        "M_09_01_01_0047",
+        "M_09_01_01_0049",
+        "M_09_01_01_0051"
+      ],
+      "source_text": "てやん亭源三",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "테얀테이 겐조"
+    },
+    {
+      "uid": "U1620",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0010",
+      "ids": [
+        "M_09_01_01_0010"
+      ],
+      "source_text": "オイラの話芸でドッと沸かせるぜぃ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": "내 입담으로 빵빵 터뜨려 주마!"
+    },
+    {
+      "uid": "U1621",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0012",
+      "ids": [
+        "M_09_01_01_0012"
+      ],
+      "source_text": "どうも、「てやん亭源三」でございます\nここで小噺をひとつ…",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "안녕하십니까, 「테얀테이 겐조」입니다.\n여기서 짧은 만담 하나 들려 드리죠…"
+    },
+    {
+      "uid": "U1622",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0013",
+      "ids": [
+        "M_09_01_01_0013"
+      ],
+      "source_text": "となりの空き地に…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "옆 공터에…"
+    },
+    {
+      "uid": "U1623",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0014",
+      "ids": [
+        "M_09_01_01_0014"
+      ],
+      "source_text": "和尚が二人で…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": "스님 두 분이서…"
+    },
+    {
+      "uid": "U1624",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0015",
+      "ids": [
+        "M_09_01_01_0015"
+      ],
+      "source_text": "えっ、何だって！？　魚が…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": "어, 뭐라고요!? 물고기가…"
+    },
+    {
+      "uid": "U1625",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/USRDIR/MAP/MAP09/M_09_01_01.BIN",
+      "first_id": "M_09_01_01_0017",
+      "ids": [
+        "M_09_01_01_0017"
+      ],
+      "source_text": "となりの空き地に囲いができたねぇ…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": "옆 공터에 울타리가 생겼더군요…"
+    }
+  ]
+}

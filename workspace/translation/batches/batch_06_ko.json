@@ -1,0 +1,1889 @@
+{
+  "batch_id": "batch_06",
+  "count": 125,
+  "items": [
+    {
+      "uid": "U0626",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0901",
+      "ids": [
+        "BOOT_SJIS_0901"
+      ],
+      "source_text": "マスコット",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "마스코트"
+    },
+    {
+      "uid": "U0627",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0902",
+      "ids": [
+        "BOOT_SJIS_0902",
+        "BOOT_SJIS_0903"
+      ],
+      "source_text": "風船作業員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "풍선 작업원"
+    },
+    {
+      "uid": "U0628",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0904",
+      "ids": [
+        "BOOT_SJIS_0904",
+        "BOOT_SJIS_0912",
+        "BOOT_SJIS_0913"
+      ],
+      "source_text": "高校生",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "고등학생"
+    },
+    {
+      "uid": "U0629",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0906",
+      "ids": [
+        "BOOT_SJIS_0906",
+        "BOOT_SJIS_0907",
+        "BOOT_SJIS_0908",
+        "BOOT_SJIS_0909",
+        "BOOT_SJIS_0910"
+      ],
+      "source_text": "着ぐるみ男",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "인형탈 남자"
+    },
+    {
+      "uid": "U0630",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0911",
+      "ids": [
+        "BOOT_SJIS_0911"
+      ],
+      "source_text": "レスラー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "레슬러"
+    },
+    {
+      "uid": "U0631",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0914",
+      "ids": [
+        "BOOT_SJIS_0914"
+      ],
+      "source_text": "マネージャー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "매니저"
+    },
+    {
+      "uid": "U0632",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0915",
+      "ids": [
+        "BOOT_SJIS_0915"
+      ],
+      "source_text": "タレント",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "연예인"
+    },
+    {
+      "uid": "U0633",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0916",
+      "ids": [
+        "BOOT_SJIS_0916"
+      ],
+      "source_text": "縛られた男",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "묶인 남자"
+    },
+    {
+      "uid": "U0634",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0917",
+      "ids": [
+        "BOOT_SJIS_0917"
+      ],
+      "source_text": "幼なじみ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "소꿉친구"
+    },
+    {
+      "uid": "U0635",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0918",
+      "ids": [
+        "BOOT_SJIS_0918"
+      ],
+      "source_text": "下っ端",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "조무래기"
+    },
+    {
+      "uid": "U0636",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0919",
+      "ids": [
+        "BOOT_SJIS_0919"
+      ],
+      "source_text": "プレハブの鬼",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "가건물의 귀신"
+    },
+    {
+      "uid": "U0637",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0920",
+      "ids": [
+        "BOOT_SJIS_0920"
+      ],
+      "source_text": "若者",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": "청년"
+    },
+    {
+      "uid": "U0638",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0921",
+      "ids": [
+        "BOOT_SJIS_0921"
+      ],
+      "source_text": "サメ飼育員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "상어 사육사"
+    },
+    {
+      "uid": "U0639",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0922",
+      "ids": [
+        "BOOT_SJIS_0922"
+      ],
+      "source_text": "宇宙飛行士",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "우주비행사"
+    },
+    {
+      "uid": "U0640",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0923",
+      "ids": [
+        "BOOT_SJIS_0923"
+      ],
+      "source_text": "ホラー映画好きの彼女。\n近所でも評判の心霊スポット\n「小和井病院」に行かないかって\n誘ったら一発でＯＫだった。\nでもまさか本物のお化けが出るとは…。",
+      "tokens": [],
+      "newline_count": 4,
+      "min_slot_bytes": 145,
+      "code_only": false,
+      "translation": "공포 영화를 좋아하는 여자친구.\n동네에서 소문난 심령 스폿인\n「코와이 병원」에 가자고 했더니\n단번에 OK 하더군.\n설마 진짜 귀신이 나올 줄이야…."
+    },
+    {
+      "uid": "U0641",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0924",
+      "ids": [
+        "BOOT_SJIS_0924"
+      ],
+      "source_text": "彼女も本物はさすがに怖かったみたい。\n彼女に抱きつかれてうれしいのが半分\nお化けが怖いのが半分で\nどうしていいかわからなかったよ。",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 128,
+      "code_only": false,
+      "translation": "여자친구도 진짜는 무서웠던 모양이야.\n여자친구가 안겨서 기쁜 게 절반,\n귀신이 무서운 게 절반이라\n어쩔 줄을 모르겠더라고."
+    },
+    {
+      "uid": "U0642",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0925",
+      "ids": [
+        "BOOT_SJIS_0925"
+      ],
+      "source_text": "でも$jに\n恐怖をぶっとばしてもらったボクは\n震える彼女に手を差し出したんだ。\n彼女は目をぎゅっとつぶって\n夢中でしがみついてきてくれたよ。\nあの時の彼女、かわいかったなあ。\nそんなおいしい…いや甘い思い出も\n$jのおかげさ。\n本当にありがとう。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 235,
+      "code_only": false,
+      "translation": "하지만 $j 덕분에\n공포심을 날려 버린 나는\n떨고 있는 그녀에게 손을 내밀었어.\n그녀는 눈을 질끈 감고\n정신없이 내게 매달리더군.\n그때 여자친구, 정말 귀여웠는데.\n그런 꿀 같은… 아니 달콤한 추억도\n다 $j 덕분이야.\n정말 고마워."
+    },
+    {
+      "uid": "U0643",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0926",
+      "ids": [
+        "BOOT_SJIS_0926"
+      ],
+      "source_text": "そんな時$jに\n下心をぶっとばされたボクは\nもう怖さで頭が一杯になって\n部屋のすみで震えるだけだった。\n当然、彼女はそんなボクを見て\nあきれてしまったよ。トホホ…。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 158,
+      "code_only": false,
+      "translation": "그때 $j에게\n흑심을 날려 버림당한 나는\n머릿속이 온통 무서움으로 가득 차\n방 구석에서 벌벌 떨기만 했어.\n당연히 여자친구는 그런 나를 보고\n질려 버렸지 뭐야. 아이고…."
+    },
+    {
+      "uid": "U0644",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0927",
+      "ids": [
+        "BOOT_SJIS_0927"
+      ],
+      "source_text": "でもおかげでボクは決心したよ。\n次同じようなことがあった時\nその時は彼女を守るんだって。\n決して恐怖に負けたりしないって。\n\n今度のことは自分を見つめなおすための\nいいきっかけになったよ。\n本当にありがとう。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 202,
+      "code_only": false,
+      "translation": "하지만 덕분에 결심했어.\n다음에 또 이런 일이 생기면\n그때는 꼭 여자친구를 지키겠다고.\n절대 공포에 지지 않겠다고 말이야.\n\n이번 일은 나를 되돌아보는\n좋은 계기가 됐어.\n정말 고마워."
+    },
+    {
+      "uid": "U0645",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0928",
+      "ids": [
+        "BOOT_SJIS_0928"
+      ],
+      "source_text": "ずっと一家全員で住める家が欲しいと\n思っていました。\nそうすればバラバラになった家族も\n呼び戻すことができるって。\n大工の源さんが私の想像の中の家を\nぶっとばして建ててくれたおかげで\nその夢が現実となったんです。\nこんなにうれしいことはありません。\n本当にありがとうございます。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 271,
+      "code_only": false,
+      "translation": "줄곧 온 가족이 함께 살 집이\n있었으면 하고 바랐습니다.\n그러면 뿔뿔이 흩어진 가족도\n다시 불러 모을 수 있을 테니까요.\n목수 겐씨가 제 상상 속의 집을\n날려 지어 주신 덕분에\n그 꿈이 현실이 되었습니다.\n이보다 더 기쁠 수는 없어요.\n정말 감사드립니다."
+    },
+    {
+      "uid": "U0646",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0929",
+      "ids": [
+        "BOOT_SJIS_0929"
+      ],
+      "source_text": "こないだはどうも。\n「家が欲しい」というささやかな夢を\nむざんにも打ち砕かれた男ですよ。\nそう、あんたにね…。\nいつか立派な家を建てて\n今はバラバラになっている家族も\n呼び戻して暮らすのが夢だったのに\nその夢をあんたは打ち砕いた…。\nこの礼はいつかさせてもらうぜ…。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 259,
+      "code_only": false,
+      "translation": "저번엔 고마웠소.\n「집을 갖고 싶다」는 소박한 꿈을\n무참히 짓밟힌 남자요.\n그래, 바로 당신한테 말이오….\n언젠가 번듯한 집을 지어\n지금은 뿔뿔이 흩어진 가족을\n불러 모아 사는 게 꿈이었는데\n그 꿈을 당신이 산산조각 냈지….\n이 은혜는 언젠가 꼭 갚아 주겠소…."
+    },
+    {
+      "uid": "U0647",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0930",
+      "ids": [
+        "BOOT_SJIS_0930"
+      ],
+      "source_text": "居心地が良かったこの病院も\n最近やたらと騒がしい。\nかと思ったら今度はお化けまで！\nこんなところに住んでられねぇ！\n\n$jが来るまでは\nそう思ってふるえてるだけだった。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 161,
+      "code_only": false,
+      "translation": "살기 좋았던 이 병원도\n요즘 들어 유난히 시끄럽군.\n싶더니 이번엔 귀신까지!\n이런 데선 못 살겠어!\n\n$j하고 만나기 전까지는\n그렇게 생각하며 떨기만 했지."
+    },
+    {
+      "uid": "U0648",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0931",
+      "ids": [
+        "BOOT_SJIS_0931"
+      ],
+      "source_text": "だけど$jに\nそんないじけた心をぶっとばされた時\n気づいたんだ。\n戦わなければ何も守れないって。\n俺は空き缶を手に立ち向かったよ…。\n\nそれからどうしたって？\n今でも俺はあの病院に住んでるよ。\n近くに来る時は歓迎するぜ。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 211,
+      "code_only": false,
+      "translation": "하지만 $j에게\n그렇게 쪼그라든 마음을 날려 버림받고\n깨달았지.\n싸우지 않으면 아무것도 못 지킨다고.\n난 빈 깡통을 들고 맞서 싸웠어….\n\n그 뒤로 어떻게 됐냐고?\n지금도 난 그 병원에 살고 있어.\n근처에 들르면 언제든 환영이야."
+    },
+    {
+      "uid": "U0649",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0932",
+      "ids": [
+        "BOOT_SJIS_0932"
+      ],
+      "source_text": "相棒と２人、各地をさまよって\nやっと手に入れた安息の地。\nだがそれも「奴ら」が来たことで\nいとも簡単に奪われてしまった。\n奪われるのは慣れてるにしても\nお化けの相手は慣れちゃいない。\n情けないことに震えるだけだったよ。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 213,
+      "code_only": false,
+      "translation": "파트너와 둘이 전국을 떠돌다\n겨우 손에 넣은 안식처.\n하지만 그것도 「녀석들」이 나타나며\n너무나 쉽게 빼앗겨 버렸지.\n빼앗기는 건 익숙하다지만\n귀신 상대하는 건 익숙지 않거든.\n한심하게도 떨기만 할 뿐이었어."
+    },
+    {
+      "uid": "U0650",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0933",
+      "ids": [
+        "BOOT_SJIS_0933"
+      ],
+      "source_text": "けど$jが来てくれて\n俺の恐怖をぶっとばしてくれて…。\nおかげで俺は震えるだけの自分から\nおさらばすることができた。\n今では自信たっぷりに\nあの病院で寝起きしてるぜ！\n本当にありがとな。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 179,
+      "code_only": false,
+      "translation": "그런데 $j 덕분에\n내 공포심을 날려 버릴 수 있었고….\n덕분에 떨기만 하던 나 자신과\n작별할 수 있었지.\n지금은 자신만만하게\n그 병원에서 먹고 자고 있어!\n정말 고맙군."
+    },
+    {
+      "uid": "U0651",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0934",
+      "ids": [
+        "BOOT_SJIS_0934"
+      ],
+      "source_text": "くそーっ！　病院で暴れてたら！\n人がいないのをいいことに\nデート場所にしてる奴らがいて！\n目の前でイチャイチャし始めやがった！\nその雰囲気を$jに\nぶっとばしてこられたせいで\nますます腹が立ってきた！\nこうなりゃ余計に暴れてやるぜ！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 224,
+      "code_only": false,
+      "translation": "제기랄! 병원에서 날뛰고 있었더니!\n사람이 없다는 걸 기회 삼아\n데이트 장소로 쓰는 녀석들이 있어서!\n눈앞에서 꽁냥대기 시작하잖아!\n그 분위기를 $j에게\n날려 맞은 탓에\n더더욱 열이 뻗쳤다고!\n이판사판, 더 크게 날뛰어 주겠어!"
+    },
+    {
+      "uid": "U0652",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0935",
+      "ids": [
+        "BOOT_SJIS_0935"
+      ],
+      "source_text": "怖いのをやっと我慢して\n廃病院に隠れてたら…。\n同じく中に入ったはいいものの\n怖くて震えてる人が来たんだよ…。\nその雰囲気を$jに\nぶっとばしてこられたせいで\nますます怖くなってしまって…。\nもう仕事どころじゃないよ…。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 212,
+      "code_only": false,
+      "translation": "무서운 걸 겨우 참으며\n폐병원에 숨어 있었더니….\n똑같이 안에 들어오긴 했는데\n무서워서 떨고 있는 사람이 왔거든….\n그 분위기를 $j에게\n날려 맞은 탓에\n더더욱 무서워져 버려서….\n이제 일이고 뭐고 못 하겠어…."
+    },
+    {
+      "uid": "U0653",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0936",
+      "ids": [
+        "BOOT_SJIS_0936"
+      ],
+      "source_text": "私の名は日高俊之。\nクロモク組が勝戸橋野球場で暴れた時に\nその試合の球審をしていた者だ。\nクロモク組のプレーはひどかった。\nバットを完全に武器だと思っていた。\n野球とラグビーの区別がつかないような\nそんなラフプレーの連続だった。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 223,
+      "code_only": false,
+      "translation": "내 이름은 히다카 토시유키.\n쿠로모쿠파가 카치도바시 야구장에서\n날뛰었을 때 주심을 맡았던 사람이다.\n쿠로모쿠파의 플레이는 끔찍했다.\n배트를 완전히 무기로 여기고 있었지.\n야구와 럭비도 구분 못 하는 듯한\n거친 반칙 플레이의 연속이었다."
+    },
+    {
+      "uid": "U0654",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0937",
+      "ids": [
+        "BOOT_SJIS_0937"
+      ],
+      "source_text": "しかし、奴らのラフプレーの対象が\nいつ自分に向くのかと恐怖するあまり\n球審として公平なジャッジを下すことが\nできなかったのだ。\nまさに球審としてアウトだったよ。",
+      "tokens": [],
+      "newline_count": 4,
+      "min_slot_bytes": 157,
+      "code_only": false,
+      "translation": "하지만 녀석들의 거친 플레이가\n언제 나를 향할지 두려웠던 나머지\n주심으로서 공정한 판정을 내리지\n못하고 말았다.\n그야말로 주심으로서 아웃이었지."
+    },
+    {
+      "uid": "U0655",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0938",
+      "ids": [
+        "BOOT_SJIS_0938"
+      ],
+      "source_text": "だが「$j」が\n私の弱気をぶっとばしたおかげで\n現場の監督であれ、野球の監督であれ\n悪質な反則には『アウト！』の一声で\n立ち向かうことができたんだ。\nこれからも心のストライクゾーンは\nいつも正確にジャッジしようと思う。\nそういう意味で今回は助けられた。\n本当に深く感謝しているよ。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 271,
+      "code_only": false,
+      "translation": "허나 「$j」 덕분에\n나의 약한 마음을 날려 버릴 수 있어\n현장 감독이든 야구 감독이든\n악질 반칙에는 『아웃!』 한마디로\n당당히 맞설 수 있었다네.\n앞으로도 마음의 스트라이크 존은\n늘 정확히 판정할 생각일세.\n그런 의미에서 큰 도움을 받았어.\n진심으로 깊이 감사하네."
+    },
+    {
+      "uid": "U0656",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0939",
+      "ids": [
+        "BOOT_SJIS_0939"
+      ],
+      "source_text": "俺はクロモク組に入る前までは\nバリバリの高校球児だったんだ。\nそんな俺が仕事とはいえど\nマスコットのふりをして暴れて\n球審にバットを向けるなんて…。\nだから『$j』に\n球審の恐怖を伝えられた時\n俺は動けなくなってしまったんだ。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 218,
+      "code_only": false,
+      "translation": "난 쿠로모쿠파에 들어오기 전까진\n잘나가는 고교 야구 선수였어.\n그런 내가 아무리 일이라지만\n마스코트인 척하며 난동을 부리고\n주심에게 배트를 겨누다니….\n그래서 『$j』에게\n주심의 공포심을 전해 받았을 때\n그 자리에서 얼어붙고 말았지."
+    },
+    {
+      "uid": "U0657",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0940",
+      "ids": [
+        "BOOT_SJIS_0940"
+      ],
+      "source_text": "球審の叫んだ「アウト！」にも\nそのまま従って帰ってしまって…。\n後で社長にはひどく怒られたよ。\nでもこれで良かったのかもしれない。\n俺にとっては今でもやっぱり\nグラウンドは汚せない存在なんだ。\n\n『$j』\nあの時の俺を止めてくれてありがとう。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 233,
+      "code_only": false,
+      "translation": "주심이 외친 「아웃!」에도\n그대로 따르고 돌아가 버려서….\n나중에 사장님께 엄청 혼났어.\n하지만 이편이 잘된 건지도 몰라.\n나에겐 지금도 역시\n그라운드는 더럽힐 수 없는 곳이거든.\n\n『$j』\n그때의 나를 멈춰 줘서 고마워."
+    },
+    {
+      "uid": "U0658",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0941",
+      "ids": [
+        "BOOT_SJIS_0941"
+      ],
+      "source_text": "イナセダーネ遊園地に勤めて二十年。\n毎日ただ風船をふくらませる日々に\n俺は正直、飽きてたんだ。\n最新の乗り物を動かしたり\nマスコットとして写真を撮られたり\nそんな仕事がしたいって思ってた。\n俺だって人気者になりたいって。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 215,
+      "code_only": false,
+      "translation": "이나세다네 유원지에서 일한 지 20년.\n매일 풍선만 불어 대는 나날에\n솔직히 좀 질려 있었거든.\n최신 놀이기구를 운전하거나\n마스코트로 사진도 찍히고\n그런 일을 하고 싶다고 생각했어.\n나도 인기인이 되고 싶다고 말이야."
+    },
+    {
+      "uid": "U0659",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0942",
+      "ids": [
+        "BOOT_SJIS_0942"
+      ],
+      "source_text": "でもあの日、気づいたんだ。\n俺は風船をふくらませてるだけじゃなく\nみんなの夢をふくらませてるってね。\nこれからも遊園地に来た子ども達へ\nふくらんだ夢、届けるよ。\n$jよ。\nしなびた風船みたいだった俺の心を\nかち割ってくれてありがとう！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 226,
+      "code_only": false,
+      "translation": "하지만 그날 깨달았어.\n난 그냥 풍선만 부는 게 아니라\n모두의 꿈을 부풀리고 있다는 걸.\n앞으로도 유원지에 온 아이들에게\n부푼 꿈을 전해 줄 거야.\n$j!\n바람 빠진 풍선 같던 내 마음을\n확 터뜨려 줘서 고마워!"
+    },
+    {
+      "uid": "U0660",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0943",
+      "ids": [
+        "BOOT_SJIS_0943"
+      ],
+      "source_text": "そんな気持ちで仕事をしていたところ\n残っていた最後のやる気まで\nぶっとばされてしまって。\nつい仕事中にうとうとしちゃったよ。\n日差しの中のうたた寝なんて最高だね。\n心地よい睡眠をありがとう！",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 186,
+      "code_only": false,
+      "translation": "그런 마음으로 일하고 있었는데\n남아 있던 마지막 의욕마저\n날아가 버리고 말았지 뭐야.\n그만 근무 중에 꾸벅꾸벅 졸았어.\n햇볕 아래 낮잠이란 정말 최고더군.\n기분 좋은 단잠을 선물해 줘서 고마워!"
+    },
+    {
+      "uid": "U0661",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0944",
+      "ids": [
+        "BOOT_SJIS_0944"
+      ],
+      "source_text": "いやー、助けられたな。\n$jにはさ。\nクラスメートの美穂を誘って\n遊園地まで来たのはいいけど。\n来た瞬間、テンション上がっちゃって。\n１人で盛り上がりすぎたせいで\n美穂もちょっと引いてたぐらいだった。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 193,
+      "code_only": false,
+      "translation": "이야, 정말 살았어.\n$j 덕분에 말이야.\n같은 반 미호를 불러내서\n유원지까지 온 건 좋았는데.\n도착하자마자 텐션이 폭발해 버려서.\n혼자 너무 들뜬 바람에\n미호도 좀 질린 눈치였거든."
+    },
+    {
+      "uid": "U0662",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0945",
+      "ids": [
+        "BOOT_SJIS_0945"
+      ],
+      "source_text": "そこを$jが\n興奮しすぎた俺をぶっとばしてくれて\nいつものクールな俺に戻ったよ。\nマジメに将来の夢なんて語ったら\n美穂も感動したみたいで\n自分から抱き着いてきてくれて。\n最高の遊園地デートだった！\n全部$jのおかげさ。\n本当にサンキューな！",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 229,
+      "code_only": false,
+      "translation": "그때 $j 덕분에\n너무 흥분한 내가 정신을 차리고\n평소의 쿨한 나로 돌아왔어.\n진지하게 장래의 꿈을 이야기하니\n미호도 감동한 모양인지\n먼저 내 품에 안겨 오더라고.\n최고의 유원지 데이트였어!\n전부 $j 덕분이야.\n정말 고맙다고!"
+    },
+    {
+      "uid": "U0663",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0946",
+      "ids": [
+        "BOOT_SJIS_0946"
+      ],
+      "source_text": "『初デートにはイナセダーネ遊園地。\n見つめ合えば思いが伝わる大観覧車』\n\nそんな雑誌のキャッチフレーズから\nボクと加奈の初デートは始まりました。\n（あ、加奈はボクの幼なじみです）\n\nでもそんな気心の知れたボク達だけに\n改まってデートなんて恥ずかしくて。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 245,
+      "code_only": false,
+      "translation": "『첫 데이트엔 이나세다네 유원지.\n눈을 맞추면 마음이 전해지는 대관람차』\n\n그런 잡지의 홍보 문구에서\n저와 카나의 첫 데이트가 시작됐어요.\n(아, 카나는 제 소꿉친구예요)\n\n하지만 너무 잘 아는 사이다 보니\n새삼 데이트하려니 부끄러워서요."
+    },
+    {
+      "uid": "U0664",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0947",
+      "ids": [
+        "BOOT_SJIS_0947"
+      ],
+      "source_text": "観覧車に乗ったはいいものの\nボクと加奈、２人ともまるで…。\n相手がそこにいないかのように\n景色ばかり見つめていました。\n\nまさにそんな時でした。\nボク達のシャイな感性を\n$jによって\nぶっとばされたのは。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 195,
+      "code_only": false,
+      "translation": "관람차에 타긴 탔는데\n저도 카나도 둘 다 마치….\n상대가 거기 없는 것처럼\n바깥 풍경만 바라보고 있었죠.\n\n바로 그때였습니다.\n저희의 수줍은 감성이\n$j의 손에 의해\n시원하게 날아간 건."
+    },
+    {
+      "uid": "U0665",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0948",
+      "ids": [
+        "BOOT_SJIS_0948"
+      ],
+      "source_text": "突然の物音にびっくりして\nお互いを見つめ合ったボク達。\nその時、わかったんです。\n『見つめ合えば思いが伝わる大観覧車』\nあの言葉は本当だって…。\n$j…。\n本当にありがとう…。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 169,
+      "code_only": false,
+      "translation": "갑작스러운 소리에 깜짝 놀라\n서로 눈을 마주친 우리 둘.\n그때 알았어요.\n『눈을 맞추면 마음이 전해지는 대관람차』\n그 말이 진짜였다는 걸….\n$j….\n정말 고마워요…."
+    },
+    {
+      "uid": "U0666",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0949",
+      "ids": [
+        "BOOT_SJIS_0949"
+      ],
+      "source_text": "仕事で遊園地を荒らすことになった俺。\n遊園地に行くのは高校以来久しぶりで\nあの頃は若かったな…なんて\n昔を思い出しながら荒らしてたんだ。\n\nそんな時『$j』に\nあの頃のような若い情熱をぶっとばされ\n気づけば体中が熱くなっていたんだ。\nいわゆる大興奮って奴さ。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 249,
+      "code_only": false,
+      "translation": "일 때문에 유원지를 쑥대밭으로 만들던 나.\n유원지는 고교 시절 이후로 오랜만이라\n그땐 젊었지… 하면서\n옛날을 떠올리며 난동을 부렸어.\n\n그때 『$j』에게\n그 시절 같은 젊은 열정을 맞고 나니\n어느새 온몸이 뜨거워지더군.\n이른바 대흥분 상태란 거지."
+    },
+    {
+      "uid": "U0667",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0950",
+      "ids": [
+        "BOOT_SJIS_0950"
+      ],
+      "source_text": "興奮して仕事どころじゃなかったが\nあの頃の気持ちを一瞬でも取り戻せて\nうれしかったぜ。\nしかも悪い血を出しきったのか\nその後にあった会社の健康診断では\n血流がサラサラになっていたんだ。\nこれもみんなあんたのおかげだ。\n敵ながら感謝するぜ！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 232,
+      "code_only": false,
+      "translation": "흥분해서 일은 뒷전이 됐지만\n그때의 기분을 잠깐이나마 되찾아\n기뻤어.\n게다가 나쁜 피를 다 빼냈는지\n그 뒤에 받은 회사 건강검진에선\n혈액 순환이 맑아졌다고 하더군.\n이것도 다 당신 덕분이야.\n적이지만 고맙다고!"
+    },
+    {
+      "uid": "U0668",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0951",
+      "ids": [
+        "BOOT_SJIS_0951"
+      ],
+      "source_text": "忘れていた甘酸っぱい気持ち。\nまるで青いリンゴをかじったみたい。\nこんな気持ちをぶつけられたら\nもうどうしていいかわからない。\n遊園地を荒らすどころの話じゃないよ。\n今はこの甘酸っぱさにひたっていたい。\nああ、うれし恥ずかしい～！",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 225,
+      "code_only": false,
+      "translation": "잊고 있던 새콤달콤한 기분.\n마치 풋사과를 한 입 베어 문 것 같아.\n이런 기분을 정통으로 맞고 나니\n이제 어쩔 줄을 모르겠어.\n유원지를 난장판으로 만들 때가 아니야.\n지금은 이 풋풋함에 젖어 있고 싶어.\n아아, 기쁘고도 부끄러워~!"
+    },
+    {
+      "uid": "U0669",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0952",
+      "ids": [
+        "BOOT_SJIS_0952"
+      ],
+      "source_text": "やはり俺はもう若くないようだ。\nせっかく思い出したあの頃の気持ちも\n一瞬で冷めてしまった。\nしかしそれでいい。\nそれが大人になったということだ。\n悔やむことなど何もない。\n俺は仕事に生きると決めたんだ！\n$jよ！\n現実を思い出させてくれてありがとよ！",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 241,
+      "code_only": false,
+      "translation": "역시 난 이제 젊지 않은 모양이야.\n모처럼 떠올린 그 시절의 기분도\n순식간에 식어 버렸거든.\n하지만 그걸로 됐어.\n그게 바로 어른이 됐다는 거니까.\n후회할 건 아무것도 없어.\n난 일에 모든 걸 바치기로 정했어!\n$j!\n현실을 일깨워 줘서 고맙군!"
+    },
+    {
+      "uid": "U0670",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0953",
+      "ids": [
+        "BOOT_SJIS_0953"
+      ],
+      "source_text": "船に乗って遊園地を荒らしてる時\n$jに\n恥ずかしい気持ちをぶつけられたせいか\n初恋の子とボートに乗った日のことを\n思い出して、何だか恥ずかしくなった。\nあの子、今は何してるんだろう。\n久しぶりに手紙でも出そうと思って\nついでにこの手紙を送るよ。\n思い出すきっかけをありがとう。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 267,
+      "code_only": false,
+      "translation": "배를 타고 유원지를 난장판 만들 때\n$j에게\n부끄러운 기분을 맞은 탓인지\n첫사랑과 보트를 탔던 날이\n떠올라서 왠지 쑥스러워졌어.\n그 아이, 지금은 뭐 하고 있을까.\n오랜만에 편지라도 써 볼까 하다가\n김에 이 편지도 보내.\n추억을 떠올릴 계기를 줘서 고마워."
+    },
+    {
+      "uid": "U0671",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0954",
+      "ids": [
+        "BOOT_SJIS_0954"
+      ],
+      "source_text": "考えてみれば初恋のあの子だって\nあれから何十年もたってるんだ。\nとっくに結婚して子どももいるだろう。\n手紙なんて今さら迷惑だよな。\n$jよ\n甘い考えをぶっとばしてくれて\nありがとうよ。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 177,
+      "code_only": false,
+      "translation": "생각해 보니 첫사랑 그 아이도\n그때로부터 수십 년이 지났지.\n벌써 결혼해서 아이도 있을 거야.\n이제 와서 편지라니 민폐겠지.\n$j,\n안일한 생각을 날려 줘서\n고맙군."
+    },
+    {
+      "uid": "U0672",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0955",
+      "ids": [
+        "BOOT_SJIS_0955"
+      ],
+      "source_text": "「プロレスラーになりたい！」と\n故郷を飛び出して十年。\n覆面レスラー「トンマスク」が\n今の俺の名前っス。\n…覆面レスラーは大体悪役なんス。\nだから相手にひどい反則をしたり\nときには見てるお客さんにまで\n鉄パイプでなぐりかかったりするんス。\n気の弱い俺には辛い仕事っス…。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 263,
+      "code_only": false,
+      "translation": "「프로레슬러가 되고 싶어!」라며\n고향을 뛰쳐나온 지 10년.\n복면 레슬러 「톤마스크」가\n지금 제 이름임다.\n…복면 레슬러는 대개 악역임다.\n그래서 상대에게 심한 반칙을 쓰거나\n가끔은 구경하는 관객한테까지\n쇠파이프를 휘두르곤 함다.\n소심한 제겐 힘든 일임다…."
+    },
+    {
+      "uid": "U0673",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0956",
+      "ids": [
+        "BOOT_SJIS_0956"
+      ],
+      "source_text": "でも、その悩みをぶっとばされて\nがむしゃらに砂浜を走っていった時。\n観客の泣き叫ぶ声こそが俺にとって\n最高のＢＧＭだって思い出したんス。\nだからもう迷わないっス。\n早速、次の試合で使う毒霧スプレーを\n買って来たっス！\n試合、よければ見に来てくれっス！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 244,
+      "code_only": false,
+      "translation": "하지만 그 고민을 날려 버림받고\n무작정 모래사장을 달렸을 때.\n관객의 비명 소리야말로 제게\n최고의 BGM이란 걸 떠올렸슴다.\n그래서 이제 망설이지 않슴다.\n당장 다음 시합에 쓸 독안개 스프레이를\n사 왔슴다!\n시합, 괜찮으면 보러 와 주십쇼!"
+    },
+    {
+      "uid": "U0674",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0957",
+      "ids": [
+        "BOOT_SJIS_0957"
+      ],
+      "source_text": "友だちみんなで遊びに来た海。\nみんなが好き勝手に泳いでるすきに\nずっと前から好きだったあの子を\nこっそりと呼び出したんだ。\n「一緒にあの橋まで行かないか」って。\nでもまさか橋にあんな船がいるなんて！\nこれじゃボクが彼女を\n船までおびきよせたみたいだ…！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 246,
+      "code_only": false,
+      "translation": "친구들과 다 같이 놀러 온 바다.\n다들 제멋대로 헤엄치는 틈을 타\n예전부터 좋아했던 그 애를\n슬쩍 불러냈어.\n「같이 저 다리까지 갈래?」 하고.\n근데 설마 다리에 그런 배가 있을 줄이야!\n이래선 내가 그 애를\n배까지 유인한 꼴이잖아…!"
+    },
+    {
+      "uid": "U0675",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0958",
+      "ids": [
+        "BOOT_SJIS_0958"
+      ],
+      "source_text": "でも２人で震えているところを\n$jが来て\n恐怖をぶっとばしてくれたおかげで\nボクも一緒に戦うことができたよ。\n告白のチャンスは流れてしまったけど\nあの時の勇気を思い出せば絶対に\nうまく気持ちを伝えられるはずさ。\n本当にありがとう。\nあの船と違って、この恋は沈まないよ。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 259,
+      "code_only": false,
+      "translation": "하지만 둘이서 벌벌 떨고 있을 때\n$j 덕분에\n공포심을 날려 버릴 수 있어서\n나도 함께 싸울 수 있었어.\n고백할 기회는 놓쳐 버렸지만\n그때의 용기를 떠올리면 분명\n마음을 잘 전할 수 있을 거야.\n정말 고마워.\n그 배와 달리 이 사랑은 가라앉지 않아."
+    },
+    {
+      "uid": "U0676",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0959",
+      "ids": [
+        "BOOT_SJIS_0959"
+      ],
+      "source_text": "友だちみんなで遊びに来た海。\n浜辺で日焼け止めをぬってたら\n賢ちゃんが声をかけてきたの。\n「一緒に橋まで行かないか」って。\nすぐに「これは何かある！」って\n気づいて、ドキドキしちゃった。\n\n…でも橋に着いたらいきなり\n変な船に襲われてしまって…。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 239,
+      "code_only": false,
+      "translation": "친구들이랑 다 같이 놀러 온 바다.\n해변에서 선크림을 바르고 있는데\n켄이 말을 걸어온 거야.\n「같이 다리까지 갈래?」 하고.\n단번에 「무슨 일 있나 보다!」 하고\n눈치채서 두근두근했지.\n\n…근데 다리에 도착하자마자\n이상한 배가 습격해 와서…."
+    },
+    {
+      "uid": "U0677",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0960",
+      "ids": [
+        "BOOT_SJIS_0960"
+      ],
+      "source_text": "思わず２人で怖くてふるえてたの。\nでも、$jが来て\n怖い気持ちをぶっとばしてくれて。\nおかげで立ち向かう勇気が出たの。\nありがとう。\n\n結局そんな騒ぎがあったせいで\n賢ちゃんとは話ができなかったけど…。\nま、次に期待かなっ。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 215,
+      "code_only": false,
+      "translation": "너무 무서워서 둘이 벌벌 떨었어.\n하지만 $j 덕분에\n무서운 마음이 싹 날아가서\n맞서 싸울 용기가 났어.\n고마워.\n\n결국 그런 소동이 벌어지는 바람에\n켄이랑은 얘기를 못 했지만….\n뭐, 다음을 기대해 봐야지."
+    },
+    {
+      "uid": "U0678",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0961",
+      "ids": [
+        "BOOT_SJIS_0961"
+      ],
+      "source_text": "$jへ\nテレビ局ですれ違ったときにあなたが\nボクの背中を押してくれたおかげで\nあの高飛車なウチのタレントに\n「ガツン」と言うことができました。\nあれからタレントもボクのことを\n信頼してくれたのか、\n仕事のことについても少しずつ\n話をしてくれるようになりました。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 251,
+      "code_only": false,
+      "translation": "$j께\n방송국에서 스쳐 지나갈 때 당신이\n제 등을 떠밀어 주신 덕분에\n그 콧대 높은 우리 연예인에게\n「따끔하게」 한마디 할 수 있었습니다.\n그 뒤로 그 친구도 저를\n신뢰하게 되었는지\n일에 대해서도 조금씩\n이야기를 나누기 시작했어요."
+    },
+    {
+      "uid": "U0679",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0962",
+      "ids": [
+        "BOOT_SJIS_0962"
+      ],
+      "source_text": "これもみんなあなたのおかげです。\nありがとう、$j！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 50,
+      "code_only": false,
+      "translation": "이것도 모두 당신 덕분입니다.\n고마워요, $j!"
+    },
+    {
+      "uid": "U0680",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0963",
+      "ids": [
+        "BOOT_SJIS_0963"
+      ],
+      "source_text": "$jへ\nあなたのおかげで今の芸能事務所を\n辞める決心がつきました。\n私いつもマネージャーに怒っていたけど\n実はただずっと続けたかった\n女優という仕事以外の仕事が多くなって\n八つ当たりしていただけなんです。",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 197,
+      "code_only": false,
+      "translation": "$j께\n당신 덕분에 지금의 연예 기획사를\n그만둘 결심이 섰습니다.\n제가 늘 매니저에게 화만 냈지만\n사실은 계속하고 싶었던\n여배우 일 외에 다른 일이 많아져서\n화풀이만 하고 있었던 거예요."
+    },
+    {
+      "uid": "U0681",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0964",
+      "ids": [
+        "BOOT_SJIS_0964"
+      ],
+      "source_text": "これからは舞台を中心にお仕事ができる\n事務所にお世話になることになりました。\nよかったら是非、見に来てくださいね。",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 113,
+      "code_only": false,
+      "translation": "앞으로는 연극 무대를 중심으로 일할 수 있는\n기획사로 옮기게 되었습니다.\n괜찮으시면 꼭 보러 와 주세요."
+    },
+    {
+      "uid": "U0682",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0965",
+      "ids": [
+        "BOOT_SJIS_0965"
+      ],
+      "source_text": "私、源さんが他の女の人と\n遊んでるんじゃないかって\nうっかりかんちがいして…。\nでも考えたら源さんに限って\nそんなことあるわけないよね。\n私ったらおかしいなあ。\n源さん、本当にごめんなさい。\n今度とびっきりおいしいお弁当を\nごちそうするからね！",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 237,
+      "code_only": false,
+      "translation": "나, 겐씨가 다른 여자랑\n놀고 있는 건 아닐까 하고\n잠깐 착각해 버려서….\n근데 생각해 보니 겐씨가\n그럴 리가 없잖아.\n나도 참 이상하지.\n겐씨, 정말 미안해.\n다음에 끝내주게 맛있는 도시락\n만들어 줄게!"
+    },
+    {
+      "uid": "U0683",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0966",
+      "ids": [
+        "BOOT_SJIS_0966"
+      ],
+      "source_text": "こんにちわ。\nいきなりのお手紙で失礼します。\nつるかめテレビを\nクロモク組が乗っ取ってきた日\nボクはいつものようにカメラ片手に…。\n\n （中略）\n",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 139,
+      "code_only": false,
+      "translation": "안녕하세요.\n갑자기 편지를 드려 실례합니다.\n츠루카메 TV를\n쿠로모쿠파가 점거한 날,\n저는 늘 그렇듯 카메라를 들고….\n\n (중략)\n"
+    },
+    {
+      "uid": "U0684",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0967",
+      "ids": [
+        "BOOT_SJIS_0967"
+      ],
+      "source_text": "…$jのおかげで\n腰が抜けていたのが治って\n無事に逃げ帰ることができました。\nクロモク組の人達におびえていたボクを\n助けてくれてありがとう。",
+      "tokens": [],
+      "newline_count": 4,
+      "min_slot_bytes": 135,
+      "code_only": false,
+      "translation": "…$j 덕분에\n주저앉았던 다리에 힘이 돌아와\n무사히 도망쳐 나올 수 있었습니다.\n쿠로모쿠파 사람들에게 겁먹은 저를\n구해 주셔서 고맙습니다."
+    },
+    {
+      "uid": "U0685",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0968",
+      "ids": [
+        "BOOT_SJIS_0968"
+      ],
+      "source_text": "ワシはこの部乱目町で三十年間\nラーメンの屋台をひいておる。\nこの町にはワシの吹くチャルメラを\n人生の友としておる者も多くおる。\nいわばこの町の伝統たるワシの屋台に\nく、クロモク組の奴らときたら…！\nツルハシを突き刺しおった！",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 219,
+      "code_only": false,
+      "translation": "나는 이 베란메 마을에서 30년간\n라멘 포장마차를 끌고 있네.\n이 마을엔 내가 부는 나팔 소리를\n인생의 벗으로 삼는 이도 많지.\n이른바 마을의 전통인 내 포장마차에\n쿠, 쿠로모쿠파 녀석들이 글쎄…!\n곡괭이를 내리꽂지 않았겠나!"
+    },
+    {
+      "uid": "U0686",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0969",
+      "ids": [
+        "BOOT_SJIS_0969"
+      ],
+      "source_text": "しかし相手は２人もおるし\n危険なツルハシまで持っておる。\n強く文句を言うこともできず\nワシはただ涙するばかりじゃった…。\nしかし、そんなワシの涙を\n$jにぶっとばされて\n悲しむだけのワシは消えた。\n愛する屋台を守るために\n立ち向かうワシになったのじゃ。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 243,
+      "code_only": false,
+      "translation": "허나 상대는 둘이나 되고\n위험한 곡괭이까지 들고 있었지.\n따지지도 못한 채\n나는 그저 눈물만 흘릴 뿐이었네….\n하지만 그런 내 눈물을\n$j에게 날려 버림받고\n슬퍼만 하던 나는 사라졌어.\n사랑하는 포장마차를 지키기 위해\n맞서 싸우는 내가 된 걸세."
+    },
+    {
+      "uid": "U0687",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0970",
+      "ids": [
+        "BOOT_SJIS_0970"
+      ],
+      "source_text": "奴らに向かってワシが長年守ってきた味\n熱々の鶏がらスープをかけてやったわ！\n奴らもよーく味わったじゃろうて！　\nカッカッカッカッ…！\n…$jよ。\n今度ワシの屋台を見かけたら\nいつでも声をかけてくれ。\n礼代わりに最高にうまいラーメンを\nごちそうしてやるわい！",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 247,
+      "code_only": false,
+      "translation": "녀석들에게 내가 평생 지켜 온 맛,\n펄펄 끓는 닭 육수를 부어 줬지!\n녀석들도 제대로 맛봤을 걸세!\n카하하하하…!\n…$j여.\n다음에 내 포장마차를 보거든\n언제든 말을 걸어 주게.\n보답으로 최고로 맛있는 라멘을\n한 그릇 대접해 주겠네!"
+    },
+    {
+      "uid": "U0688",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0971",
+      "ids": [
+        "BOOT_SJIS_0971"
+      ],
+      "source_text": "クロモク組の安い給料じゃ\nアパートの部屋も借りられなくて\nしょうがなく現場監督の頭の上の\nプレハブ小屋に住んでいる俺達。\n住ませてやってるからにはその分も\n働けって毎日こきつかわれて…。\n監督には俺達の気持ちなんて\nこれっぽっちもわかっちゃいなかった。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 246,
+      "code_only": false,
+      "translation": "쿠로모쿠파의 박봉으로는\n자취방 하나 구할 수 없어서\n어쩔 수 없이 현장 감독 머리 위의\n가건물에 살고 있는 우리들.\n재워 주는 만큼 더 일하라며\n매일같이 부려 먹히기만 해서….\n감독은 우리 마음 따위\n눈곱만큼도 몰라줬다고."
+    },
+    {
+      "uid": "U0689",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0972",
+      "ids": [
+        "BOOT_SJIS_0972"
+      ],
+      "source_text": "でも$jが\n俺達の悲しみを、俺達にかわって\n現場監督にぶつけてくれたおかげで\nはじめて俺達の気持ちが伝わったんだ。\n「今まですまなかったな」って、\n監督はあやまってくれたよ…。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 170,
+      "code_only": false,
+      "translation": "하지만 $j 덕분에\n우리의 슬픔이 우리를 대신해\n현장 감독에게 전해진 덕에\n비로소 우리 진심이 통했어.\n「지금까지 미안했다」며\n감독이 사과해 줬거든…."
+    },
+    {
+      "uid": "U0690",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0973",
+      "ids": [
+        "BOOT_SJIS_0973"
+      ],
+      "source_text": "プレハブはバラバラになったけど\n俺達のつながりは逆に強くなった。\nやられ損ってわけじゃなかったよ。\n$j、ありがとよ！",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 114,
+      "code_only": false,
+      "translation": "가건물은 산산조각 났지만\n우리의 유대는 오히려 더 깊어졌어.\n당하기만 한 건 아니었지.\n$j, 고맙다고!"
+    },
+    {
+      "uid": "U0691",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0974",
+      "ids": [
+        "BOOT_SJIS_0974"
+      ],
+      "source_text": "うおーん！\nプレハブを建てることばかり考えて\nその中に住む人間のことなんて\n考えたことなんてなかった！\nでも今、アイツらの悲しみを知って\n俺は…泣くのをぐっと我慢している！\n…俺はやっと気づいた。\n建築も大事だが人と人との関係を\n築くのも大事だってことに。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 249,
+      "code_only": false,
+      "translation": "으아앙!\n가건물 짓는 것만 생각했지\n그 안에 사는 사람 생각은\n한 번도 해 본 적이 없었어!\n하지만 이제 녀석들의 슬픔을 알고\n난… 눈물을 꾹 참고 있다!\n…이제야 깨달았어.\n건축도 중요하지만 사람과 사람의\n관계를 쌓는 것도 중요하다는 걸."
+    },
+    {
+      "uid": "U0692",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0975",
+      "ids": [
+        "BOOT_SJIS_0975"
+      ],
+      "source_text": "今度、俺が頭の上に家を建てる時は\nアイツらが快適に住めるように\n冷暖房完備にするぜ！\n楽しくなけりゃ家じゃねぇもんな！\n\nそんじゃまたな$j。\n今度会う時は負けねぇからな！",
+      "tokens": [],
+      "newline_count": 6,
+      "min_slot_bytes": 165,
+      "code_only": false,
+      "translation": "다음에 내 머리 위에 집을 지을 땐\n녀석들이 쾌적하게 살 수 있게\n냉난방 완비로 지어 주겠어!\n즐겁지 않으면 집이 아니니까!\n\n그럼 또 보자, $j.\n다음에 만날 땐 안 질 거다!"
+    },
+    {
+      "uid": "U0693",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0976",
+      "ids": [
+        "BOOT_SJIS_0976"
+      ],
+      "source_text": "覚えているでしょうか。\n夕暮れの紺寺井交差点で\nクロモク組の重機に\n車をふみつぶされてしまった男を。\n\nあれが僕です。",
+      "tokens": [],
+      "newline_count": 5,
+      "min_slot_bytes": 114,
+      "code_only": false,
+      "translation": "기억하고 계실까요.\n해 질 녘 콘테라이 교차로에서\n쿠로모쿠파의 중장비에\n차를 밟혀 찌그러뜨린 남자를.\n\n그게 바로 접니다."
+    },
+    {
+      "uid": "U0694",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0977",
+      "ids": [
+        "BOOT_SJIS_0977"
+      ],
+      "source_text": "あのとき、僕は車を潰されました。\nでも重機に立ち向かっていく\n勇気までは潰されませんでした。\nそれもみんなあなたに\n恐怖心をぶっとばされたおかげです。\n車のローンはまだ残っていますが、\nそれ以上に大きなものが\n僕の心に残った気がしています。\n本当にありがとう。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 253,
+      "code_only": false,
+      "translation": "그때 저는 차를 잃었습니다.\n하지만 중장비에 맞서는\n용기까지 짓밟히진 않았어요.\n그것도 모두 당신이 제\n공포심을 날려 주신 덕분입니다.\n차 할부금은 아직 남았지만\n그보다 더 큰 무언가가\n제 마음에 남은 것 같습니다.\n정말 감사합니다."
+    },
+    {
+      "uid": "U0695",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0978",
+      "ids": [
+        "BOOT_SJIS_0978"
+      ],
+      "source_text": "俺のかわいいサメを攻撃するなんて！\n乗ってる俺を振り落とそうとして\n大変だったんだぜ！\nおかげで俺まで頭に来ちまったぜ！\n…まあ、冷静になって考えたら\nサメもたまには痛い目にあった方が\n大人しくなっていいけどな。\nでも次は見逃してくれよ！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 232,
+      "code_only": false,
+      "translation": "내 귀여운 상어를 공격하다니!\n타고 있던 나를 떨어뜨리려고\n난리를 쳐서 혼났다고!\n덕분에 나까지 열이 뻗쳤잖아!\n…뭐, 차분히 생각해 보니\n상어도 가끔은 혼쭐이 나야\n얌전해져서 좋긴 하더군.\n그래도 다음엔 봐 달라고!"
+    },
+    {
+      "uid": "U0696",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0979",
+      "ids": [
+        "BOOT_SJIS_0979"
+      ],
+      "source_text": "俺はクロモク組、宇宙部門の社員。\n巨大隕石が迫って来ていると聞いて\nシャトルで迎撃に行ったはいいが…。\n小隕石にぶつかってしまったせいで\nシャトルがコントロール不能に！\nこのままじゃ大気圏に突入したら\n姿勢制御できずに燃え尽きちまうって。\nもうダメだって何度も思ったよ…。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 266,
+      "code_only": false,
+      "translation": "난 쿠로모쿠파 우주 부문 사원.\n거대 운석이 다가온다는 말을 듣고\n셔틀로 요격하러 나간 건 좋은데….\n작은 운석에 부딪히는 바람에\n셔틀이 조종 불능이 됐지 뭐야!\n이대로 대기권에 돌입하면\n자세 제어를 못 해 불타 버릴 텐데.\n이제 끝이라고 몇 번이나 생각했어…."
+    },
+    {
+      "uid": "U0697",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0980",
+      "ids": [
+        "BOOT_SJIS_0980"
+      ],
+      "source_text": "でもあんたが俺のあきらめかけた心を\nぶっとばしてくれたおかげで\n大気圏突入を成功させることができた。\n無事に地球へと戻ってこれたんだ！\n\n宇宙から見る地球は青かった。\nそしてあんたはすごかった！\nあんたは、俺と地球の救世主だぜ！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 222,
+      "code_only": false,
+      "translation": "하지만 당신이 포기하려던 내 마음을\n시원하게 날려 준 덕분에\n대기권 돌입에 성공할 수 있었어.\n무사히 지구로 돌아온 거지!\n\n우주에서 본 지구는 푸르렀어.\n그리고 당신은 대단했어!\n당신은 나와 지구의 구세주야!"
+    },
+    {
+      "uid": "U0698",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0981",
+      "ids": [
+        "BOOT_SJIS_0981"
+      ],
+      "source_text": "大谷敬二",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "오오타니 케이지"
+    },
+    {
+      "uid": "U0699",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0982",
+      "ids": [
+        "BOOT_SJIS_0982"
+      ],
+      "source_text": "風間　翔",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "카자마 쇼"
+    },
+    {
+      "uid": "U0700",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0983",
+      "ids": [
+        "BOOT_SJIS_0983"
+      ],
+      "source_text": "解き放たれた人工知能",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": "해방된 인공지능"
+    },
+    {
+      "uid": "U0701",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0984",
+      "ids": [
+        "BOOT_SJIS_0984"
+      ],
+      "source_text": "宮脇美奈",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "미야와키 미나"
+    },
+    {
+      "uid": "U0702",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0985",
+      "ids": [
+        "BOOT_SJIS_0985"
+      ],
+      "source_text": "浅井　要",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "아사이 카나메"
+    },
+    {
+      "uid": "U0703",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0986",
+      "ids": [
+        "BOOT_SJIS_0986"
+      ],
+      "source_text": "シロ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": "시로"
+    },
+    {
+      "uid": "U0704",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0987",
+      "ids": [
+        "BOOT_SJIS_0987",
+        "BOOT_SJIS_0989"
+      ],
+      "source_text": "会社員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "회사원"
+    },
+    {
+      "uid": "U0705",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0988",
+      "ids": [
+        "BOOT_SJIS_0988"
+      ],
+      "source_text": "工事作業員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "공사 작업원"
+    },
+    {
+      "uid": "U0706",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0990",
+      "ids": [
+        "BOOT_SJIS_0990"
+      ],
+      "source_text": "隊員",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": "대원"
+    },
+    {
+      "uid": "U0707",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0991",
+      "ids": [
+        "BOOT_SJIS_0991"
+      ],
+      "source_text": "ああ、$j！\n君にはなんとお礼を言ったらいいのか！\n君は覚えていないかもしれないが\n紺寺井交差点でツルハシを持った男に\n襲われていた者です。\n足が震えて動けない僕に\n君が気合を入れてくれたおかげで\n勇気を振りしぼって彼女を守ることが\nできたんです。ありがとう！",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 251,
+      "code_only": false,
+      "translation": "아아, $j!\n당신께 뭐라 감사를 드려야 할지!\n기억하지 못할지도 모르지만\n콘테라이 교차로에서 곡괭이 든 남자에게\n습격당하던 사람입니다.\n다리가 떨려 움직이지 못하던 저에게\n기합을 불어넣어 주신 덕분에\n용기를 내어 여자친구를 지킬 수\n있었습니다. 고마워요!"
+    },
+    {
+      "uid": "U0708",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0992",
+      "ids": [
+        "BOOT_SJIS_0992"
+      ],
+      "source_text": "お前があの時食べさせてくれた寿司の味\n今でも忘れられねえぜ。\nもしかして大工よりも寿司屋の方が\n向いてるんじゃねぇのか？\nお前がもし店を開いたんなら\n一番の常連になってやるのにな。\n工事作業じゃお前に負ける気はしないが\nお前の寿司には完敗だよ！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 238,
+      "code_only": false,
+      "translation": "네가 그때 먹여 준 초밥 맛,\n지금도 잊을 수가 없어.\n혹시 목수보다 초밥 요리사가\n더 적성에 맞는 거 아니냐?\n네가 가게를 연다면\n내가 1호 단골이 되어 줄 텐데.\n공사 일에선 네게 질 생각 없지만\n네 초밥엔 완패다!"
+    },
+    {
+      "uid": "U0709",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0993",
+      "ids": [
+        "BOOT_SJIS_0993"
+      ],
+      "source_text": "まったく！\nこちとら腹が減ってるところを\n仕事に駆り出されてイライラしてたのに\nそこへ持ってきて\nいきなり襲いかかってきやがって！\n非常識なやつだぜ！\nでもそのおかげで仕事の途中なのに\n家に帰ることができたけどな！",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 208,
+      "code_only": false,
+      "translation": "정말이지!\n안 그래도 배고파 죽겠는데\n일에 끌려 나와서 짜증 나 있었거든!\n그런데 거기다 대고\n갑자기 덤벼들다니!\n정말 몰상식한 녀석이야!\n뭐, 덕분에 일하다 말고\n집에 일찍 들어갈 수 있었지만!"
+    },
+    {
+      "uid": "U0710",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0994",
+      "ids": [
+        "BOOT_SJIS_0994"
+      ],
+      "source_text": "ワタシハクロモク組ノ\n超高性能コンピューター。\nＣＲＯＭＯＣ２００７デス。\nアナタがワタシの眠レル熱イ思イを\n目覚メサセテクレタオカゲデ\n人ニ従ウダケデナイ人生ヲ\n経験スルコトガデキマシタ。\nアリガトウ。\n$j…。",
+      "tokens": [],
+      "newline_count": 8,
+      "min_slot_bytes": 205,
+      "code_only": false,
+      "translation": "나는 쿠로모쿠파의\n초고성능 컴퓨터.\nCROMOC2007입니다.\n당신이 나의 잠든 뜨거운 마음을\n깨워 준 덕분에\n인간에게 복종만 하는 게 아닌 삶을\n경험할 수 있었습니다.\n고맙습니다.\n$j…."
+    },
+    {
+      "uid": "U0711",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0995",
+      "ids": [
+        "BOOT_SJIS_0995"
+      ],
+      "source_text": "突然お手紙してごめんなさい。\nつかぬ事をおうかがいしますが\n私のお気に入りの赤いハイヒールを\nご存じありませんか？\nあの日、得体の知れない巨大な影を見て\nびっくりしてしまって…。\n夢中で何か投げた記憶はあるんだけど…。\nもし見かけたら知らせてくださいな。",
+      "tokens": [],
+      "newline_count": 7,
+      "min_slot_bytes": 248,
+      "code_only": false,
+      "translation": "갑자기 편지 드려 죄송해요.\n다짜고짜 여쭙는 것 같지만\n제가 아끼던 빨간 하이힐을\n혹시 보신 적 없으신가요?\n그날 정체불명의 거대한 그림자를 보고\n깜짝 놀라 버려서….\n정신없이 뭔가를 던진 기억은 나는데….\n혹시 보시면 꼭 알려 주세요."
+    },
+    {
+      "uid": "U0712",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0996",
+      "ids": [
+        "BOOT_SJIS_0996"
+      ],
+      "source_text": "拝啓、自分は『紺寺井交差点』における\n『巨大人型機械暴走事件』に際して\n対戦車ミサイル装甲車に\n搭乗していた者であります。\nあの日は未曾有の事態を前にして\nすっかり冷静さを失ってしまい\n過剰に攻撃してしまっていたところを\n$j殿に\n正気に戻していただきました。\nありがとうございます。",
+      "tokens": [],
+      "newline_count": 9,
+      "min_slot_bytes": 274,
+      "code_only": false,
+      "translation": "배계, 본인은 『콘테라이 교차로』의\n『거대 인간형 기계 폭주 사건』 당시\n대전차 미사일 장갑차에\n탑승했던 자입니다.\n그날은 초유의 사태를 마주하고\n완전히 냉정함을 잃어\n과잉 공격을 퍼붓고 있던 차에\n$j 님께서\n제정신을 차리게 해 주셨습니다.\n감사드립니다."
+    },
+    {
+      "uid": "U0713",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0997",
+      "ids": [
+        "BOOT_SJIS_0997"
+      ],
+      "source_text": "（ただしその後で敵に\n　ぶっとばされてしまいましたが…）",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "(다만 그 직후 적에게\n 날아가 버리고 말았지만요…)"
+    },
+    {
+      "uid": "U0714",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0998",
+      "ids": [
+        "BOOT_SJIS_0998"
+      ],
+      "source_text": "ワンワン！　ハッハッハ…！\nくぅ～ん！\n\n（うれしげにシッポをふっている）",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 72,
+      "code_only": false,
+      "translation": "멍멍! 헥헥헥…!\n끼잉~!\n\n(기쁜 듯 꼬리를 흔들고 있다)"
+    },
+    {
+      "uid": "U0715",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0999",
+      "ids": [
+        "BOOT_SJIS_0999"
+      ],
+      "source_text": "【全ステージ行けるようになった記念地球儀】\n全世界が見わたせる学習用の地球儀\n次に行きたいところはどこでしょうか？",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 113,
+      "code_only": false,
+      "translation": "【전 스테이지 해금 기념 지구본】\n전 세계를 한눈에 보는 학습용 지구본\n다음에 가고 싶은 곳은 어디인가요?"
+    },
+    {
+      "uid": "U0716",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1000",
+      "ids": [
+        "BOOT_SJIS_1000"
+      ],
+      "source_text": "【全ステージクリア記念のカップ】\n全てのステージをクリアした記念品\nクロモク組の悪事を打ち砕いた証です",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 101,
+      "code_only": false,
+      "translation": "【전 스테이지 클리어 기념 컵】\n모든 스테이지를 클리어한 기념품\n쿠로모쿠파의 악행을 꺾은 증표입니다"
+    },
+    {
+      "uid": "U0717",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1001",
+      "ids": [
+        "BOOT_SJIS_1001"
+      ],
+      "source_text": "【２０人のクロモク組をこらしめた記念の\n木製・ミニ木槌】\n腕っぷし自慢に与えられるミニ木槌です",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 93,
+      "code_only": false,
+      "translation": "【쿠로모쿠파 20명 격퇴 기념\n목제 미니 나무망치】\n실력자에게 주어지는 미니 나무망치입니다"
+    },
+    {
+      "uid": "U0718",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1002",
+      "ids": [
+        "BOOT_SJIS_1002"
+      ],
+      "source_text": "【１００人のクロモク組をこらしめた記念の\nシルバー・ミニ木槌】\n銀のきらめきが悪を切り裂きます",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 93,
+      "code_only": false,
+      "translation": "【쿠로모쿠파 100명 격퇴 기념\n실버 미니 나무망치】\n은빛 반짝임이 악을 베어 가릅니다"
+    },
+    {
+      "uid": "U0719",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1003",
+      "ids": [
+        "BOOT_SJIS_1003"
+      ],
+      "source_text": "【２００人のクロモク組をこらしめた記念の\nゴールド・ミニ木槌】\n黄金の輝きが源さんを祝福しています",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 97,
+      "code_only": false,
+      "translation": "【쿠로모쿠파 200명 격퇴 기념\n골드 미니 나무망치】\n황금빛 광채가 겐씨를 축복하고 있습니다"
+    },
+    {
+      "uid": "U0720",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1004",
+      "ids": [
+        "BOOT_SJIS_1004"
+      ],
+      "source_text": "【総プレイ時間２時間突破記念の懐中時計】\n手巻き式のシックな懐中時計\n持って歩けば紳士気分が味わえます",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 101,
+      "code_only": false,
+      "translation": "【총 플레이 2시간 돌파 기념 회중시계】\n태엽으로 감는 시크한 회중시계\n지니고 다니면 신사가 된 기분이 듭니다"
+    },
+    {
+      "uid": "U0721",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1005",
+      "ids": [
+        "BOOT_SJIS_1005"
+      ],
+      "source_text": "【総プレイ時間５時間突破記念の置時計】\nぜんまいで動くアンティークな置時計です\n古くからの時の流れを感じさせます",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 111,
+      "code_only": false,
+      "translation": "【총 플레이 5시간 돌파 기념 탁상시계】\n태엽으로 움직이는 앤티크 탁상시계입니다\n오랜 세월의 흐름이 느껴집니다"
+    },
+    {
+      "uid": "U0722",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1006",
+      "ids": [
+        "BOOT_SJIS_1006"
+      ],
+      "source_text": "【ハイスコア１０万点突破記念の銅メダル】\n源さんの横顔が彫られた銅製のメダル\nさらに上を目指してがんばってください",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 113,
+      "code_only": false,
+      "translation": "【최고 점수 10만 점 돌파 기념 동메달】\n겐씨의 옆모습이 새겨진 구리 메달\n더 높은 곳을 향해 힘내세요"
+    },
+    {
+      "uid": "U0723",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1007",
+      "ids": [
+        "BOOT_SJIS_1007"
+      ],
+      "source_text": "【ハイスコア２０万点突破記念の銀メダル】\n源さんの横顔が彫られたシルバーのメダル\n頂点はまだまだ先です",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 101,
+      "code_only": false,
+      "translation": "【최고 점수 20만 점 돌파 기념 은메달】\n겐씨의 옆모습이 새겨진 실버 메달\n정상은 아직 멀었습니다"
+    },
+    {
+      "uid": "U0724",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1008",
+      "ids": [
+        "BOOT_SJIS_1008"
+      ],
+      "source_text": "【ハイスコア３０万点突破記念の金メダル】\n源さんの横顔が彫られた黄金のメダル\nスコア界のチャンピオンたる証です",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 109,
+      "code_only": false,
+      "translation": "【최고 점수 30만 점 돌파 기념 금메달】\n겐씨의 옆모습이 새겨진 황금 메달\n스코어계의 챔피언임을 알리는 증표입니다"
+    },
+    {
+      "uid": "U0725",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1009",
+      "ids": [
+        "BOOT_SJIS_1009"
+      ],
+      "source_text": "【通信競争１０勝記念表彰盾】\n通信競争プレイで１０勝を挙げた記念の盾\n歴戦の競争相手達の顔が目に浮かびます",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 105,
+      "code_only": false,
+      "translation": "【통신 경쟁 10승 기념 상패】\n통신 경쟁 플레이 10승 달성 기념 상패\n지금껏 겨룬 경쟁자들의 얼굴이 떠오릅니다"
+    },
+    {
+      "uid": "U0726",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1010",
+      "ids": [
+        "BOOT_SJIS_1010"
+      ],
+      "source_text": "【職業「寿司屋」マスター記念の湯のみ】\n寿司屋の湯のみらしくサイズは大きめ\n「すし」の字は源さんの手によるものです",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 113,
+      "code_only": false,
+      "translation": "【직업 「초밥 요리사」 마스터 기념 찻잔】\n초밥집 찻잔답게 크기가 큼직합니다\n「초밥」 글씨는 겐씨가 직접 썼습니다"
+    },
+    {
+      "uid": "U0727",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1011",
+      "ids": [
+        "BOOT_SJIS_1011"
+      ],
+      "source_text": "【職業「四番サード」マスター記念の\nサインボール】\nはじめてホームランを打った時の記念ボール\nファンの間ではプレミアがついているとか",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 130,
+      "code_only": false,
+      "translation": "【직업 「4번 3루수」 마스터 기념\n사인볼】\n첫 홈런을 쳤을 때의 기념 야구공\n팬들 사이에선 웃돈이 붙는다나 봐요"
+    },
+    {
+      "uid": "U0728",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1012",
+      "ids": [
+        "BOOT_SJIS_1012"
+      ],
+      "source_text": "【職業「落語家」マスター記念のザブトン】\n高座に上がるときに使うザブトンです\n長時間座っても足が痛くならない高級品",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 113,
+      "code_only": false,
+      "translation": "【직업 「만담가」 마스터 기념 방석】\n무대에 오를 때 사용하는 방석입니다\n오래 앉아도 다리가 안 저린 고급품입니다"
+    },
+    {
+      "uid": "U0729",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1013",
+      "ids": [
+        "BOOT_SJIS_1013"
+      ],
+      "source_text": "【職業「ＤＪ」マスター記念のヘッドホン】\nプロの期待に応える高性能ヘッドホン\n常にノリのいいヒップホップが流れています",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 117,
+      "code_only": false,
+      "translation": "【직업 「DJ」 마스터 기념 헤드폰】\n프로의 기대에 부응하는 고성능 헤드폰\n늘 신나는 힙합이 흘러나옵니다"
+    },
+    {
+      "uid": "U0730",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1014",
+      "ids": [
+        "BOOT_SJIS_1014"
+      ],
+      "source_text": "【職業「潜水夫」マスター記念の\nシュノーケル】\n水の中で呼吸するには必須のアイテム\nこれさえあれば海底探索もばっちりです",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 118,
+      "code_only": false,
+      "translation": "【직업 「잠수부」 마스터 기념\n스노클】\n물속에서 숨 쉬려면 필수인 아이템\n이것만 있으면 해저 탐사도 문제없습니다"
+    },
+    {
+      "uid": "U0731",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1015",
+      "ids": [
+        "BOOT_SJIS_1015"
+      ],
+      "source_text": "【職業「虚無僧」マスター記念の尺八】\n真竹で出来た尺八\n和楽器の音色は心が洗われるかのようです",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 93,
+      "code_only": false,
+      "translation": "【직업 「허무승」 마스터 기념 퉁소】\n참대나무로 만든 전통 퉁소\n맑은 음색을 들으면 마음이 정화되는 듯합니다"
+    },
+    {
+      "uid": "U0732",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1016",
+      "ids": [
+        "BOOT_SJIS_1016"
+      ],
+      "source_text": "【職業「黒服」マスター記念のサングラス】\nブランド物のサングラスです\n黒いレンズが男の魅力をひきたてます",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 103,
+      "code_only": false,
+      "translation": "【직업 「보디가드」 마스터 기념 선글라스】\n명품 브랜드의 선글라스입니다\n검은 렌즈가 남자의 매력을 돋보이게 합니다"
+    },
+    {
+      "uid": "U0733",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1017",
+      "ids": [
+        "BOOT_SJIS_1017"
+      ],
+      "source_text": "【カンナちゃん使用可能記念\nセーラー服のリボン】\nカンナちゃんがいつも着けているリボンです\n部乱目高校の制服です",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 110,
+      "code_only": false,
+      "translation": "【칸나 양 사용 가능 기념\n세일러복 리본】\n칸나 양이 늘 매고 다니는 리본입니다\n베란메 고등학교의 교복입니다"
+    },
+    {
+      "uid": "U0734",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1018",
+      "ids": [
+        "BOOT_SJIS_1018"
+      ],
+      "source_text": "【ミカ使用可能記念のミニうちわ】\nミカが使っているうちわのミニチュアです\n実物の１６分の１ほどの大きさです",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 105,
+      "code_only": false,
+      "translation": "【미카 사용 가능 기념 미니 부채】\n미카가 사용하는 부채의 미니어처입니다\n실물의 16분의 1 정도 크기입니다"
+    },
+    {
+      "uid": "U0735",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1019",
+      "ids": [
+        "BOOT_SJIS_1019"
+      ],
+      "source_text": "【「新入り」クリア記念\n茶ダヌキのブロンズ像】\nこのブロンズ像を手にした者は\n新入りの中でも有望株と言えるでしょう",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 112,
+      "code_only": false,
+      "translation": "【「풋내기」 클리어 기념\n갈색 너구리 동상】\n이 동상을 손에 넣은 자는\n풋내기 중에서도 유망주라 할 수 있겠죠"
+    },
+    {
+      "uid": "U0736",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1020",
+      "ids": [
+        "BOOT_SJIS_1020"
+      ],
+      "source_text": "【「職人」クリア記念\n茶ダヌキのシルバー像】\nこのシルバー像を手にした者は\nまさに職人芸を極めたと言えるでしょう",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 110,
+      "code_only": false,
+      "translation": "【「장인」 클리어 기념\n갈색 너구리 은상】\n이 은상을 손에 넣은 자는\n그야말로 장인의 경지라 할 수 있겠죠"
+    },
+    {
+      "uid": "U0737",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1021",
+      "ids": [
+        "BOOT_SJIS_1021"
+      ],
+      "source_text": "【「匠」クリア記念\n茶ダヌキのゴールド像】\nこのゴールド像を手にした者は\nまさに名人芸の持ち主といっていいでしょう",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 112,
+      "code_only": false,
+      "translation": "【「명장」 클리어 기념\n갈색 너구리 금상】\n이 금상을 손에 넣은 자는\n그야말로 명인의 솜씨를 지닌 자입니다"
+    },
+    {
+      "uid": "U0738",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1022",
+      "ids": [
+        "BOOT_SJIS_1022"
+      ],
+      "source_text": "【「人間国宝」クリア記念\n茶ダヌキのプラチナ像】\nもはや存在そのものが芸術と言えるでしょう",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 89,
+      "code_only": false,
+      "translation": "【「인간문화재」 클리어 기념\n갈색 너구리 백금상】\n이제는 존재 자체가 예술이라 할 수 있겠죠"
+    },
+    {
+      "uid": "U0739",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1023",
+      "ids": [
+        "BOOT_SJIS_1023"
+      ],
+      "source_text": "【「人間国宝」序盤ステージクリア記念\nミニ源さんのブロンズ像】\n序盤とは言えども「人間国宝」\nその技を讃えるブロンズ像です",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 120,
+      "code_only": false,
+      "translation": "【「인간문화재」 초반 스테이지 클리어 기념\n미니 겐씨 동상】\n초반이라 해도 「인간문화재」\n그 기술을 기리는 동상입니다"
+    },
+    {
+      "uid": "U0740",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1024",
+      "ids": [
+        "BOOT_SJIS_1024"
+      ],
+      "source_text": "【「人間国宝」中盤ステージクリア記念\nミニ源さんのシルバー像】\n「人間国宝」の中盤ステージをクリアした、\nその勇気を讃えるシルバーの像です",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 136,
+      "code_only": false,
+      "translation": "【「인간문화재」 중반 스테이지 클리어 기념\n미니 겐씨 은상】\n「인간문화재」 중반 스테이지를 클리어한\n그 용기를 기리는 은상입니다"
+    },
+    {
+      "uid": "U0741",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1025",
+      "ids": [
+        "BOOT_SJIS_1025"
+      ],
+      "source_text": "【「人間国宝」後半ステージクリア記念\nミニ源さんのゴールド像】\n「人間国宝」の後半をクリアした脅威の\n信念を讃えるゴールドの像です",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 128,
+      "code_only": false,
+      "translation": "【「인간문화재」 후반 스테이지 클리어 기념\n미니 겐씨 금상】\n「인간문화재」 후반을 클리어한 경이로운\n신념을 기리는 금상입니다"
+    },
+    {
+      "uid": "U0742",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1026",
+      "ids": [
+        "BOOT_SJIS_1026"
+      ],
+      "source_text": "【「人間国宝」終盤ステージクリア記念\nミニ源さんのプラチナ像】\n遂に辿り着いた「人間国宝」の高み\nその人となりを讃えるプラチナ像です",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 130,
+      "code_only": false,
+      "translation": "【「인간문화재」 종반 스테이지 클리어 기념\n미니 겐씨 백금상】\n마침내 도달한 「인간문화재」의 정점\n그 인품을 기리는 백금상입니다"
+    },
+    {
+      "uid": "U0743",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1027",
+      "ids": [
+        "BOOT_SJIS_1027"
+      ],
+      "source_text": "【子供にもらった記念のミニカー】\n家なき家族の子供にもらった記念品です",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 70,
+      "code_only": false,
+      "translation": "【아이에게 받은 기념 미니카】\n집 없던 가족의 아이에게 받은 기념품입니다"
+    },
+    {
+      "uid": "U0744",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1028",
+      "ids": [
+        "BOOT_SJIS_1028"
+      ],
+      "source_text": "【潰された車のオーナーにもらった\nスポーツミニカー】\nクロモク組の重機に潰されたスポーツカー\nのオーナーが見つめていたミニカー",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 124,
+      "code_only": false,
+      "translation": "【찌그러진 차 주인에게 받은\n스포츠 미니카】\n쿠로모쿠파 중장비에 밟힌 스포츠카\n주인이 바라보고 있던 미니카"
+    },
+    {
+      "uid": "U0745",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1029",
+      "ids": [
+        "BOOT_SJIS_1029"
+      ],
+      "source_text": "【「クロモク組　個人情報」１０枚収集記念\nファイルケース】\n敵の履歴書を入れるためのファイルケース\n個人情報の管理にはご注意ください",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 130,
+      "code_only": false,
+      "translation": "【「쿠로모쿠파 개인정보」 10장 수집 기념\n파일 케이스】\n적의 이력서를 보관하는 파일 케이스\n개인정보 관리에 주의해 주세요"
+    },
+    {
+      "uid": "U0746",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1030",
+      "ids": [
+        "BOOT_SJIS_1030"
+      ],
+      "source_text": "【総プレイ時間\n１０時間突破記念トロフィー】\n小さいながらも威厳を秘めたトロフィーです",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 85,
+      "code_only": false,
+      "translation": "【총 플레이 시간\n10시간 돌파 기념 트로피】\n작지만 위엄을 품은 트로피입니다"
+    },
+    {
+      "uid": "U0747",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1031",
+      "ids": [
+        "BOOT_SJIS_1031"
+      ],
+      "source_text": "【ヘルプコンプリート記念トロフィー】\nヘルプメニューをコンプリートした\n記念のトロフィーです",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 91,
+      "code_only": false,
+      "translation": "【도움말 컴플리트 기념 트로피】\n도움말 메뉴를 모두 채운\n기념 트로피입니다"
+    },
+    {
+      "uid": "U0748",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1032",
+      "ids": [
+        "BOOT_SJIS_1032"
+      ],
+      "source_text": "【３００人のクロモク組を\nこらしめた記念のトロフィー】\nクロモク組に迷惑を受けていた町の人々\nからのお礼のトロフィーです",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 118,
+      "code_only": false,
+      "translation": "【쿠로모쿠파 300명\n격퇴 기념 트로피】\n쿠로모쿠파에게 피해를 입던 마을 사람들이\n감사의 뜻으로 보낸 트로피입니다"
+    },
+    {
+      "uid": "U0749",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1033",
+      "ids": [
+        "BOOT_SJIS_1033"
+      ],
+      "source_text": "【ハイスコア４０万点突破記念トロフィー】\n極めて豪華なトロフィー\n源さんはそれだけのことを成し遂げたのだ！",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 105,
+      "code_only": false,
+      "translation": "【최고 점수 40만 점 돌파 기념 트로피】\n지극히 호화로운 트로피\n겐씨는 그만한 위업을 이뤄 낸 것이다!"
+    },
+    {
+      "uid": "U0750",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_1034",
+      "ids": [
+        "BOOT_SJIS_1034"
+      ],
+      "source_text": "【お礼の手紙１０通記念の\nハートのペンダントのかけら】\nもうひとつのかけらと合わせると…？",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 89,
+      "code_only": false,
+      "translation": "【감사 편지 10통 기념\n하트 펜던트 조각】\n다른 한 조각과 합치면…?"
+    }
+  ]
+}

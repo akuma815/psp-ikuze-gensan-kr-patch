@@ -1,0 +1,1912 @@
+{
+  "batch_id": "batch_03",
+  "count": 125,
+  "items": [
+    {
+      "uid": "U0251",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0423",
+      "ids": [
+        "BOOT_SJIS_0423"
+      ],
+      "source_text": "ちょっとやり過ぎじゃないかってことさ\n正直言って、アタイは気に入らないね",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 72,
+      "code_only": false,
+      "translation": "좀 지나친 거 아니냐는 말이야.\n솔직히 말해서 난 마음에 안 들어."
+    },
+    {
+      "uid": "U0252",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0425",
+      "ids": [
+        "BOOT_SJIS_0425"
+      ],
+      "source_text": "もうええ！　オマエと疑問する気はない！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": "됐다 마! 네놈이랑 따질 생각 없다!"
+    },
+    {
+      "uid": "U0253",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0427",
+      "ids": [
+        "BOOT_SJIS_0427"
+      ],
+      "source_text": "どうしても文句ある言うなら\n直接ワイのところまで来んかい！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "어떻게든 불만이 있다 카면\n직접 내한테로 찾아오란 말이다!"
+    },
+    {
+      "uid": "U0254",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0429",
+      "ids": [
+        "BOOT_SJIS_0429"
+      ],
+      "source_text": "ああ！　望むところだよ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": "그래! 바라는 바다!"
+    },
+    {
+      "uid": "U0255",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0431",
+      "ids": [
+        "BOOT_SJIS_0431"
+      ],
+      "source_text": "どわわっっ！　な、なんでぃアレは！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": "으아악! 뭐, 뭐야 저건!"
+    },
+    {
+      "uid": "U0256",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0433",
+      "ids": [
+        "BOOT_SJIS_0433"
+      ],
+      "source_text": "黒木氷介！　あの隕石も\nおまえたちの仕業かっ！？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": "쿠로모쿠 효스케! 저 운석도\n네놈들 짓이냐!?"
+    },
+    {
+      "uid": "U0257",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0435",
+      "ids": [
+        "BOOT_SJIS_0435"
+      ],
+      "source_text": "アホッ！　地球にあんなデカイ隕石が\n落っこちたら　こっちも商売あがったりや！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 76,
+      "code_only": false,
+      "translation": "바보 같은 소리! 지구에 저런 큰 운석이\n떨어지면 우리도 장사 망하는 기라!"
+    },
+    {
+      "uid": "U0258",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0437",
+      "ids": [
+        "BOOT_SJIS_0437"
+      ],
+      "source_text": "くそっ！　カンナちゃんも隕石も\nどうすればいいんだよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "젠장! 칸나 양도 운석도\n어떻게 해야 하는 거냐고!"
+    },
+    {
+      "uid": "U0259",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0438",
+      "ids": [
+        "BOOT_SJIS_0438",
+        "BOOT_SJIS_0442",
+        "BOOT_SJIS_0446",
+        "BOOT_SJIS_0448",
+        "BOOT_SJIS_0450",
+        "M_11_01_02_0010",
+        "M_11_01_02_0012",
+        "M_11_01_02_0014"
+      ],
+      "source_text": "源六",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 5,
+      "code_only": false,
+      "translation": "겐로쿠"
+    },
+    {
+      "uid": "U0260",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0439",
+      "ids": [
+        "BOOT_SJIS_0439"
+      ],
+      "source_text": "源！　俺に任せろ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "겐! 나한테 맡겨라!"
+    },
+    {
+      "uid": "U0261",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0441",
+      "ids": [
+        "BOOT_SJIS_0441"
+      ],
+      "source_text": "親父！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "아버지!"
+    },
+    {
+      "uid": "U0262",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0443",
+      "ids": [
+        "BOOT_SJIS_0443"
+      ],
+      "source_text": "俺の技術の粋を集めた最高傑作だ　その名も\n『テヤンデーＸ』！　これなら宇宙に行ける",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 82,
+      "code_only": false,
+      "translation": "내 기술의 정수를 모은 걸작이다! 이름하여\n『테얀데 X』! 이거라면 우주에 갈 수 있어!"
+    },
+    {
+      "uid": "U0263",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0445",
+      "ids": [
+        "BOOT_SJIS_0445"
+      ],
+      "source_text": "本当か！？　よーしっ！\nカンナちゃんも隕石も待ってろよ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 56,
+      "code_only": false,
+      "translation": "정말이야!? 좋았어!\n칸나 양도 운석도 기다리고 있으라고!"
+    },
+    {
+      "uid": "U0264",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0447",
+      "ids": [
+        "BOOT_SJIS_0447"
+      ],
+      "source_text": "テヤンデーＸは$b5を押すことで\n人型と飛行型に【変形】することができる！",
+      "tokens": [
+        "$b5"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 71,
+      "code_only": false,
+      "translation": "테얀데 X는 $b5을 누르면\n인간형과 비행형으로 【변형】할 수 있다!"
+    },
+    {
+      "uid": "U0265",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0449",
+      "ids": [
+        "BOOT_SJIS_0449"
+      ],
+      "source_text": "人型では接近戦用のビーム木槌攻撃、\n飛行型では弾丸による間接攻撃が可能だ！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 74,
+      "code_only": false,
+      "translation": "인간형에서는 근접전용 빔 망치 공격,\n비행형에서는 탄환으로 원거리 공격이 가능해!"
+    },
+    {
+      "uid": "U0266",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0451",
+      "ids": [
+        "BOOT_SJIS_0451"
+      ],
+      "source_text": "また$b0を溜め押しすることで、\n強力な【波動砲】を放つことができるぞ！",
+      "tokens": [
+        "$b0"
+      ],
+      "newline_count": 1,
+      "min_slot_bytes": 69,
+      "code_only": false,
+      "translation": "또 $b0을 길게 눌렀다 떼면\n강력한 【파동포】를 쏠 수 있다고!"
+    },
+    {
+      "uid": "U0267",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0453",
+      "ids": [
+        "BOOT_SJIS_0453"
+      ],
+      "source_text": "ようし、テヤンデーＸ、発進でいっ！",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": "좋아, 테얀데 X, 출격이다!"
+    },
+    {
+      "uid": "U0268",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0454",
+      "ids": [
+        "BOOT_SJIS_0454"
+      ],
+      "source_text": "いつも混んでる繁華街",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": "언제나 붐비는 번화가"
+    },
+    {
+      "uid": "U0269",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0455",
+      "ids": [
+        "BOOT_SJIS_0455"
+      ],
+      "source_text": "源さんが住む、人情味あふれる下町",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": "겐씨가 사는 인정 넘치는 서민 동네"
+    },
+    {
+      "uid": "U0270",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0456",
+      "ids": [
+        "BOOT_SJIS_0456"
+      ],
+      "source_text": "若者やサラリーマンが往来する\nこの町いちばんの繁華街",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": "젊은이와 직장인이 오가는\n이 마을 제일의 번화가"
+    },
+    {
+      "uid": "U0271",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0457",
+      "ids": [
+        "BOOT_SJIS_0457"
+      ],
+      "source_text": "\nこの町いちばんの繁華街",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 24,
+      "code_only": true,
+      "translation": "\n이 마을 제일의 번화가"
+    },
+    {
+      "uid": "U0272",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0458",
+      "ids": [
+        "BOOT_SJIS_0458"
+      ],
+      "source_text": "海水浴客でにぎわう海岸\nビーチバレーボール大会 開催中！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 55,
+      "code_only": false,
+      "translation": "피서객으로 북적이는 해안\n비치발리볼 대회 개최 중!"
+    },
+    {
+      "uid": "U0273",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0459",
+      "ids": [
+        "BOOT_SJIS_0459",
+        "BOOT_SJIS_0521"
+      ],
+      "source_text": "ニュースもドラマもバラエティも\n視聴率ナンバー１のテレビ局",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 58,
+      "code_only": false,
+      "translation": "뉴스도 드라마도 예능도\n시청률 1위인 방송국"
+    },
+    {
+      "uid": "U0274",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0460",
+      "ids": [
+        "BOOT_SJIS_0460",
+        "BOOT_SJIS_0522"
+      ],
+      "source_text": "食べ物ならここにお任せ\n美味しいにおいが漂う飲食店街",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": "먹을거리라면 여기로!\n맛있는 냄새가 풍기는 음식점 거리"
+    },
+    {
+      "uid": "U0275",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0461",
+      "ids": [
+        "BOOT_SJIS_0461"
+      ],
+      "source_text": "大きな工場が立ち並ぶ、埋立地から臨む海\n\nここは【海に潜る装備】でないと\n入れないようだ…",
+      "tokens": [],
+      "newline_count": 3,
+      "min_slot_bytes": 88,
+      "code_only": false,
+      "translation": "큰 공장이 늘어선 매립지 앞바다\n\n이곳은 【잠수 장비】가 없으면\n들어갈 수 없는 듯하다…"
+    },
+    {
+      "uid": "U0276",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0462",
+      "ids": [
+        "BOOT_SJIS_0462"
+      ],
+      "source_text": "数年前に廃業した、山奥にある病院跡地",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 37,
+      "code_only": false,
+      "translation": "몇 년 전 폐업한 산속의 폐병원 터"
+    },
+    {
+      "uid": "U0277",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0463",
+      "ids": [
+        "BOOT_SJIS_0463",
+        "BOOT_SJIS_0525"
+      ],
+      "source_text": "熱いファンで盛り上がる野球場",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": "열성 팬들로 들끓는 야구장"
+    },
+    {
+      "uid": "U0278",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0464",
+      "ids": [
+        "BOOT_SJIS_0464"
+      ],
+      "source_text": "大きな観覧車がひときわ目を惹く\nカップル御用達の遊園地",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "거대한 관람차가 눈길을 끄는\n커플들의 단골 유원지"
+    },
+    {
+      "uid": "U0279",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0465",
+      "ids": [
+        "BOOT_SJIS_0465",
+        "BOOT_SJIS_0527"
+      ],
+      "source_text": "江戸っ子最高のエンターティメント\n落語のための演芸場",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 52,
+      "code_only": false,
+      "translation": "에도 토박이 최고의 엔터테인먼트\n만담을 위한 연예장"
+    },
+    {
+      "uid": "U0280",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0466",
+      "ids": [
+        "BOOT_SJIS_0466"
+      ],
+      "source_text": "町一番の高さを誇るクロモク組の本社ビル",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": "마을 최고 높이를 자랑하는 쿠로모쿠파 본사 빌딩"
+    },
+    {
+      "uid": "U0281",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0467",
+      "ids": [
+        "BOOT_SJIS_0467",
+        "BOOT_SJIS_0529"
+      ],
+      "source_text": "地球から程近い宇宙空間",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": "지구에서 가까운 우주 공간"
+    },
+    {
+      "uid": "U0282",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0468",
+      "ids": [
+        "BOOT_SJIS_0468",
+        "BOOT_SJIS_0616"
+      ],
+      "source_text": "移　動",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "이 동"
+    },
+    {
+      "uid": "U0283",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0469",
+      "ids": [
+        "BOOT_SJIS_0469"
+      ],
+      "source_text": "職　業",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "직 업"
+    },
+    {
+      "uid": "U0284",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0470",
+      "ids": [
+        "BOOT_SJIS_0470"
+      ],
+      "source_text": "状　態",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "상 태"
+    },
+    {
+      "uid": "U0285",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0471",
+      "ids": [
+        "BOOT_SJIS_0471",
+        "BOOT_SJIS_0700"
+      ],
+      "source_text": "セーブ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "세이브"
+    },
+    {
+      "uid": "U0286",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0473",
+      "ids": [
+        "BOOT_SJIS_0473"
+      ],
+      "source_text": "戻　る",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "돌아가기"
+    },
+    {
+      "uid": "U0287",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0474",
+      "ids": [
+        "BOOT_SJIS_0474"
+      ],
+      "source_text": "物　置",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "창 고"
+    },
+    {
+      "uid": "U0288",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0475",
+      "ids": [
+        "BOOT_SJIS_0475"
+      ],
+      "source_text": "町を移動して、\nプレイする場所を選択します",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 42,
+      "code_only": false,
+      "translation": "마을을 이동하여\n플레이할 장소를 선택합니다."
+    },
+    {
+      "uid": "U0289",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0476",
+      "ids": [
+        "BOOT_SJIS_0476"
+      ],
+      "source_text": "源さんの「職業」を変更します",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": "겐씨의 「직업」을 변경합니다."
+    },
+    {
+      "uid": "U0290",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0477",
+      "ids": [
+        "BOOT_SJIS_0477"
+      ],
+      "source_text": "現在の源さんの職業や、今までの\nプレイ状況を確認することができます",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 66,
+      "code_only": false,
+      "translation": "현재 겐씨의 직업과 지금까지의\n플레이 상황을 확인할 수 있습니다."
+    },
+    {
+      "uid": "U0291",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0478",
+      "ids": [
+        "BOOT_SJIS_0478"
+      ],
+      "source_text": "手に入れた「記念品」や、クロモク組の\n「個人情報」を閲覧します",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 62,
+      "code_only": false,
+      "translation": "획득한 「기념품」이나 쿠로모쿠파의\n「개인정보」를 열람합니다."
+    },
+    {
+      "uid": "U0292",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0479",
+      "ids": [
+        "BOOT_SJIS_0479"
+      ],
+      "source_text": "「いくぜっ！源さん-夕焼け大工物語-」の\nデータをセーブ（保存）します",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 68,
+      "code_only": false,
+      "translation": "「가자! 겐씨 -석양의 목수 이야기-」의\n데이터를 세이브(저장)합니다."
+    },
+    {
+      "uid": "U0293",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0480",
+      "ids": [
+        "BOOT_SJIS_0480"
+      ],
+      "source_text": "ゲームの音量を調節したり、ゲーム中の\n操作を設定します\nまた「ヘルプ」を見ることができます",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 89,
+      "code_only": false,
+      "translation": "게임의 음량을 조절하거나 게임 중의\n조작을 설정합니다.\n또한 「도움말」을 볼 수 있습니다."
+    },
+    {
+      "uid": "U0294",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0481",
+      "ids": [
+        "BOOT_SJIS_0481"
+      ],
+      "source_text": "タイトルへ戻ります",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "타이틀로 돌아갑니다."
+    },
+    {
+      "uid": "U0295",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0482",
+      "ids": [
+        "BOOT_SJIS_0482"
+      ],
+      "source_text": "難易度「人間国宝」をプレイできるようになりました",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 49,
+      "code_only": false,
+      "translation": "난이도 「인간문화재」를 플레이할 수 있게 되었습니다."
+    },
+    {
+      "uid": "U0296",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0483",
+      "ids": [
+        "BOOT_SJIS_0483"
+      ],
+      "source_text": "７の段が言えるようになりました",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": "구구단 7단을 외울 수 있게 되었습니다."
+    },
+    {
+      "uid": "U0297",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0484",
+      "ids": [
+        "BOOT_SJIS_0484"
+      ],
+      "source_text": "おとといの晩御飯を思い出せました",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": "그저께 저녁 메뉴가 기억났습니다."
+    },
+    {
+      "uid": "U0298",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0488",
+      "ids": [
+        "BOOT_SJIS_0488"
+      ],
+      "source_text": "○ボタン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "○ 버튼"
+    },
+    {
+      "uid": "U0299",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0489",
+      "ids": [
+        "BOOT_SJIS_0489"
+      ],
+      "source_text": "×ボタン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "× 버튼"
+    },
+    {
+      "uid": "U0300",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0490",
+      "ids": [
+        "BOOT_SJIS_0490"
+      ],
+      "source_text": "△ボタン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "△ 버튼"
+    },
+    {
+      "uid": "U0301",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0491",
+      "ids": [
+        "BOOT_SJIS_0491"
+      ],
+      "source_text": "□ボタン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "□ 버튼"
+    },
+    {
+      "uid": "U0302",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0492",
+      "ids": [
+        "BOOT_SJIS_0492"
+      ],
+      "source_text": "Ｌボタン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "L 버튼"
+    },
+    {
+      "uid": "U0303",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0493",
+      "ids": [
+        "BOOT_SJIS_0493"
+      ],
+      "source_text": "Ｒボタン",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "R 버튼"
+    },
+    {
+      "uid": "U0304",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0494",
+      "ids": [
+        "BOOT_SJIS_0494",
+        "BOOT_SJIS_0506"
+      ],
+      "source_text": "部乱目町",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "베란메 마을"
+    },
+    {
+      "uid": "U0305",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0495",
+      "ids": [
+        "BOOT_SJIS_0495",
+        "BOOT_SJIS_0507"
+      ],
+      "source_text": "紺寺井交差点",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "콘데라이 교차로"
+    },
+    {
+      "uid": "U0306",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0496",
+      "ids": [
+        "BOOT_SJIS_0496",
+        "BOOT_SJIS_0508"
+      ],
+      "source_text": "亜多望海岸",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "아타보 해안"
+    },
+    {
+      "uid": "U0307",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0497",
+      "ids": [
+        "BOOT_SJIS_0497",
+        "BOOT_SJIS_0509"
+      ],
+      "source_text": "つるかめテレビ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": "츠루카메 TV"
+    },
+    {
+      "uid": "U0308",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0498",
+      "ids": [
+        "BOOT_SJIS_0498",
+        "BOOT_SJIS_0510"
+      ],
+      "source_text": "梅稲飲食店街",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "우메이네 음식점 거리"
+    },
+    {
+      "uid": "U0309",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0499",
+      "ids": [
+        "BOOT_SJIS_0499",
+        "BOOT_SJIS_0511"
+      ],
+      "source_text": "吹江湾海中",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "후키에만 해저"
+    },
+    {
+      "uid": "U0310",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0500",
+      "ids": [
+        "BOOT_SJIS_0500",
+        "BOOT_SJIS_0512"
+      ],
+      "source_text": "小和井病院跡",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 13,
+      "code_only": false,
+      "translation": "코와이 병원 터"
+    },
+    {
+      "uid": "U0311",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0501",
+      "ids": [
+        "BOOT_SJIS_0501",
+        "BOOT_SJIS_0513"
+      ],
+      "source_text": "勝戸橋球場",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "카치도바시 구장"
+    },
+    {
+      "uid": "U0312",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0502",
+      "ids": [
+        "BOOT_SJIS_0502",
+        "BOOT_SJIS_0514"
+      ],
+      "source_text": "イナセダーネ遊園地",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "이나세다네 유원지"
+    },
+    {
+      "uid": "U0313",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0503",
+      "ids": [
+        "BOOT_SJIS_0503",
+        "BOOT_SJIS_0515"
+      ],
+      "source_text": "話雷寄席",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 9,
+      "code_only": false,
+      "translation": "와라이 만담장"
+    },
+    {
+      "uid": "U0314",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0504",
+      "ids": [
+        "BOOT_SJIS_0504",
+        "BOOT_SJIS_0516"
+      ],
+      "source_text": "クロモク組本社ビル",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "쿠로모쿠파 본사 빌딩"
+    },
+    {
+      "uid": "U0315",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0505",
+      "ids": [
+        "BOOT_SJIS_0505",
+        "BOOT_SJIS_0517"
+      ],
+      "source_text": "地球上空５００ｋｍ",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "지구 상공 500km"
+    },
+    {
+      "uid": "U0316",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0518",
+      "ids": [
+        "BOOT_SJIS_0518"
+      ],
+      "source_text": "クロモク組が不穏な動きをしている\n夕暮れの交差点",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": "쿠로모쿠파가 심상치 않은 움직임을 보이는\n해 질 녘의 교차로"
+    },
+    {
+      "uid": "U0317",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0519",
+      "ids": [
+        "BOOT_SJIS_0519"
+      ],
+      "source_text": "源さんの家がある下町",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": "겐씨의 집이 있는 서민 동네"
+    },
+    {
+      "uid": "U0318",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0520",
+      "ids": [
+        "BOOT_SJIS_0520"
+      ],
+      "source_text": "海水浴客でにぎわう海岸",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": "피서객으로 북적이는 해안"
+    },
+    {
+      "uid": "U0319",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0523",
+      "ids": [
+        "BOOT_SJIS_0523"
+      ],
+      "source_text": "意外に深いと噂の吹江湾\nその海の底には…？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 42,
+      "code_only": false,
+      "translation": "의외로 깊다고 소문난 후키에만\n그 바닷속에는…?"
+    },
+    {
+      "uid": "U0320",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0524",
+      "ids": [
+        "BOOT_SJIS_0524"
+      ],
+      "source_text": "今は通う人もいない\n山奥の廃病院",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 32,
+      "code_only": false,
+      "translation": "지금은 찾는 이 없는\n산속의 폐병원"
+    },
+    {
+      "uid": "U0321",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0526",
+      "ids": [
+        "BOOT_SJIS_0526"
+      ],
+      "source_text": "カップル御用達の遊園地",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": "커플들의 단골 유원지"
+    },
+    {
+      "uid": "U0322",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0528",
+      "ids": [
+        "BOOT_SJIS_0528"
+      ],
+      "source_text": "クロモク組の本社ビル",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 21,
+      "code_only": false,
+      "translation": "쿠로모쿠파 본사 빌딩"
+    },
+    {
+      "uid": "U0323",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0530",
+      "ids": [
+        "BOOT_SJIS_0530"
+      ],
+      "source_text": "未設定ステージ説明",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 19,
+      "code_only": false,
+      "translation": "미설정 스테이지 설명"
+    },
+    {
+      "uid": "U0324",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0531",
+      "ids": [
+        "BOOT_SJIS_0531"
+      ],
+      "source_text": "ホスト",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "호스트"
+    },
+    {
+      "uid": "U0325",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0532",
+      "ids": [
+        "BOOT_SJIS_0532"
+      ],
+      "source_text": "ゲスト",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "게스트"
+    },
+    {
+      "uid": "U0326",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0533",
+      "ids": [
+        "BOOT_SJIS_0533"
+      ],
+      "source_text": "どちらでプレイしますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": "어느 쪽으로 플레이하시겠습니까?"
+    },
+    {
+      "uid": "U0327",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0534",
+      "ids": [
+        "BOOT_SJIS_0534"
+      ],
+      "source_text": "通信接続を行いますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": "통신 연결을 진행하시겠습니까?"
+    },
+    {
+      "uid": "U0328",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0535",
+      "ids": [
+        "BOOT_SJIS_0535"
+      ],
+      "source_text": "%sとの\n通信競争プレイを開始しますか？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 38,
+      "code_only": false,
+      "translation": "%s님과의\n통신 경쟁 플레이를 시작하시겠습니까?"
+    },
+    {
+      "uid": "U0329",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0536",
+      "ids": [
+        "BOOT_SJIS_0536"
+      ],
+      "source_text": "%sとの\n対戦プレイを開始しますか？",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 34,
+      "code_only": false,
+      "translation": "%s님과의\n대전 플레이를 시작하시겠습니까?"
+    },
+    {
+      "uid": "U0330",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0537",
+      "ids": [
+        "BOOT_SJIS_0537",
+        "BOOT_SJIS_0545"
+      ],
+      "source_text": "接続中です",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "연결 중입니다"
+    },
+    {
+      "uid": "U0331",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0538",
+      "ids": [
+        "BOOT_SJIS_0538"
+      ],
+      "source_text": "このステージをプレイすることはできません",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 41,
+      "code_only": false,
+      "translation": "이 스테이지는 플레이할 수 없습니다."
+    },
+    {
+      "uid": "U0332",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0539",
+      "ids": [
+        "BOOT_SJIS_0539"
+      ],
+      "source_text": "～競争相手を受付中です～",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": "~경쟁 상대를 모집 중입니다~"
+    },
+    {
+      "uid": "U0333",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0540",
+      "ids": [
+        "BOOT_SJIS_0540"
+      ],
+      "source_text": "～対戦相手を受付中です～",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": "~대전 상대를 모집 중입니다~"
+    },
+    {
+      "uid": "U0334",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0541",
+      "ids": [
+        "BOOT_SJIS_0541"
+      ],
+      "source_text": "ホストを選択してください",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": "호스트를 선택해 주세요."
+    },
+    {
+      "uid": "U0335",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0542",
+      "ids": [
+        "BOOT_SJIS_0542"
+      ],
+      "source_text": "　　　　　 ホストを検索中です\n　　　　 しばらくお待ちください 　　　　",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 71,
+      "code_only": false,
+      "translation": "      호스트를 검색 중입니다.\n      잠시만 기다려 주세요.      "
+    },
+    {
+      "uid": "U0336",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0543",
+      "ids": [
+        "BOOT_SJIS_0543"
+      ],
+      "source_text": "競争相手の開始を待っています",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": "경쟁 상대의 시작을 기다리고 있습니다."
+    },
+    {
+      "uid": "U0337",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0544",
+      "ids": [
+        "BOOT_SJIS_0544"
+      ],
+      "source_text": "対戦相手の開始を待っています",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": "대전 상대의 시작을 기다리고 있습니다."
+    },
+    {
+      "uid": "U0338",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0546",
+      "ids": [
+        "BOOT_SJIS_0546"
+      ],
+      "source_text": "通信競争モード",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 15,
+      "code_only": false,
+      "translation": "통신 경쟁 모드"
+    },
+    {
+      "uid": "U0339",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0547",
+      "ids": [
+        "BOOT_SJIS_0547"
+      ],
+      "source_text": "マップ選択",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "맵 선택"
+    },
+    {
+      "uid": "U0340",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0548",
+      "ids": [
+        "BOOT_SJIS_0548"
+      ],
+      "source_text": "ホストの職業決定を待っています…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": "호스트의 직업 결정을 기다리고 있습니다…"
+    },
+    {
+      "uid": "U0341",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0549",
+      "ids": [
+        "BOOT_SJIS_0549"
+      ],
+      "source_text": "ゲストの職業決定を待っています…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": "게스트의 직업 결정을 기다리고 있습니다…"
+    },
+    {
+      "uid": "U0342",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0550",
+      "ids": [
+        "BOOT_SJIS_0550"
+      ],
+      "source_text": "通信プレイの設定を行い、\nゲストの参加を受け付けます。\n１Ｐプレイヤーとなります。",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 81,
+      "code_only": false,
+      "translation": "통신 플레이를 설정하고\n게스트의 참가를 받습니다.\n1P 플레이어가 됩니다."
+    },
+    {
+      "uid": "U0343",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0551",
+      "ids": [
+        "BOOT_SJIS_0551"
+      ],
+      "source_text": "ホストが設定したゲームに参加します。\n２Ｐプレイヤーとなります。",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": "호스트가 설정한 게임에 참가합니다.\n2P 플레이어가 됩니다."
+    },
+    {
+      "uid": "U0344",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0552",
+      "ids": [
+        "BOOT_SJIS_0552"
+      ],
+      "source_text": "２Ｐと協力してプレイします。",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": "2P와 협력하여 플레이합니다."
+    },
+    {
+      "uid": "U0345",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0553",
+      "ids": [
+        "BOOT_SJIS_0553"
+      ],
+      "source_text": "２Ｐと対戦プレイを行います。",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 29,
+      "code_only": false,
+      "translation": "2P와 대전 플레이를 진행합니다."
+    },
+    {
+      "uid": "U0346",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0554",
+      "ids": [
+        "BOOT_SJIS_0554"
+      ],
+      "source_text": "はじめからプレイします。",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": "처음부터 플레이합니다."
+    },
+    {
+      "uid": "U0347",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0555",
+      "ids": [
+        "BOOT_SJIS_0555"
+      ],
+      "source_text": "つづきからプレイします。",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 25,
+      "code_only": false,
+      "translation": "이어서 플레이합니다."
+    },
+    {
+      "uid": "U0348",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0556",
+      "ids": [
+        "BOOT_SJIS_0556"
+      ],
+      "source_text": "プレイするステージを選択します。",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": "플레이할 스테이지를 선택합니다."
+    },
+    {
+      "uid": "U0349",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0557",
+      "ids": [
+        "BOOT_SJIS_0557"
+      ],
+      "source_text": "この難易度で通信プレイを行いますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 37,
+      "code_only": false,
+      "translation": "이 난이도로 통신 플레이를 진행하시겠습니까?"
+    },
+    {
+      "uid": "U0350",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0558",
+      "ids": [
+        "BOOT_SJIS_0558"
+      ],
+      "source_text": "ワイヤレスLANスイッチがOFFになっています。\n\n通信プレイを楽しむには、ワイヤレスLANスイッチをONにしてください。",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 110,
+      "code_only": false,
+      "translation": "무선 LAN 스위치가 OFF 상태입니다.\n\n통신 플레이를 즐기려면 무선 LAN 스위치를 ON으로 설정해 주세요."
+    },
+    {
+      "uid": "U0351",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0559",
+      "ids": [
+        "BOOT_SJIS_0559"
+      ],
+      "source_text": "通信エラーが発生しました。\n（%08X)",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": "통신 오류가 발생했습니다.\n(%08X)"
+    },
+    {
+      "uid": "U0352",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0560",
+      "ids": [
+        "BOOT_SJIS_0560"
+      ],
+      "source_text": "通信エラーが発生しました。",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 27,
+      "code_only": false,
+      "translation": "통신 오류가 발생했습니다."
+    },
+    {
+      "uid": "U0353",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0561",
+      "ids": [
+        "BOOT_SJIS_0561"
+      ],
+      "source_text": "ゲストとの通信が切断しました。",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": "게스트와의 통신이 끊어졌습니다."
+    },
+    {
+      "uid": "U0354",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0562",
+      "ids": [
+        "BOOT_SJIS_0562"
+      ],
+      "source_text": "ホストとの通信が切断しました。",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 31,
+      "code_only": false,
+      "translation": "호스트와의 통신이 끊어졌습니다."
+    },
+    {
+      "uid": "U0355",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0563",
+      "ids": [
+        "BOOT_SJIS_0563"
+      ],
+      "source_text": "ゲストが退出しました。",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": "게스트가 퇴장했습니다."
+    },
+    {
+      "uid": "U0356",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0564",
+      "ids": [
+        "BOOT_SJIS_0564"
+      ],
+      "source_text": "ホストが退出しました。",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 23,
+      "code_only": false,
+      "translation": "호스트가 퇴장했습니다."
+    },
+    {
+      "uid": "U0357",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0565",
+      "ids": [
+        "BOOT_SJIS_0565"
+      ],
+      "source_text": "既に他のゲストが参加していました。",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": "이미 다른 게스트가 참가했습니다."
+    },
+    {
+      "uid": "U0358",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0566",
+      "ids": [
+        "BOOT_SJIS_0566"
+      ],
+      "source_text": "通信エラーが発生しました。\nゲームを中止します。",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 48,
+      "code_only": false,
+      "translation": "통신 오류가 발생했습니다.\n게임을 중지합니다."
+    },
+    {
+      "uid": "U0359",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0567",
+      "ids": [
+        "BOOT_SJIS_0567"
+      ],
+      "source_text": "通信エラーが発生しました。\nメインメニューに戻ります。",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 54,
+      "code_only": false,
+      "translation": "통신 오류가 발생했습니다.\n메인 메뉴로 돌아갑니다."
+    },
+    {
+      "uid": "U0360",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0568",
+      "ids": [
+        "BOOT_SJIS_0568"
+      ],
+      "source_text": "ゲストの準備完了を待っています。",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": "게스트의 준비 완료를 기다리고 있습니다."
+    },
+    {
+      "uid": "U0361",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0569",
+      "ids": [
+        "BOOT_SJIS_0569"
+      ],
+      "source_text": "ホストの準備完了を待っています。",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": "호스트의 준비 완료를 기다리고 있습니다."
+    },
+    {
+      "uid": "U0362",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0570",
+      "ids": [
+        "BOOT_SJIS_0570"
+      ],
+      "source_text": "遅いなぁ…",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "늦네…"
+    },
+    {
+      "uid": "U0363",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0571",
+      "ids": [
+        "BOOT_SJIS_0571"
+      ],
+      "source_text": "搭乗中",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 7,
+      "code_only": false,
+      "translation": "탑승 중"
+    },
+    {
+      "uid": "U0364",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0572",
+      "ids": [
+        "BOOT_SJIS_0572"
+      ],
+      "source_text": "食材「%s」を\n%s個手に入れた！",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 30,
+      "code_only": false,
+      "translation": "식재료 「%s」을(를)\n%s개 획득했다!"
+    },
+    {
+      "uid": "U0365",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0573",
+      "ids": [
+        "BOOT_SJIS_0573"
+      ],
+      "source_text": "タイトルメニュー",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 17,
+      "code_only": false,
+      "translation": "타이틀 메뉴"
+    },
+    {
+      "uid": "U0366",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0574",
+      "ids": [
+        "BOOT_SJIS_0574"
+      ],
+      "source_text": "ゲームを「はじめから」開始します",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 33,
+      "code_only": false,
+      "translation": "게임을 「처음부터」 시작합니다."
+    },
+    {
+      "uid": "U0367",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0575",
+      "ids": [
+        "BOOT_SJIS_0575"
+      ],
+      "source_text": "データをロードして、セーブした\n「つづきから」ゲームを開始します",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 64,
+      "code_only": false,
+      "translation": "데이터를 로드하여 세이브한\n「이어하기」로 게임을 시작합니다."
+    },
+    {
+      "uid": "U0368",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0576",
+      "ids": [
+        "BOOT_SJIS_0576"
+      ],
+      "source_text": "他のプレイヤーと競い合いながらステージを\n攻略する通信対戦プレイを開始します",
+      "tokens": [],
+      "newline_count": 1,
+      "min_slot_bytes": 76,
+      "code_only": false,
+      "translation": "다른 플레이어와 경쟁하며 스테이지를\n공략하는 통신 대전 플레이를 시작합니다."
+    },
+    {
+      "uid": "U0369",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0577",
+      "ids": [
+        "BOOT_SJIS_0577"
+      ],
+      "source_text": "アニメ「いくぜっ！源さん」を鑑賞します",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": "애니메이션 「가자! 겐씨」를 감상합니다."
+    },
+    {
+      "uid": "U0370",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0578",
+      "ids": [
+        "BOOT_SJIS_0578"
+      ],
+      "source_text": "ゲーム中の音量や、操作の設定を行います",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 39,
+      "code_only": false,
+      "translation": "게임 중의 음량이나 조작을 설정합니다."
+    },
+    {
+      "uid": "U0371",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0579",
+      "ids": [
+        "BOOT_SJIS_0579"
+      ],
+      "source_text": "難易度確認",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "난이도 확인"
+    },
+    {
+      "uid": "U0372",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0580",
+      "ids": [
+        "BOOT_SJIS_0580"
+      ],
+      "source_text": "このモードでゲームを開始しますか？",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 35,
+      "code_only": false,
+      "translation": "이 모드로 게임을 시작하시겠습니까?"
+    },
+    {
+      "uid": "U0373",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0590",
+      "ids": [
+        "BOOT_SJIS_0590"
+      ],
+      "source_text": "\n「通信競争プレイ」を行います\nセーブデータをロードしますか？",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 61,
+      "code_only": false,
+      "translation": "\n「통신 경쟁 플레이」를 진행합니다.\n세이브 데이터를 로드하시겠습니까?"
+    },
+    {
+      "uid": "U0374",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0591",
+      "ids": [
+        "BOOT_SJIS_0591"
+      ],
+      "source_text": "\nセーブデータはロードされていません\nこのまま通信競争プレイを行いますか？",
+      "tokens": [],
+      "newline_count": 2,
+      "min_slot_bytes": 73,
+      "code_only": false,
+      "translation": "\n세이브 데이터가 로드되지 않았습니다.\n이대로 통신 경쟁 플레이를 진행하시겠습니까?"
+    },
+    {
+      "uid": "U0375",
+      "encoding": "sjis",
+      "source_file": "PSP_GAME/SYSDIR/BOOT.BIN",
+      "first_id": "BOOT_SJIS_0592",
+      "ids": [
+        "BOOT_SJIS_0592"
+      ],
+      "source_text": "地響き攻撃",
+      "tokens": [],
+      "newline_count": 0,
+      "min_slot_bytes": 11,
+      "code_only": false,
+      "translation": "땅울림 공격"
+    }
+  ]
+}
